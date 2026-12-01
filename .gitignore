@@ -1,0 +1,31 @@
+# Engine & build outputs
+engine_src/
+engine_build/
+build_out/
+dist/
+editor/
+sri_test/
+_artifacts/
+assets_src/
+env_packs/
+exfil/.sri/
+tools/__pycache__/
+
+# Caches, logs, dumps
+*.pyc
+*.log
+*.dmp
+*.tmp
+
+# Local assistant / memory / changelog files
+AGENTS.md
+MEMORY.md
+CHANGELOG.md
+CLAUDE.md
+.cursor/
+.claude/
+.codex/
+.agents/
+.windsurf/
+.cursorrules
+.mcp.json

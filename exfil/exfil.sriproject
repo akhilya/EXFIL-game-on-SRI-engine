@@ -1,0 +1,23 @@
+{
+  "autoloads": [
+    {
+      "name": "game_ui",
+      "enabled": true,
+      "script": {
+        "id": "f9887280-b17c-46b9-bd6d-5916f8d08e44",
+        "path": "game/scripts/ui/game_ui.lua"
+      }
+    },
+    {
+      "name": "visuals",
+      "enabled": true,
+      "script": {
+        "id": "893208a5-3d1b-44a0-b3e9-9d9bab20b53a",
+        "path": "game/scripts/ui/visuals.lua"
+      }
+    }
+  ],
+  "name": "exfil",
+  "startupScene": "game/scenes/hub.scene.json",
+  "version": 2
+}
