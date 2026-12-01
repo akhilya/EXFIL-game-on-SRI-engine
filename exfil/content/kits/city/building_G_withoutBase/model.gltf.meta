@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "id": "e3b3ce51-576a-401c-bc20-655c533fb32c",
+ "kind": "mesh",
+ "centerOnLoad": false,
+ "materials": [
+  {
+   "id": "9ad11bfd-c342-489b-8f45-2674b05fe69d",
+   "path": "game/kits/city/kit.material-instance.json"
+  }
+ ]
+}

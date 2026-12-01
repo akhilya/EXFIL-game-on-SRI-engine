@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "material": {
+    "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+    "path": "engine/primitives/default.material.json"
+  },
+  "parameters": {
+    "albedoTexture": {
+      "id": "f9624e78-0727-440c-9bb0-4d3484f07ca5",
+      "path": "game/textures/gravel.dds"
+    },
+    "emission": [
+      0.008,
+      0.01,
+      0.014
+    ],
+    "specularColor": [
+      0.015,
+      0.015,
+      0.015
+    ],
+    "shininess": 8.0
+  }
+}

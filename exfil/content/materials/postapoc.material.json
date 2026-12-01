@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "shaderFile": {
+    "id": "9822069d-83ae-45c8-b089-bba52b9bfcaf",
+    "path": "game/shaders/PostapocCutout.hlsl"
+  },
+  "hooks": [
+    "GBufferPS"
+  ],
+  "defaults": {}
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "material": {
+    "id": "a65d527b-64c6-4c2d-93d3-965ec5456002",
+    "path": "game/materials/postapoc.material.json"
+  },
+  "parameters": {
+    "albedoTexture": {
+      "id": "a81f46ca-a117-4670-ae16-1a56ac6cc8a7",
+      "path": "game/textures/postapoc_atlas.dds"
+    },
+    "emission": [
+      0.045,
+      0.05,
+      0.06
+    ],
+    "specularColor": [
+      0.015,
+      0.015,
+      0.015
+    ],
+    "shininess": 8.0
+  }
+}

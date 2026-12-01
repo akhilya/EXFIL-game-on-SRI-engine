@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "id": "a49db6a5-4a79-48c4-b986-5de08ad71c2b",
+ "kind": "mesh",
+ "centerOnLoad": false,
+ "materials": [
+  {
+   "id": "f4b3ba77-5841-4985-b6cf-5b9dabd9f113",
+   "path": "game/kits/spacebase/kit.material-instance.json"
+  }
+ ]
+}

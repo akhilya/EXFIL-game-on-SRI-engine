@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "637e2073-cb46-40b1-9720-5643e3622f7a",
+   "path": "game/kits/spacebase/basemodule_A/spacebits_texture.png"
+  }
+ }
+}
