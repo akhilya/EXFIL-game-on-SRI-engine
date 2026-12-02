@@ -1,0 +1,805 @@
+{
+  "activeCamera": "fcda807d-c1be-4afc-ad2e-6984dfd1b3f8",
+  "directionalLight": "e645248d-0842-4be5-b648-9a7bc582232d",
+  "entities": [
+    {
+      "components": {
+        "DirectionalLight": {
+          "color": [
+            1.0,
+            0.949999988079071,
+            0.8500000238418579
+          ],
+          "intensity": 1.25
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            10.0,
+            0.0
+          ],
+          "rotation": [
+            -0.5532441139221191,
+            0.24895985424518585,
+            0.0,
+            0.7949464917182922
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "e645248d-0842-4be5-b648-9a7bc582232d",
+      "name": "Sun",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": {
+            "id": "8d3e822a-2c06-4660-8f75-12396a136929",
+            "path": "engine/primitives/default.material-instance.json"
+          },
+          "mesh": {
+            "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+            "path": "engine/primitives/cube/model.obj"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            -0.5,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            40.0,
+            1.0,
+            40.0
+          ]
+        }
+      },
+      "id": "70985d45-7e9b-420c-9ce0-ac150f7233b9",
+      "name": "Ground",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": {
+            "id": "8d3e822a-2c06-4660-8f75-12396a136929",
+            "path": "engine/primitives/default.material-instance.json"
+          },
+          "mesh": {
+            "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+            "path": "engine/primitives/cube/model.obj"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            1.5,
+            -8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            10.0,
+            3.0,
+            0.4000000059604645
+          ]
+        }
+      },
+      "id": "72fd13a9-9a72-42b8-bd50-39a9b8b863e8",
+      "name": "WallNorth",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": {
+            "id": "8d3e822a-2c06-4660-8f75-12396a136929",
+            "path": "engine/primitives/default.material-instance.json"
+          },
+          "mesh": {
+            "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+            "path": "engine/primitives/cube/model.obj"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            5.0,
+            1.0,
+            -3.0
+          ],
+          "rotation": [
+            0.0,
+            0.3826833963394165,
+            0.0,
+            0.9238795042037964
+          ],
+          "scale": [
+            4.0,
+            2.0,
+            0.4000000059604645
+          ]
+        }
+      },
+      "id": "50d28d81-70a8-4762-86be-712f6fd67a0f",
+      "name": "WallCorner",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": {
+            "id": "8d3e822a-2c06-4660-8f75-12396a136929",
+            "path": "engine/primitives/default.material-instance.json"
+          },
+          "mesh": {
+            "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+            "path": "engine/primitives/cube/model.obj"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            -2.0,
+            0.5,
+            -4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "5c9346b2-a700-422c-9967-1208aacbf9a3",
+      "name": "Crate",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfHeight": 0.550000011920929,
+          "isTrigger": false,
+          "radius": 0.3499999940395355,
+          "shape": "Capsule",
+          "showDebug": false
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 80.0,
+          "motionType": "Kinematic",
+          "restitution": 0.0
+        },
+        "Script": {
+          "enabled": true,
+          "properties": {},
+          "script": {
+            "id": "72d06ee0-5bbb-45ec-9370-9d9f3bceea1e",
+            "path": "game/scripts/player/player_controller.lua"
+          }
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            0.8999999761581421,
+            4.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "0fda7046-6223-490a-a5f7-ddae14d54e03",
+      "name": "Player",
+      "parent": null,
+      "tags": [
+        "Player"
+      ]
+    },
+    {
+      "components": {
+        "AudioListener": {
+          "enabled": true
+        },
+        "Camera": {
+          "farPlane": 300.0,
+          "fovY": 1.2217304706573486,
+          "nearPlane": 0.07999999821186066
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            0.699999988079071,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "fcda807d-c1be-4afc-ad2e-6984dfd1b3f8",
+      "name": "Eye",
+      "parent": "0fda7046-6223-490a-a5f7-ddae14d54e03",
+      "tags": []
+    },
+    {
+      "components": {
+        "Animator": {
+          "clip": {
+            "id": "d8495af8-e199-4d04-a028-3db62baf0490",
+            "path": "game/models/Soldier/idle_loop.animation.json"
+          },
+          "loop": true,
+          "playOnStart": true,
+          "skeleton": {
+            "id": "c8c84155-133d-4bbf-b3f7-75305672dfd3",
+            "path": "game/models/Soldier/model.skeleton.json"
+          },
+          "speed": 1.0
+        },
+        "Collider": {
+          "center": [
+            0.0,
+            0.8999999761581421,
+            0.0
+          ],
+          "halfHeight": 0.550000011920929,
+          "isTrigger": false,
+          "radius": 0.3499999940395355,
+          "shape": "Capsule",
+          "showDebug": false
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 80.0,
+          "motionType": "Kinematic",
+          "restitution": 0.0
+        },
+        "Script": {
+          "enabled": true,
+          "properties": {},
+          "script": {
+            "id": "853566b5-7707-4f49-a7f9-837996e774a1",
+            "path": "game/scripts/ai/soldier_ai.lua"
+          }
+        },
+        "SkinnedMeshRenderer": {
+          "materialInstance": {
+            "id": "8d3e822a-2c06-4660-8f75-12396a136929",
+            "path": "engine/primitives/default.material-instance.json"
+          },
+          "mesh": {
+            "id": "242d028a-1a31-4343-a0d6-56bc8d76b49f",
+            "path": "game/models/Soldier/model.skinned-mesh.json"
+          }
+        },
+        "Transform": {
+          "position": [
+            3.0,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "264b635b-1a67-4c73-b634-c67a60063939",
+      "name": "Soldier1",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.824999988079071,
+            0.0
+          ],
+          "halfExtents": [
+            1.0,
+            0.824999988079071,
+            1.0
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": null,
+          "mesh": {
+            "id": "42b042e5-c397-4b36-9e7a-98699b82d775",
+            "path": "game/kits/city/building_A/model.gltf"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            6.0,
+            0.0,
+            -8.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "497c4ca6-b94d-40b0-8ef1-c17b3a7dfcea",
+      "name": "KitTestBuilding",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.25999999046325684,
+            0.0
+          ],
+          "halfExtents": [
+            0.25,
+            0.25999999046325684,
+            0.25999999046325684
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": null,
+          "mesh": {
+            "id": "d3c8cc09-2d03-4216-9efd-e1987e33e06d",
+            "path": "game/kits/spacebase/cargo_A/model.gltf"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 1.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Transform": {
+          "position": [
+            -4.0,
+            0.0,
+            -5.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "71bfba24-1f30-48b7-b3aa-8e9e236c55d4",
+      "name": "KitTestCargo",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.6000000238418579,
+            0.5,
+            0.6000000238418579
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": null,
+          "mesh": {
+            "id": "d3c8cc09-2d03-4216-9efd-e1987e33e06d",
+            "path": "game/kits/spacebase/cargo_A/model.gltf"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 50.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Script": {
+          "enabled": true,
+          "properties": {
+            "containerType": "supply_crate",
+            "displayName": "Ящик снабжения"
+          },
+          "script": {
+            "id": "8bc94058-857f-4901-aef4-54952cbef1b9",
+            "path": "game/scripts/world/loot_container.lua"
+          }
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            0.0,
+            1.2000000476837158
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "7a754afa-c4ac-416d-a31c-4c298274117a",
+      "name": "ContainerSupply",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.6000000238418579,
+            0.5,
+            0.6000000238418579
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": null,
+          "mesh": {
+            "id": "0b8032e2-6ef7-4200-b6a3-a68b855eff8a",
+            "path": "game/kits/spacebase/cargo_B/model.gltf"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 50.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Script": {
+          "enabled": true,
+          "properties": {
+            "containerType": "weapon_crate",
+            "displayName": "Оружейный ящик"
+          },
+          "script": {
+            "id": "8bc94058-857f-4901-aef4-54952cbef1b9",
+            "path": "game/scripts/world/loot_container.lua"
+          }
+        },
+        "Transform": {
+          "position": [
+            2.5,
+            0.0,
+            1.2000000476837158
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "0a3061e7-675e-447f-a70f-c9ada281b5a8",
+      "name": "ContainerWeapon",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "Collider": {
+          "center": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "halfExtents": [
+            0.6000000238418579,
+            0.5,
+            0.6000000238418579
+          ],
+          "isTrigger": false,
+          "shape": "Box",
+          "showDebug": false
+        },
+        "MeshRenderer": {
+          "materialInstance": null,
+          "mesh": {
+            "id": "8142df8f-f6f8-4e82-b7ed-9fe519f7b364",
+            "path": "game/kits/spacebase/cargo_A_packed/model.gltf"
+          }
+        },
+        "NavigationSource": {
+          "useCollider": true
+        },
+        "RigidBody": {
+          "friction": 0.5,
+          "mass": 50.0,
+          "motionType": "Static",
+          "restitution": 0.0
+        },
+        "Script": {
+          "enabled": true,
+          "properties": {
+            "containerType": "stash_hidden",
+            "displayName": "Тайник"
+          },
+          "script": {
+            "id": "8bc94058-857f-4901-aef4-54952cbef1b9",
+            "path": "game/scripts/world/loot_container.lua"
+          }
+        },
+        "Transform": {
+          "position": [
+            -2.5,
+            0.0,
+            1.2000000476837158
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "551d1ca1-6a38-4856-9094-5d3ce8db92fd",
+      "name": "ContainerStash",
+      "parent": null,
+      "tags": []
+    },
+    {
+      "components": {
+        "NavigationRegion": {
+          "agentClimb": 0.4000000059604645,
+          "agentHeight": 1.7999999523162842,
+          "agentRadius": 0.3499999940395355,
+          "agentSlope": 45.0,
+          "cellHeight": 0.20000000298023224,
+          "cellSize": 0.30000001192092896,
+          "halfExtents": [
+            10.0,
+            3.0,
+            10.0
+          ],
+          "navMesh": {
+            "id": "0564511e-9113-419d-9ecb-80021625cc6a",
+            "path": "game/scenes/playground.NavMesh.navmesh"
+          }
+        },
+        "Transform": {
+          "position": [
+            0.0,
+            1.0,
+            -1.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "id": "43329e4c-99fb-40e9-a982-f8c2910e8e4c",
+      "name": "NavMesh",
+      "parent": null,
+      "tags": []
+    }
+  ],
+  "version": 1
+}
