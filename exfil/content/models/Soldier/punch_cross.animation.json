@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "skeleton": {
+  "id": "c8c84155-133d-4bbf-b3f7-75305672dfd3",
+  "path": "game/models/Soldier/model.skeleton.json"
+ },
+ "clip": "Punch_Cross"
+}
