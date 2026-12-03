@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "material": {
+    "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+    "path": "engine/primitives/default.material.json"
+  },
+  "parameters": {
+    "albedoTexture": {
+      "id": "b21f0000-0002-4000-8000-000000000004",
+      "path": "game/textures/tracer_hot.png"
+    },
+    "specularColor": [
+      0.012,
+      0.012,
+      0.012
+    ],
+    "shininess": 1,
+    "emission": [
+      12.0,
+      6.8,
+      1.4
+    ]
+  }
+}

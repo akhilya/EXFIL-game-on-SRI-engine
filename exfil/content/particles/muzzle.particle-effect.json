@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "texture": null,
+  "settings": {
+    "appearance": 2,
+    "maxAlive": 24,
+    "rate": 0,
+    "lifetime": 0.105,
+    "speed": 0.25,
+    "radius": 0.05,
+    "spread": 0.5,
+    "lifetimeVariation": 0.3,
+    "speedVariation": 0.4,
+    "acceleration": [
+      0,
+      0,
+      0
+    ],
+    "drag": 0.0,
+    "sizeStart": 0.42,
+    "sizeEnd": 0.16,
+    "colorStart": [
+      7.0,
+      4.6,
+      1.7
+    ],
+    "colorEnd": [
+      2.8,
+      1.2,
+      0.32
+    ],
+    "opacityStart": 1.0,
+    "opacityEnd": 0.0,
+    "fadeIn": 0.0,
+    "softDistance": 0.12,
+    "shadowDensity": 0.0,
+    "blend": "additive",
+    "castShadows": false,
+    "randomRotation": true
+  }
+}
