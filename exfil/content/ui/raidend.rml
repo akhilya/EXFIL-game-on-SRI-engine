@@ -1,0 +1,19 @@
+<rml><head><title>RaidEnd</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_raidend">
+<div class="screenwin endwin">
+  <div id="endpanel" class="endpanel">
+    <div class="endhead">
+      <div id="end-status-icon" class="endicon"><img src="game/ui/icons/ui_extract.png"/></div>
+      <h1>{{title}}</h1>
+    </div>
+    <div class="endsub">{{subtitle}}</div>
+    <div class="endlines">
+      <div class="endrow" data-for="line : lines">{{line.text}}</div>
+    </div>
+    <div class="endsummary">{{summary}}</div>
+    <div class="endfoot">
+      <div id="end-restart" class="menuaction endaction"><span class="mptr">&gt;</span><span>ДАЛЕЕ / В УБЕЖИЩЕ</span></div>
+    </div>
+  </div>
+</div>
+</body></rml>

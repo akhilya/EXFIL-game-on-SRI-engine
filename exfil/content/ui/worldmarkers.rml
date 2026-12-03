@@ -1,0 +1,12 @@
+<rml><head><title>WorldMarkers</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body>
+<div class="wm hidden" id="wm-1"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-2"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-3"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-4"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-5"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-6"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-7"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-8"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-9"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-10"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-11"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-12"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-13"><img src="game/ui/icons/ui_marker.png"/></div><div class="wm hidden" id="wm-14"><img src="game/ui/icons/ui_marker.png"/></div>
+<div class="ehp hidden" id="eh-1"><div class="ehpfill" id="ehf-1"></div></div><div class="ehp hidden" id="eh-2"><div class="ehpfill" id="ehf-2"></div></div><div class="ehp hidden" id="eh-3"><div class="ehpfill" id="ehf-3"></div></div><div class="ehp hidden" id="eh-4"><div class="ehpfill" id="ehf-4"></div></div><div class="ehp hidden" id="eh-5"><div class="ehpfill" id="ehf-5"></div></div><div class="ehp hidden" id="eh-6"><div class="ehpfill" id="ehf-6"></div></div><div class="ehp hidden" id="eh-7"><div class="ehpfill" id="ehf-7"></div></div><div class="ehp hidden" id="eh-8"><div class="ehpfill" id="ehf-8"></div></div><div class="ehp hidden" id="eh-9"><div class="ehpfill" id="ehf-9"></div></div><div class="ehp hidden" id="eh-10"><div class="ehpfill" id="ehf-10"></div></div>
+<div class="exbeacon hidden" id="exbeacon"><img src="game/ui/icons/ui_extract.png"/><span id="exbeacon-txt">БУНКЕР</span></div>
+<div id="locbanner" class="locbanner hidden">
+  <div class="locbanner-band">
+    <div id="locbanner-sub" class="locbanner-sub"></div>
+    <div id="locbanner-title" class="locbanner-title"></div>
+  </div>
+</div>
+</body></rml>

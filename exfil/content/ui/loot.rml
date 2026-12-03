@@ -1,0 +1,37 @@
+<rml><head><title>Loot</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_loot">
+<div class="screenwin" id="lootwin">
+  <div class="screenhead">
+    <h1>{{containerName}}</h1>
+    <div id="loot-close" class="closebtn"><img src="game/ui/icons/ui_close.png"/></div>
+  </div>
+  <div class="invbody">
+    <div class="gridzone">
+      <div class="gridblock">
+        <div class="gridlabel"><h2>КОНТЕЙНЕР</h2></div>
+        <div class="itemgrid">
+          <div class="gcell compact" id="take-1"></div><div class="gcell compact" id="take-2"></div><div class="gcell compact" id="take-3"></div><div class="gcell compact" id="take-4"></div><div class="gcell compact" id="take-5"></div><div class="gcell compact" id="take-6"></div>
+          <div class="gcell compact" id="take-7"></div><div class="gcell compact" id="take-8"></div><div class="gcell compact" id="take-9"></div><div class="gcell compact" id="take-10"></div><div class="gcell compact" id="take-11"></div><div class="gcell compact" id="take-12"></div>
+          <div class="gcell compact" id="take-13"></div><div class="gcell compact" id="take-14"></div><div class="gcell compact" id="take-15"></div><div class="gcell compact" id="take-16"></div><div class="gcell compact" id="take-17"></div><div class="gcell compact" id="take-18"></div>
+          <div class="gcell compact" id="take-19"></div><div class="gcell compact" id="take-20"></div><div class="gcell compact" id="take-21"></div><div class="gcell compact" id="take-22"></div><div class="gcell compact" id="take-23"></div><div class="gcell compact" id="take-24"></div>
+        </div>
+      </div>
+      <div class="gridblock">
+        <div class="gridlabel gridlabel-split"><h2>РЮКЗАК</h2><span class="gridweight">{{weight}} КГ</span></div>
+        <div class="itemgrid">
+          <div class="gcell compact" id="put-1"></div><div class="gcell compact" id="put-2"></div><div class="gcell compact" id="put-3"></div><div class="gcell compact" id="put-4"></div><div class="gcell compact" id="put-5"></div><div class="gcell compact" id="put-6"></div>
+          <div class="gcell compact" id="put-7"></div><div class="gcell compact" id="put-8"></div><div class="gcell compact" id="put-9"></div><div class="gcell compact" id="put-10"></div><div class="gcell compact" id="put-11"></div><div class="gcell compact" id="put-12"></div>
+          <div class="gcell compact" id="put-13"></div><div class="gcell compact" id="put-14"></div><div class="gcell compact" id="put-15"></div><div class="gcell compact" id="put-16"></div><div class="gcell compact" id="put-17"></div><div class="gcell compact" id="put-18"></div>
+          <div class="gcell compact" id="put-19"></div><div class="gcell compact" id="put-20"></div><div class="gcell compact" id="put-21"></div><div class="gcell compact" id="put-22"></div><div class="gcell compact" id="put-23"></div><div class="gcell compact" id="put-24"></div>
+        </div>
+      </div>
+    </div>
+    <div class="inspectcol">
+      <div class="pvstage"><div id="preview-icon"></div></div>
+      <div class="pvname" id="preview-name"></div>
+      <div class="pvinfo" id="preview-info"></div>
+    </div>
+  </div>
+  <div id="loot-drag-ghost" class="drag-ghost hidden"></div>
+</div>
+</body></rml>

@@ -1,0 +1,45 @@
+<rml><head><title>Settings</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_settings">
+<div class="settingsshade">
+  <div class="settingswin" id="settingswin">
+    <div class="settingshead"><div>НАСТРОЙКИ</div></div>
+
+    <div class="setline">
+      <img class="seticon" src="game/ui/icons/ui_mouse.png"/>
+      <div class="setname">ЧУВСТВИТЕЛЬНОСТЬ</div>
+      <input id="set-sens" class="range" type="range" min="30" max="300" data-value="sensRaw"/>
+      <div class="setvalue">{{sens}}</div>
+    </div>
+
+    <div class="setline">
+      <img class="seticon" src="game/ui/icons/ui_fov.png"/>
+      <div class="setname">ПОЛЕ ЗРЕНИЯ</div>
+      <input id="set-fov" class="range" type="range" min="80" max="125" data-value="fovRaw"/>
+      <div class="setvalue">{{fov}}</div>
+    </div>
+
+    <div class="setline">
+      <img class="seticon" src="game/ui/icons/ui_sound.png"/>
+      <div class="setname">ОБЩАЯ ГРОМКОСТЬ</div>
+      <input id="set-vol" class="range" type="range" min="0" max="100" data-value="volRaw"/>
+      <div class="setvalue">{{vol}}</div>
+    </div>
+
+    <div class="setline">
+      <img class="seticon" src="game/ui/icons/ui_sound.png"/>
+      <div class="setname">МУЗЫКА</div>
+      <input id="set-mvol" class="range" type="range" min="0" max="100" data-value="mvolRaw"/>
+      <div class="setvalue">{{mvol}}</div>
+    </div>
+
+    <div class="setline">
+      <img class="seticon" src="game/ui/icons/ui_sound.png"/>
+      <div class="setname">ЗВУКИ</div>
+      <input id="set-svol" class="range" type="range" min="0" max="100" data-value="svolRaw"/>
+      <div class="setvalue">{{svol}}</div>
+    </div>
+
+    <div id="settings-close" class="settingsclose"><img src="game/ui/icons/ui_close.png"/></div>
+  </div>
+</div>
+</body></rml>

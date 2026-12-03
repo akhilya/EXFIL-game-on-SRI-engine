@@ -1,0 +1,32 @@
+<rml><head><title>HUD</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_hud">
+<div class="crosshair-h"></div>
+<div class="crosshair-v"></div>
+<div id="hitmarker" class="hitmarker hidden"><img src="game/ui/icons/ui_hit.png"/></div>
+<div id="dmgind-1" class="dmgind hidden"><img src="game/ui/icons/dmg_dir_0.png"/></div>
+<div id="dmgind-2" class="dmgind hidden"><img src="game/ui/icons/dmg_dir_0.png"/></div>
+<div id="dmgind-3" class="dmgind hidden"><img src="game/ui/icons/dmg_dir_0.png"/></div>
+<div id="dmgind-4" class="dmgind hidden"><img src="game/ui/icons/dmg_dir_0.png"/></div>
+
+<div id="timerhud" class="timerhud">
+  <img src="game/ui/icons/ui_timer.png"/>
+  <span>{{raidTimer}}</span>
+</div>
+<div id="moneyhud" class="moneyhud hidden">
+  <img src="game/ui/icons/ui_money.png"/>
+  <span>{{money}}</span>
+</div>
+
+<div id="stealthicon" class="stealthicon hidden"></div>
+
+<div id="hud-ecg" class="hud-ecg">
+  <div id="hud-ecg-img"><img src="game/ui/ecg/ecg_fine_f0.png"/></div>
+  <div id="hud-ecg-label" class="hud-ecg-label cond-fine">{{conditionText}}</div>
+</div>
+
+<div class="ammotext"><span class="ammo-weapon">{{weaponName}}</span><span class="ammo-mag">{{magAmmo}}</span><span class="slash">/</span><span class="ammo-pool">{{poolAmmo}}</span></div>
+
+<div id="interactprompt" class="prompt hidden"><img src="game/ui/icons/ui_key_e.png"/><span>{{interactHint}}</span></div>
+<div id="extractprompt" class="prompt extract hidden"><img src="game/ui/icons/ui_extract.png"/><span>{{extractHint}}</span></div>
+<div class="warntime hidden" id="warntime">{{raidTimer}}</div>
+</body></rml>

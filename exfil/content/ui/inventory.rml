@@ -1,0 +1,66 @@
+<rml><head><title>Inventory</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_inventory">
+<div class="screenwin" id="inventorywin">
+  <div class="screenhead">
+    <h1>ИНВЕНТАРЬ</h1>
+    <div id="inventory-close" class="closebtn"><img src="game/ui/icons/ui_close.png"/></div>
+  </div>
+
+  <div class="invtop">
+    <div class="invtop-ecg">
+      <div id="inv-ecg-img"><img src="game/ui/ecg/ecg_fine_f0.png"/></div>
+      <div id="inv-ecg-status" class="ecg-status cond-fine">{{conditionText}}</div>
+    </div>
+    <div class="invtop-equip">
+      <div class="eqcard" id="eq-primary"></div>
+      <div class="eqcard" id="eq-secondary"></div>
+      <div class="eqcard" id="eq-armor"></div>
+    </div>
+    <div class="invtop-meta">
+      <div>ВЕС <b>{{weight}} КГ</b></div>
+      <div><b>{{money}} ₽</b></div>
+    </div>
+  </div>
+
+  <div class="invbody">
+    <div class="gridzone">
+      <div class="gridblock" id="stashcol">
+        <div id="stashcol-inner">
+          <div class="gridlabel"><h2>ХРАНИЛИЩЕ</h2></div>
+          <div class="itemgrid">
+            <div class="gcell compact invrow" id="stash-1"></div><div class="gcell compact invrow" id="stash-2"></div><div class="gcell compact invrow" id="stash-3"></div><div class="gcell compact invrow" id="stash-4"></div><div class="gcell compact invrow" id="stash-5"></div><div class="gcell compact invrow" id="stash-6"></div>
+            <div class="gcell compact invrow" id="stash-7"></div><div class="gcell compact invrow" id="stash-8"></div><div class="gcell compact invrow" id="stash-9"></div><div class="gcell compact invrow" id="stash-10"></div><div class="gcell compact invrow" id="stash-11"></div><div class="gcell compact invrow" id="stash-12"></div>
+            <div class="gcell compact invrow" id="stash-13"></div><div class="gcell compact invrow" id="stash-14"></div><div class="gcell compact invrow" id="stash-15"></div><div class="gcell compact invrow" id="stash-16"></div><div class="gcell compact invrow" id="stash-17"></div><div class="gcell compact invrow" id="stash-18"></div>
+            <div class="gcell compact invrow" id="stash-19"></div><div class="gcell compact invrow" id="stash-20"></div><div class="gcell compact invrow" id="stash-21"></div><div class="gcell compact invrow" id="stash-22"></div><div class="gcell compact invrow" id="stash-23"></div><div class="gcell compact invrow" id="stash-24"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gridblock">
+        <div class="gridlabel"><h2>РЮКЗАК</h2></div>
+        <div class="itemgrid">
+          <div class="gcell invrow" id="inv-1"></div><div class="gcell invrow" id="inv-2"></div><div class="gcell invrow" id="inv-3"></div><div class="gcell invrow" id="inv-4"></div><div class="gcell invrow" id="inv-5"></div><div class="gcell invrow" id="inv-6"></div>
+          <div class="gcell invrow" id="inv-7"></div><div class="gcell invrow" id="inv-8"></div><div class="gcell invrow" id="inv-9"></div><div class="gcell invrow" id="inv-10"></div><div class="gcell invrow" id="inv-11"></div><div class="gcell invrow" id="inv-12"></div>
+          <div class="gcell invrow" id="inv-13"></div><div class="gcell invrow" id="inv-14"></div><div class="gcell invrow" id="inv-15"></div><div class="gcell invrow" id="inv-16"></div><div class="gcell invrow" id="inv-17"></div><div class="gcell invrow" id="inv-18"></div>
+          <div class="gcell invrow" id="inv-19"></div><div class="gcell invrow" id="inv-20"></div><div class="gcell invrow" id="inv-21"></div><div class="gcell invrow" id="inv-22"></div><div class="gcell invrow" id="inv-23"></div><div class="gcell invrow" id="inv-24"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="inspectcol">
+      <div class="pvstage"><div id="inv-preview-icon"></div></div>
+      <div class="pvname" id="inv-preview-name"></div>
+      <div class="pvinfo" id="inv-preview-info"></div>
+      <div class="useprogress hidden" id="useprogress"><div id="useprogress-fill"></div></div>
+      <div class="actionbtn hidden" id="action-use"><span class="mptr">&gt;</span><span>[E] ИСПОЛЬЗОВАТЬ</span></div>
+      <div class="actionbtn hidden" id="action-equip-primary"><span class="mptr">&gt;</span><span>В ОСНОВНОЙ</span></div>
+      <div class="actionbtn hidden" id="action-equip-secondary"><span class="mptr">&gt;</span><span>В ВТОРОЙ</span></div>
+      <div class="actionbtn hidden" id="action-equip-armor"><span class="mptr">&gt;</span><span>НАДЕТЬ БРОНЮ</span></div>
+      <div class="actionbtn hidden" id="action-unequip"><span class="mptr">&gt;</span><span>[E] СНЯТЬ</span></div>
+      <div class="actionbtn hidden" id="action-to-inventory"><span class="mptr">&gt;</span><span>В РЮКЗАК</span></div>
+      <div class="actionbtn hidden" id="action-to-stash"><span class="mptr">&gt;</span><span>В ХРАНИЛИЩЕ</span></div>
+    </div>
+  </div>
+  <div id="inv-drag-ghost" class="drag-ghost hidden"></div>
+</div>
+</body></rml>

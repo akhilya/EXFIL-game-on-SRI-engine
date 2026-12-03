@@ -1,0 +1,23 @@
+<rml><head><title>Menu</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_menu">
+<div id="mainmenu" class="mainscreen hidden">
+  <div class="main-wrap">
+    <div class="brand-title">EXFIL</div>
+    <div class="mainactions">
+      <div id="menu-enter" class="menuaction"><span class="mptr">&gt;</span><span>ВОЙТИ В УБЕЖИЩЕ</span></div>
+      <div id="menu-settings" class="menuaction"><span class="mptr">&gt;</span><span>НАСТРОЙКИ</span></div>
+      <div id="menu-quit" class="menuaction danger"><span class="mptr">&gt;</span><span>ВЫХОД</span></div>
+    </div>
+  </div>
+</div>
+
+<div id="pausemenu" class="pausescreen hidden">
+  <div class="pausebox">
+    <div class="pausehead"><div>{{pauseTitle}}</div></div>
+    <div id="pause-resume" class="menuaction"><span class="mptr">&gt;</span><span>ПРОДОЛЖИТЬ</span></div>
+    <div id="pause-settings" class="menuaction"><span class="mptr">&gt;</span><span>НАСТРОЙКИ</span></div>
+    <div id="pause-hub" class="menuaction"><span class="mptr">&gt;</span><span>В УБЕЖИЩЕ</span></div>
+    <div id="pause-quit" class="menuaction danger"><span class="mptr">&gt;</span><span>ВЫХОД</span></div>
+  </div>
+</div>
+</body></rml>

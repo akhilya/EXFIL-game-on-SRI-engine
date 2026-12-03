@@ -1,0 +1,39 @@
+<rml><head><title>Trader</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_trader">
+<div class="screenwin">
+  <div class="screenhead">
+    <h1>{{shopTitle}}</h1>
+    <div class="headmoney"><img src="game/ui/icons/ui_money.png"/><span>{{money}} ₽</span></div>
+    <div id="trader-close" class="closebtn"><img src="game/ui/icons/ui_close.png"/></div>
+  </div>
+  <div class="invbody">
+    <div class="gridzone">
+      <div class="gridblock">
+        <div class="gridlabel"><h2>КУПИТЬ</h2></div>
+        <div class="itemgrid">
+          <div class="gcell compact" id="buy-1"></div><div class="gcell compact" id="buy-2"></div><div class="gcell compact" id="buy-3"></div><div class="gcell compact" id="buy-4"></div><div class="gcell compact" id="buy-5"></div><div class="gcell compact" id="buy-6"></div>
+          <div class="gcell compact" id="buy-7"></div><div class="gcell compact" id="buy-8"></div><div class="gcell compact" id="buy-9"></div><div class="gcell compact" id="buy-10"></div><div class="gcell compact" id="buy-11"></div><div class="gcell compact" id="buy-12"></div>
+        </div>
+      </div>
+
+      <div class="gridblock">
+        <div class="gridlabel"><h2>РЮКЗАК / ПРОДАТЬ</h2></div>
+        <div class="itemgrid">
+          <div class="gcell compact" id="sell-1"></div><div class="gcell compact" id="sell-2"></div><div class="gcell compact" id="sell-3"></div><div class="gcell compact" id="sell-4"></div><div class="gcell compact" id="sell-5"></div><div class="gcell compact" id="sell-6"></div>
+          <div class="gcell compact" id="sell-7"></div><div class="gcell compact" id="sell-8"></div><div class="gcell compact" id="sell-9"></div><div class="gcell compact" id="sell-10"></div><div class="gcell compact" id="sell-11"></div><div class="gcell compact" id="sell-12"></div>
+          <div class="gcell compact" id="sell-13"></div><div class="gcell compact" id="sell-14"></div><div class="gcell compact" id="sell-15"></div><div class="gcell compact" id="sell-16"></div><div class="gcell compact" id="sell-17"></div><div class="gcell compact" id="sell-18"></div>
+          <div class="gcell compact" id="sell-19"></div><div class="gcell compact" id="sell-20"></div><div class="gcell compact" id="sell-21"></div><div class="gcell compact" id="sell-22"></div><div class="gcell compact" id="sell-23"></div><div class="gcell compact" id="sell-24"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="inspectcol">
+      <div class="pvstage"><div id="trader-preview-icon"></div></div>
+      <div class="pvname" id="trader-preview-name"></div>
+      <div class="pvinfo" id="trader-preview-info"></div>
+      <div class="actionbtn hidden" id="trader-action-buy"><span class="mptr">&gt;</span><span id="trader-buy-label">КУПИТЬ</span></div>
+      <div class="actionbtn hidden" id="trader-action-sell"><span class="mptr">&gt;</span><span id="trader-sell-label">ПРОДАТЬ</span></div>
+    </div>
+  </div>
+</div>
+</body></rml>

@@ -1,0 +1,580 @@
+/* theme.rcss - EXFIL UI: Resident Evil / PS1 (TT2020 Style E).
+   Scaled strictly for 818dp x 460dp (dpRatio = pixelHeight / 460):
+   all 24 slots (6x4) fit on screen without clipping at any resolution. */
+
+@spritesheet psxui {
+    src: game/ui/grunge/psx_select.png;
+    psxframe: 0px 0px 64px 64px;
+    psxframe-inner: 12px 12px 40px 40px;
+}
+
+@spritesheet psxpanel {
+    src: game/ui/grunge/psx_panel.png;
+    panel-outer: 0px 0px 64px 64px;
+    panel-inner: 10px 10px 44px 44px;
+}
+
+@spritesheet psxpanelred {
+    src: game/ui/grunge/psx_panel_red.png;
+    panelred-outer: 0px 0px 64px 64px;
+    panelred-inner: 10px 10px 44px 44px;
+}
+
+@spritesheet psxpanelgreen {
+    src: game/ui/grunge/psx_panel_green.png;
+    panelgreen-outer: 0px 0px 64px 64px;
+    panelgreen-inner: 10px 10px 44px 44px;
+}
+
+@spritesheet psxslot {
+    src: game/ui/grunge/psx_slot.png;
+    slot-outer: 0px 0px 64px 64px;
+    slot-inner: 8px 8px 48px 48px;
+}
+
+@spritesheet psxslotempty {
+    src: game/ui/grunge/psx_slot_empty.png;
+    slotempty-outer: 0px 0px 64px 64px;
+    slotempty-inner: 8px 8px 48px 48px;
+}
+
+@spritesheet psxbtn {
+    src: game/ui/grunge/psx_btn.png;
+    btn-outer: 0px 0px 64px 32px;
+    btn-inner: 6px 5px 52px 22px;
+}
+
+@spritesheet psxbtnhover {
+    src: game/ui/grunge/psx_btn_hover.png;
+    btnh-outer: 0px 0px 64px 32px;
+    btnh-inner: 6px 5px 52px 22px;
+}
+
+@spritesheet psxstage {
+    src: game/ui/grunge/psx_stage.png;
+    stage-bg: 0px 0px 128px 128px;
+}
+
+body {
+    font-family: "PT Sans Narrow";
+    font-weight: normal;
+    color: #e2d6b4;
+    font-size: 12dp;
+    font-effect: glow(0px 4px 0px 0px #dfd07874);
+}
+
+h1, .pausehead div, .settingshead div {
+    font-family: "Press Start 2P";
+    font-weight: normal;
+    font-effect: glow(1px 5px 0px 0px #edd23eb8);
+}
+
+.pvname, .maprow, .actionbtn, .menuaction span {
+    font-effect: glow(0px 4px 0px 0px #e6d47882);
+}
+
+h2, .ecg-status, .ammotext, .timerhud, .moneyhud, .setvalue, .gcnt, .gprice, .invtop-meta, .eqcard-lbl, .eqcard-mag, .mapmeta, .gridweight, .pvrow b {
+    font-effect: glow(0px 4px 0px 0px #e4ce6888);
+}
+
+/* ---------- общие элементы ---------- */
+h1 { color: #f0e05a; font-size: 18dp; letter-spacing: 2.2dp; margin: 0dp; }
+h2 { color: #9c8670; font-size: 9dp; letter-spacing: 1dp; margin: 0dp; }
+
+.mptr {
+    display: inline-block;
+    width: 16dp;
+    color: #c83428;
+    opacity: 0.0;
+    font-size: 14dp;
+    margin-right: 5dp;
+    flex-shrink: 0;
+}
+
+/* ---------- главное меню (минимализм) ---------- */
+.mainscreen {
+    position: absolute; top: 0dp; left: 0dp; right: 0dp; bottom: 0dp;
+    background-color: #0b0a09;
+    display: flex; align-items: center; justify-content: center;
+}
+.pausescreen { position: absolute; top: 0dp; left: 0dp; right: 0dp; bottom: 0dp; }
+
+.main-wrap {
+    display: flex; flex-direction: column; align-items: flex-start;
+    width: 280dp;
+}
+.brand-title {
+    color: #f2e44e;
+    font-size: 36dp;
+    letter-spacing: 6dp;
+    font-effect: glow(1px 6px 0px 0px #f0d82cc8);
+    margin-bottom: 24dp;
+    padding-left: 21dp;
+}
+
+.mainactions {
+    display: flex; flex-direction: column; width: 100%;
+}
+.menuaction {
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: #9e8e7a;
+    padding: 5dp 0dp;
+    margin-bottom: 4dp;
+    background-color: #00000000;
+}
+.menuaction span {
+    font-size: 14dp;
+    letter-spacing: 1.5dp;
+}
+.menuaction:hover {
+    color: #f5e86a;
+    background-color: #00000000;
+}
+.menuaction:hover span {
+    font-effect: glow(1px 5px 0px 0px #f2dc44be);
+}
+.menuaction:hover .mptr {
+    opacity: 1.0;
+}
+.menuaction.danger { color: #9c6a60; }
+.menuaction.danger:hover { color: #f0b8ae; }
+
+/* ---------- пауза ---------- */
+.pausescreen {
+    position: absolute; top: 0dp; left: 0dp; right: 0dp; bottom: 0dp;
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+    background-color: #070504ea;
+    decorator: ninepatch(panel-outer, panel-inner) border-box;
+}
+.pausebox {
+    width: 310dp;
+    display: flex; flex-direction: column; align-items: flex-start;
+    padding: 0dp;
+}
+.pausehead { padding-bottom: 8dp; margin-bottom: 10dp; }
+.pausehead div { color: #f0e05a; font-size: 20dp; letter-spacing: 2.5dp; }
+
+/* ---------- настройки ---------- */
+.settingsshade {
+    position: absolute; top: 0dp; left: 0dp; right: 0dp; bottom: 0dp;
+    display: flex; align-items: center; justify-content: center;
+    background-color: #070504dc;
+}
+.settingswin {
+    position: relative;
+    width: 540dp; max-width: 86%;
+    padding: 20dp 24dp 18dp;
+    decorator: ninepatch(panel-outer, panel-inner) border-box;
+}
+.settingshead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12dp;
+}
+.settingshead div { color: #f0e05a; font-size: 20dp; letter-spacing: 2.5dp; }
+.settingsclose {
+    position: absolute; top: 18dp; right: 22dp; width: 26dp; height: 26dp;
+    display: flex; align-items: center; justify-content: center;
+    decorator: ninepatch(btn-outer, btn-inner) border-box;
+}
+.settingsclose img { width: 12dp; height: 12dp; margin: 0dp; opacity: 0.85; }
+.settingsclose:hover { decorator: ninepatch(btnh-outer, btnh-inner) border-box; }
+.settingsclose:hover img { opacity: 1.0; }
+
+.setline {
+    display: flex;
+    align-items: center;
+    height: 38dp;
+}
+.seticon { width: 16dp; height: 16dp; margin-right: 10dp; flex-shrink: 0; opacity: 0.82; }
+.setname {
+    width: 196dp; flex-shrink: 0;
+    color: #c2b39c; font-size: 12dp; letter-spacing: 0.6dp;
+}
+.setline input.range { flex: 1; height: 16dp; margin-right: 12dp; }
+.setvalue {
+    width: 52dp; text-align: right; flex-shrink: 0;
+    color: #e8dcc6; font-size: 11dp;
+}
+input.range { background-color: #0a070588; padding: 0dp; }
+input.range slidertrack { background-color: #24160fa8; height: 4dp; margin: 5dp 4dp; }
+input.range sliderbar { width: 11dp; background-color: #a8281e; border-radius: 0dp; }
+input.range sliderbar:hover { background-color: #cf3428; }
+input.range sliderarrowdec, input.range sliderarrowinc { width: 0dp; }
+
+/* ---------- HUD ---------- */
+.crosshair-h {
+    position: absolute; top: 50%; left: 50%; width: 10dp; height: 2dp;
+    margin-left: -5dp; margin-top: -1dp; background-color: #e4d8c488;
+}
+.crosshair-v {
+    position: absolute; top: 50%; left: 50%; width: 2dp; height: 10dp;
+    margin-left: -1dp; margin-top: -5dp; background-color: #e4d8c488;
+}
+.hitmarker {
+    position: absolute; top: 50%; left: 50%; width: 26dp; height: 26dp;
+    margin-left: -13dp; margin-top: -13dp;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0.92;
+}
+.hitmarker img { width: 22dp; height: 22dp; }
+.hitmarker.head { opacity: 1.0; }
+.hitmarker.head img { width: 26dp; height: 26dp; }
+
+.timerhud, .moneyhud {
+    position: absolute; top: 14dp; left: 40%; width: 20%;
+    display: flex; align-items: center; justify-content: center;
+    color: #f0e272; font-size: 12dp; letter-spacing: 1dp;
+    font-effect: glow(0px 4px 0px 0px #ead04c96);
+}
+.timerhud img, .moneyhud img { width: 14dp; height: 14dp; margin-right: 6dp; margin-top: 0dp; flex-shrink: 0; }
+.moneyhud { color: #f2c64c; font-effect: glow(0px 4px 0px 0px #eec03aa8); }
+
+.stealthicon {
+    position: absolute; left: 20dp; bottom: 68dp; width: 24dp; height: 24dp;
+    display: flex; align-items: center; justify-content: center;
+    opacity: 0.9;
+}
+.stealthicon img { width: 22dp; height: 22dp; }
+
+.hud-ecg { position: absolute; left: 20dp; bottom: 16dp; width: 102dp; opacity: 0.88; }
+.hud-ecg img { width: 100dp; height: 28dp; display: block; }
+.hud-ecg-label {
+    font-size: 8.5dp; margin-top: 2dp;
+    letter-spacing: 0.8dp; font-effect: glow(0px 3px 0px 0px #7ad88078);
+}
+.cond-fine { color: #56cf68; }
+.cond-caution { color: #dfa834; }
+.cond-danger { color: #d63228; }
+
+.ammotext {
+    position: absolute; right: 22dp; bottom: 16dp;
+    display: flex; align-items: baseline; justify-content: flex-end;
+    color: #f0e272; font-size: 18dp; letter-spacing: 1dp; text-align: right;
+    font-effect: glow(0px 4px 0px 0px #ead24e9a);
+}
+.ammotext .ammo-weapon {
+    font-size: 12dp;
+    color: #e8d882; letter-spacing: 0.8dp; margin-right: 10dp;
+    font-effect: glow(0px 4px 0px 0px #e8d05490);
+}
+.ammotext .slash { color: #8c7862; margin: 0dp 3dp; font-size: 12dp; }
+.ammotext .ammo-pool { color: #b4a28c; font-size: 12dp; }
+
+.prompt {
+    position: absolute; left: 25%; bottom: 64dp; width: 50%;
+    padding: 6dp 12dp;
+    display: flex; align-items: center; justify-content: center;
+    color: #f2e69c; font-size: 12.5dp; letter-spacing: 0.6dp;
+    font-effect: glow(0px 4px 0px 0px #ead65c96);
+    background-color: #0b0705b8;
+}
+.prompt img { width: 18dp; height: 18dp; margin-right: 8dp; margin-top: 0dp; flex-shrink: 0; }
+.prompt.extract { color: #68ec7c; font-effect: glow(0px 4px 0px 0px #4ce064b0); }
+
+.warntime.dim { opacity: 0.0; }
+.warntime {
+    position: absolute; top: 40dp; left: 40%; width: 20%; text-align: center;
+    color: #e8382c; font-size: 11.5dp; letter-spacing: 1.8dp;
+    font-effect: glow(1px 5px 0px 0px #e0281ec0);
+}
+
+/* ---------- рабочие экраны (818dp x 460dp) ---------- */
+.screenwin {
+    position: absolute; top: 0dp; left: 0dp; right: 0dp; bottom: 0dp;
+    background-color: #080504eb;
+    padding: 12dp 20dp 12dp;
+}
+.screenhead {
+    display: flex; align-items: center;
+    height: 28dp; margin-bottom: 8dp;
+}
+.screenhead h1 { flex: 1; }
+.headmoney {
+    display: flex; align-items: center;
+    margin-right: 12dp;
+    color: #d8a648; font-size: 11dp;
+}
+.headmoney img { width: 14dp; height: 14dp; margin-right: 6dp; margin-top: 0dp; flex-shrink: 0; }
+.closebtn {
+    width: 26dp; height: 26dp; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    decorator: ninepatch(btn-outer, btn-inner) border-box;
+}
+.closebtn img { width: 12dp; height: 12dp; margin: 0dp; opacity: 0.85; }
+.closebtn:hover { decorator: ninepatch(btnh-outer, btnh-inner) border-box; }
+.closebtn:hover img { opacity: 1.0; }
+
+/* ---------- верхняя полоса инвентаря ---------- */
+.invtop { display: flex; align-items: center; margin-bottom: 10dp; }
+.invtop-ecg { width: 122dp; margin-right: 12dp; }
+.invtop-ecg img { width: 116dp; height: 30dp; display: block; }
+.ecg-status { font-size: 8.5dp; letter-spacing: 0.8dp; margin-top: 2dp; }
+
+.invtop-equip { display: flex; flex: 1; }
+.eqcard {
+    display: flex; align-items: center;
+    width: 138dp; height: 46dp; margin-right: 8dp; padding: 4dp 6dp;
+    decorator: ninepatch(slot-outer, slot-inner) border-box;
+}
+.eqcard.empty {
+    decorator: ninepatch(slotempty-outer, slotempty-inner) border-box;
+    opacity: 0.88;
+}
+.eqcard:hover { decorator: ninepatch(psxframe, psxframe-inner) border-box; }
+.eqcard.active { decorator: ninepatch(psxframe, psxframe-inner) border-box; }
+.eqcard.selected { decorator: ninepatch(psxframe, psxframe-inner) border-box; }
+.eqcard.dragging { opacity: 0.35; }
+
+.eqcard-slot {
+    width: 36dp; height: 36dp; margin-right: 6dp; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+}
+.eqcard-slot.empty {
+    decorator: ninepatch(slotempty-outer, slotempty-inner) border-box;
+}
+.eqcard-img { width: 34dp; height: 34dp; }
+.eqcard-info { flex: 1; }
+.eqcard-lbl { color: #9e8770; font-size: 7.5dp; }
+.eqcard-val {
+    color: #e4d8c4; font-size: 10dp;
+    line-height: 1.15; margin-top: 1dp;
+}
+.eqcard-val.muted { color: #7c6b5a; }
+.eqcard-mag { color: #c8984c; font-size: 8.5dp; margin-top: 1dp; }
+
+.invtop-meta { text-align: right; width: 124dp; }
+.invtop-meta div { color: #9e8770; font-size: 9dp; margin-bottom: 3dp; }
+.invtop-meta b { color: #e8dcc6; font-weight: normal; }
+
+/* ---------- СЕТКА 3D-ПРЕДМЕТОВ (полные 6x4 = 24 слота в 818x460) ---------- */
+.invbody { display: flex; width: 100%; }
+.gridzone { flex: 1; display: flex; }
+.gridblock { width: 276dp; margin-right: 14dp; }
+.gridlabel { margin-bottom: 5dp; }
+.gridlabel-split { display: flex; align-items: center; justify-content: space-between; }
+.gridweight { color: #b4a28c; font-size: 8.5dp; }
+.itemgrid {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.gcell {
+    position: relative;
+    width: 43dp; height: 43dp;
+    margin-right: 3dp; margin-bottom: 3dp;
+    decorator: ninepatch(slot-outer, slot-inner) border-box;
+}
+.gcell.empty {
+    opacity: 0.90;
+    decorator: ninepatch(slotempty-outer, slotempty-inner) border-box;
+}
+.gcell:hover { decorator: ninepatch(psxframe, psxframe-inner) border-box; }
+.gcell.empty:hover { decorator: ninepatch(slotempty-outer, slotempty-inner) border-box; }
+.gcell.selected { decorator: ninepatch(psxframe, psxframe-inner) border-box; }
+.gcell.dragging { opacity: 0.35; }
+
+.gicon { width: 34dp; height: 34dp; margin: 4dp auto 0dp; display: block; }
+.gcnt {
+    position: absolute; right: 3dp; bottom: 2dp;
+    color: #ece0cc; font-size: 7.5dp;
+}
+.gprice {
+    position: absolute; left: 3dp; bottom: 2dp;
+    color: #d8a648; font-size: 7dp;
+}
+.grar-dot { position: absolute; left: 4dp; top: 4dp; width: 3dp; height: 3dp; }
+.grar1 { background-color: #7e6e5c; }
+.grar2 { background-color: #d8cab2; }
+.grar3 { background-color: #56c866; }
+.grar4 { background-color: #d8a238; }
+
+/* ---------- правая панель осмотра 3D-предмета ---------- */
+.inspectcol { width: 196dp; text-align: center; padding-left: 12dp; }
+.pvstage {
+    position: relative; width: 112dp; height: 112dp; margin: 2dp auto 6dp;
+    decorator: image(stage-bg fill);
+}
+.pvicon { width: 92dp; height: 92dp; margin: 10dp auto; display: block; }
+.pvname { color: #ece0cc; font-size: 13dp; margin: 2dp 0dp 6dp; letter-spacing: 0.4dp; }
+.pvinfo { text-align: left; margin-bottom: 8dp; min-height: 44dp; }
+.pvrow {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 2dp 4dp; font-size: 10dp;
+}
+.pvrow span { color: #8c7a66; }
+.pvrow b { color: #e4d8c4; font-size: 9.5dp; font-weight: normal; }
+.pvrow-compat { align-items: flex-start; }
+.pvrow-compat b { text-align: right; max-width: 118dp; line-height: 1.15; }
+
+.actionbtn {
+    display: flex; align-items: center;
+    width: 184dp; min-height: 26dp; margin: 3dp auto; padding: 4dp 8dp;
+    text-align: left;
+    color: #dcd0bc; font-size: 10.5dp; letter-spacing: 0.4dp;
+    decorator: ninepatch(btn-outer, btn-inner) border-box;
+}
+.actionbtn:hover {
+    color: #f5e86a;
+    font-effect: glow(1px 5px 0px 0px #f2dc44be);
+    decorator: ninepatch(btnh-outer, btnh-inner) border-box;
+}
+.actionbtn:hover .mptr { opacity: 1.0; }
+.actionbtn.disabled {
+    opacity: 0.45;
+    color: #8c7a66;
+}
+.actionbtn.disabled:hover {
+    color: #8c7a66;
+    font-effect: none;
+    decorator: ninepatch(btn-outer, btn-inner) border-box;
+}
+.actionbtn.disabled:hover .mptr { opacity: 0.0; }
+.useprogress {
+    width: 184dp; height: 5dp; margin: 4dp auto;
+    background-color: #120c09aa;
+}
+#useprogress-fill { width: 0%; height: 5dp; background-color: #56c866; }
+
+/* ---------- перетаскиваемый 3D-спрайт (Drag Ghost) ---------- */
+.drag-ghost {
+    position: absolute;
+    width: 44dp; height: 44dp;
+    pointer-events: none;
+    opacity: 0.92;
+    z-index: 999;
+}
+.drag-ghost img { width: 44dp; height: 44dp; display: block; }
+
+/* ---------- торговец (переиспользует 3-колоночную сетку .invbody + .inspectcol) ---------- */
+
+/* ---------- деплой ---------- */
+.deploylayout { width: 440dp; margin: 24dp auto 0dp; }
+.maprow {
+    min-height: 46dp; padding: 10dp 14dp 8dp; margin-bottom: 8dp;
+    color: #dcd0bc; font-size: 14dp; letter-spacing: 0.8dp;
+    decorator: ninepatch(btn-outer, btn-inner) border-box;
+}
+.maprow-head { display: flex; align-items: center; }
+.maprow:hover {
+    color: #f5e86a;
+    font-effect: glow(1px 5px 0px 0px #f2dc44be);
+    decorator: ninepatch(btnh-outer, btnh-inner) border-box;
+}
+.maprow:hover .mptr { opacity: 1.0; }
+.mapmeta { color: #a68e74; font-size: 9dp; margin-left: 21dp; margin-top: 3dp; }
+
+/* ---------- итоги рейда (адаптивное масштабирование) ---------- */
+.endwin {
+    background-color: #070403f2;
+    display: flex; align-items: center; justify-content: center;
+    padding: 0dp;
+}
+.endpanel {
+    display: flex; flex-direction: column;
+    padding: 18dp 22dp;
+    decorator: ninepatch(panel-outer, panel-inner) border-box;
+}
+.endpanel.end-extracted {
+    width: 580dp; max-width: 90%;
+    height: 384dp; max-height: 88%;
+    decorator: ninepatch(panelgreen-outer, panelgreen-inner) border-box;
+}
+.endpanel.end-dead {
+    width: 100%; height: 100%;
+    max-width: 100%; max-height: 100%;
+    padding: 24dp;
+    align-items: center; justify-content: center;
+    background-color: #160504f6;
+    decorator: ninepatch(panelred-outer, panelred-inner) border-box;
+}
+.endhead { display: flex; align-items: center; margin-bottom: 6dp; flex-shrink: 0; }
+.endpanel.end-dead .endhead { justify-content: center; margin-bottom: 10dp; }
+.endicon {
+    width: 28dp; height: 28dp; margin-right: 10dp; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+}
+.endicon img { width: 26dp; height: 26dp; }
+.endpanel.end-dead .endicon { width: 34dp; height: 34dp; margin-right: 12dp; }
+.endpanel.end-dead .endicon img { width: 32dp; height: 32dp; }
+.endhead h1 { font-size: 20dp; letter-spacing: 2dp; }
+.endpanel.end-dead .endhead h1 { font-size: 26dp; letter-spacing: 3dp; color: #e8382c; font-effect: glow(1px 6px 0px 0px #e0281ec8); }
+.endpanel.end-extracted .endhead h1 { color: #68ec7c; font-effect: glow(1px 5px 0px 0px #4ce064b0); }
+.endsub { color: #a6927c; font-size: 10.5dp; margin-bottom: 8dp; flex-shrink: 0; }
+.endpanel.end-dead .endsub { text-align: center; font-size: 12dp; color: #cca89c; margin-bottom: 14dp; }
+.endlines {
+    flex: 1; min-height: 0; overflow-y: auto; overflow-x: hidden;
+    display: flex; flex-wrap: wrap; align-content: flex-start;
+    margin-bottom: 8dp; padding-right: 6dp;
+}
+.endpanel.end-dead .endlines { display: none; }
+.endrow { width: 48%; margin-right: 2%; color: #d6c8b2; font-size: 10dp; padding: 3dp 2dp; }
+.endsummary { color: #e8dcc4; font-size: 10.5dp; padding: 6dp 2dp 4dp; flex-shrink: 0; }
+.endpanel.end-dead .endsummary { text-align: center; font-size: 10.5dp; color: #b49c88; margin-bottom: 20dp; }
+.endfoot { display: flex; align-items: center; justify-content: flex-end; padding-top: 4dp; flex-shrink: 0; }
+.endpanel.end-dead .endfoot { justify-content: center; width: 100%; }
+.endaction { width: 230dp; margin-top: 0dp; }
+.endpanel.end-dead .endaction { width: auto; min-width: 220dp; padding: 9dp 26dp 9dp 18dp; justify-content: center; }
+
+.dmgind { position: absolute; width: 28dp; height: 28dp; margin-left: -14dp; margin-top: -14dp; pointer-events: none; }
+.dmgind img { width: 28dp; height: 28dp; }
+
+/* ---------- мировое UI ---------- */
+.wm { position: absolute; width: 15dp; height: 15dp; margin-left: -7.5dp; margin-top: -7.5dp; }
+.wm img { width: 15dp; height: 15dp; }
+.wm.near { width: 19dp; height: 19dp; margin-left: -9.5dp; margin-top: -9.5dp; }
+.wm.near img { width: 19dp; height: 19dp; }
+.ehp {
+    position: absolute; width: 46dp; height: 4dp; margin-left: -23dp; margin-top: -2dp;
+    background-color: #0b0705b8;
+}
+.ehpfill { width: 46dp; height: 4dp; background-color: #b8281e; }
+.ehpfill.fac-scavs { background-color: #c88c34; }
+.ehpfill.fac-raiders { background-color: #b8281e; }
+
+.exbeacon {
+    position: absolute; display: flex; align-items: center; justify-content: center;
+    margin-left: -48dp; margin-top: -11dp; width: 96dp; height: 22dp;
+    background-color: #081209c8;
+    color: #68ec7c; font-size: 8.5dp; letter-spacing: 0.6dp;
+    font-effect: glow(0px 4px 0px 0px #4ce064b0);
+}
+.exbeacon img { width: 13dp; height: 13dp; margin-right: 4dp; flex-shrink: 0; }
+
+.screenwin.g1 { margin-left: -3dp; opacity: 0.68; }
+.screenwin.g2 { margin-left: 2dp; opacity: 0.88; }
+.screenwin.g3 { margin-left: -1dp; opacity: 0.96; }
+
+/* Скрытие должно быть в самом низу, чтобы display: flex выше не перебивал .hidden */
+.hidden,
+.prompt.hidden,
+.timerhud.hidden,
+.moneyhud.hidden,
+.stealthicon.hidden,
+.hitmarker.hidden,
+.dmgind.hidden,
+.warntime.hidden,
+.actionbtn.hidden,
+.maprow.hidden,
+.gcell.hidden,
+.gridblock.hidden,
+.mainscreen.hidden,
+.pausescreen.hidden,
+.useprogress.hidden,
+.drag-ghost.hidden,
+.wm.hidden,
+.ehp.hidden,
+.exbeacon.hidden,
+.locbanner.hidden { display: none; }
+
+/*
+UI icon attribution:
+3D PS1 item sprites are procedurally rendered in tools/genicons.py.
+System icons are procedural PSX/rusty assets in tools/genuiassets.py.
+Font: TT2020 Style E (SIL Open Font License 1.1).
+*/

@@ -1,0 +1,15 @@
+<rml><head><title>Deploy</title><link type="text/rcss" href="engine/ui/base.rcss"/><link type="text/rcss" href="theme.rcss"/></head>
+<body data-model="exfil_deploy">
+<div class="screenwin deploywin">
+  <div class="screenhead">
+    <h1>ВЫБОР ЗОНЫ</h1>
+    <div id="deploy-close" class="closebtn"><img src="game/ui/icons/ui_close.png"/></div>
+  </div>
+  <div class="deploylayout">
+    <div class="maprow hidden" id="map-1"></div>
+    <div class="maprow hidden" id="map-2"></div>
+    <div class="maprow hidden" id="map-3"></div>
+    <div class="maprow hidden" id="map-4"></div>
+  </div>
+</div>
+</body></rml>
