@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "material": {
+    "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+    "path": "engine/primitives/default.material.json"
+  },
+  "parameters": {
+    "albedoTexture": {
+      "id": "9a8a6db9-a3bf-4a4d-800e-9868287507ff",
+      "path": "game/textures/metal.dds"
+    },
+    "emission": [
+      0.008,
+      0.009,
+      0.012
+    ],
+    "specularColor": [
+      0.015,
+      0.015,
+      0.015
+    ],
+    "shininess": 8.0
+  }
+}

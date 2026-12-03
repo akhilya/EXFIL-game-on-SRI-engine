@@ -1,0 +1,4 @@
+"FPS AK-74m animations" by Cransh (sketchfab.com) — CC-BY-4.0
+https://creativecommons.org/licenses/by/4.0/
+AK-74m model: creationwasteland | FP arms: DJMaesen (bumstrum) | Animations: Cransh
+Commercial use allowed. Modified: clips renamed, UVs remapped, textures merged to atlas, converted to GLB.

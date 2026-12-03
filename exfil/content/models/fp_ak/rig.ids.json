@@ -1,0 +1,16 @@
+{
+ "logical": "game/models/fp_ak",
+ "mesh": "e28a9e0d-1c53-4bd9-b512-e597ea3ac583",
+ "skeleton": "8506f8da-70aa-45e6-b38a-01c083229c62",
+ "skinned": "3e68c972-217c-4189-bdba-afcfa9aa5ba2",
+ "clips": {
+  "idle": "1198b055-fcd6-4b56-a3ec-99e864fe10b7",
+  "draw": "840565c0-8fc5-4377-a6fd-32915c5d49da",
+  "walk": "3d3cc413-20e4-4c91-b6bb-d864909929b1",
+  "run": "a41e78e0-2e1b-49e5-9ec0-89d4d1c60f63",
+  "shot": "ab3a74e2-6b62-486c-899d-a06737998c23",
+  "reload": "26ab5ddb-d08a-4ec8-8a75-3ee45b763727",
+  "reload_var2": "d7c052d4-c0ae-4fc6-a8a0-b765fcbf8ea3",
+  "reload_full": "f1b47d63-5c59-4042-b127-1b8c75744a9d"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "logical": "game/models/fp_arms",
+ "mesh": "97363bef-d537-4cfc-9d7a-89b9b3ac43d4",
+ "skeleton": "289ec2c8-78ea-4af8-b9ef-a176aa0efcd0",
+ "skinned": "6bf0fe77-ff3c-4c6f-8e2e-bcbd99ff763d",
+ "clips": {
+  "draw": "e8504028-d8a3-4253-af0b-1dbdc6ce741d",
+  "idle": "f9aa77c0-57c9-4205-9c5a-c56d7fa2e822",
+  "reload": "0db3e1f0-38a1-4c84-93dd-5661f0e0c817",
+  "reload_full": "4eda5ba5-7e1e-43ec-a4d7-54865dacaa98",
+  "reload_var2": "bbf9f709-36e0-45e6-973c-b8b829c62e2f",
+  "run": "5ffe2aa4-ecae-44f9-a95c-58d67a37bd7e",
+  "shot": "6ba680ff-8d07-4ab1-9637-438a013ba4cf",
+  "walk": "29aa6280-6159-467e-9640-df7ed1b8c7b3"
+ }
+}

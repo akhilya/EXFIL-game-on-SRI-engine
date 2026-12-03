@@ -1,0 +1,27 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "normalTexture": {
+   "path": "game/textures/fp_ak_normal.png"
+  },
+  "albedoTexture": {
+   "id": "64f97a57-81d6-42e9-8dfb-7961d6fb698f",
+   "path": "game/textures/fp_ak.png"
+  },
+  "specularColor": [
+   0.04,
+   0.04,
+   0.045
+  ],
+  "shininess": 24.0,
+  "emission": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ }
+}

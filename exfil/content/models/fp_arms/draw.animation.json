@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "skeleton": {
+  "id": "289ec2c8-78ea-4af8-b9ef-a176aa0efcd0",
+  "path": "game/models/fp_arms/model.skeleton.json"
+ },
+ "clip": "draw"
+}

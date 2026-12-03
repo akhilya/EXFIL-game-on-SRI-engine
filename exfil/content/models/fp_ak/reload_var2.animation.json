@@ -1,0 +1,8 @@
+{
+ "version": 1,
+ "skeleton": {
+  "id": "8506f8da-70aa-45e6-b38a-01c083229c62",
+  "path": "game/models/fp_ak/model.skeleton.json"
+ },
+ "clip": "reload_var2"
+}
