@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "shaderFile": {
+    "id": "7005645b-47d4-5ca2-9ac7-76281cf99ed2",
+    "path": "game/shaders/GrassWind.hlsl"
+  },
+  "hooks": [
+    "GBufferVS",
+    "GBufferPS"
+  ],
+  "defaults": {}
+}

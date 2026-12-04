@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "shader": {
+    "id": "6af9cb26-36b3-45ec-b97e-05d4db47f88a",
+    "path": "game/effects/composite.hlsl"
+  },
+  "entryPoint": "PSMain",
+  "defines": []
+}
