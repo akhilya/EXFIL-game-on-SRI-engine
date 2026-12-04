@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "b4a7621a-f703-5e10-91a0-5e23bd44c861",
+   "path": "game/textures/packs/fence_31bd604f23f7.jpg"
+  }
+ }
+}

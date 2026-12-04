@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "41b5b920-06c3-5718-a67e-e3019ecd76e4",
+   "path": "game/textures/packs/car_44d928ea9f31.png"
+  },
+  "specularColor": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "shininess": 25.6
+ }
+}

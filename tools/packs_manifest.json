@@ -1,0 +1,4336 @@
+{
+ "gas/air_pump": {
+  "pack": "gas",
+  "model": "models/packs/gas/air_pump.glb",
+  "slots": [
+   {
+    "id": "c93bc6ba-282f-5555-849f-415b3380a396",
+    "path": "game/materials/packs/gas_air_pump_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   },
+   {
+    "id": "518d09d9-d6e6-5d5c-902b-cdaa30af59e1",
+    "path": "game/materials/packs/gas_air_pump_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_stripes"
+   },
+   {
+    "id": "ea9a98b2-5541-5a39-b39e-e9f53bc2d87c",
+    "path": "game/materials/packs/gas_air_pump_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -0.2199999988079071,
+   0,
+   -0.18000000715255737
+  ],
+  "max": [
+   0.2549999952316284,
+   1.2000000476837158,
+   0.19500000774860382
+  ]
+ },
+ "gas/bench": {
+  "pack": "gas",
+  "model": "models/packs/gas/bench.glb",
+  "slots": [
+   {
+    "id": "310ea0d7-0657-54b7-837a-934557547aa1",
+    "path": "game/materials/packs/gas_bench_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_wood"
+   },
+   {
+    "id": "55816b85-4582-512f-86b6-94fb9aa27fba",
+    "path": "game/materials/packs/gas_bench_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   }
+  ],
+  "min": [
+   -0.8999999761581421,
+   0,
+   -0.2512556314468384
+  ],
+  "max": [
+   0.8999999761581421,
+   0.8715813755989075,
+   0.2199999988079071
+  ]
+ },
+ "gas/box_pile": {
+  "pack": "gas",
+  "model": "models/packs/gas/box_pile.glb",
+  "slots": [
+   {
+    "id": "77f77331-c141-5ae9-abef-f0088656e193",
+    "path": "game/materials/packs/gas_box_pile_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_cardboard"
+   }
+  ],
+  "min": [
+   -0.30000001192092896,
+   0,
+   -0.3844112753868103
+  ],
+  "max": [
+   0.8344112634658813,
+   0.7999999523162842,
+   0.30000001192092896
+  ]
+ },
+ "gas/car_sedan": {
+  "pack": "gas",
+  "model": "models/packs/gas/car_sedan.glb",
+  "slots": [
+   {
+    "id": "a9bec895-b007-5865-a651-1fa8052c6215",
+    "path": "game/materials/packs/gas_car_sedan_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_car"
+   },
+   {
+    "id": "b4097a8f-5d74-5ee3-ab7b-d69bbbca953e",
+    "path": "game/materials/packs/gas_car_sedan_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_glass"
+   },
+   {
+    "id": "c84a6841-a6a9-5202-9d7b-0ec1ff52df0f",
+    "path": "game/materials/packs/gas_car_sedan_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_light"
+   },
+   {
+    "id": "c9e5d16b-531a-5f78-bc91-6244e2394407",
+    "path": "game/materials/packs/gas_car_sedan_3.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -1,
+   0.015661895275115967,
+   -2.0999999046325684
+  ],
+  "max": [
+   1,
+   1.2999999523162842,
+   2.119999885559082
+  ]
+ },
+ "gas/dumpster": {
+  "pack": "gas",
+  "model": "models/packs/gas/dumpster.glb",
+  "slots": [
+   {
+    "id": "2261fb1f-14ba-5287-aa47-2c19063e2a9d",
+    "path": "game/materials/packs/gas_dumpster_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_dumpster"
+   },
+   {
+    "id": "738cb6f8-96ee-554f-84b8-e2a90e32a9d1",
+    "path": "game/materials/packs/gas_dumpster_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -0.9200000166893005,
+   0,
+   -0.6504736542701721
+  ],
+  "max": [
+   0.9200000166893005,
+   1.251539707183838,
+   0.5504736304283142
+  ]
+ },
+ "gas/fuel_pump": {
+  "pack": "gas",
+  "model": "models/packs/gas/fuel_pump.glb",
+  "slots": [
+   {
+    "id": "5984d0e8-d58a-5522-ba18-38a382f61306",
+    "path": "game/materials/packs/gas_fuel_pump_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   },
+   {
+    "id": "7ec8a294-9b34-50a9-9041-5d9529c89e0f",
+    "path": "game/materials/packs/gas_fuel_pump_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_stripes"
+   },
+   {
+    "id": "492d49f9-86da-5bb3-9701-da8ddf4bc6ad",
+    "path": "game/materials/packs/gas_fuel_pump_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_pump"
+   },
+   {
+    "id": "985727ff-f21b-554f-8d6f-61f8b1e85091",
+    "path": "game/materials/packs/gas_fuel_pump_3.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_canopy"
+   },
+   {
+    "id": "93da665f-71f6-5dd8-9bd9-4439184b00ea",
+    "path": "game/materials/packs/gas_fuel_pump_4.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -0.41999998688697815,
+   0,
+   -0.3199999928474426
+  ],
+  "max": [
+   0.4399999976158142,
+   1.850000023841858,
+   0.3199999928474426
+  ]
+ },
+ "gas/gas_canopy": {
+  "pack": "gas",
+  "model": "models/packs/gas/gas_canopy.glb",
+  "slots": [
+   {
+    "id": "2721234d-710a-54b3-8f3b-03ce81c85365",
+    "path": "game/materials/packs/gas_gas_canopy_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_canopy"
+   },
+   {
+    "id": "d9a6b318-210b-54b8-9da6-9eb94397dd2a",
+    "path": "game/materials/packs/gas_gas_canopy_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_light"
+   },
+   {
+    "id": "452d0111-7025-59d8-abae-17a81544a83d",
+    "path": "game/materials/packs/gas_gas_canopy_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_wall"
+   },
+   {
+    "id": "7de63fd4-9184-596b-ab92-9a47f48f970a",
+    "path": "game/materials/packs/gas_gas_canopy_3.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_fascia"
+   }
+  ],
+  "min": [
+   -3.0100021362304688,
+   0,
+   -2.010002374649048
+  ],
+  "max": [
+   3.0100021362304688,
+   4.25,
+   2.0100021362304688
+  ]
+ },
+ "gas/ice_chest": {
+  "pack": "gas",
+  "model": "models/packs/gas/ice_chest.glb",
+  "slots": [
+   {
+    "id": "53861a8b-c5d5-5d6c-8103-424f12464c48",
+    "path": "game/materials/packs/gas_ice_chest_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_ice"
+   }
+  ],
+  "min": [
+   -0.699999988079071,
+   0,
+   -0.4000000059604645
+  ],
+  "max": [
+   0.699999988079071,
+   1.100000023841858,
+   0.4050000309944153
+  ]
+ },
+ "gas/jersey_barrier": {
+  "pack": "gas",
+  "model": "models/packs/gas/jersey_barrier.glb",
+  "slots": [
+   {
+    "id": "d4d82ca7-1677-5b86-944c-2f4564f1c3a4",
+    "path": "game/materials/packs/gas_jersey_barrier_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_concrete"
+   }
+  ],
+  "min": [
+   -1,
+   0,
+   -0.3199999928474426
+  ],
+  "max": [
+   1,
+   0.8199999928474426,
+   0.3199999928474426
+  ]
+ },
+ "gas/newspaper_box": {
+  "pack": "gas",
+  "model": "models/packs/gas/newspaper_box.glb",
+  "slots": [
+   {
+    "id": "4a3b36e4-72ac-5237-acb2-c0267b25e313",
+    "path": "game/materials/packs/gas_newspaper_box_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_dumpster"
+   },
+   {
+    "id": "4ae32ec2-6979-545c-a0b8-0ec83e7cc27f",
+    "path": "game/materials/packs/gas_newspaper_box_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_glass"
+   },
+   {
+    "id": "1b577215-baa0-57e1-a447-525816e1c8a6",
+    "path": "game/materials/packs/gas_newspaper_box_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   }
+  ],
+  "min": [
+   -0.25,
+   0,
+   -0.2199999988079071
+  ],
+  "max": [
+   0.25,
+   0.8500000238418579,
+   0.23499999940395355
+  ]
+ },
+ "gas/oil_cans": {
+  "pack": "gas",
+  "model": "models/packs/gas/oil_cans.glb",
+  "slots": [
+   {
+    "id": "34fa1aa5-c534-55b1-85e9-362f63b84dac",
+    "path": "game/materials/packs/gas_oil_cans_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_oil"
+   }
+  ],
+  "min": [
+   -0.21000000834465027,
+   0,
+   -0.27000001072883606
+  ],
+  "max": [
+   0.20999999344348907,
+   0.6000000238418579,
+   0.10000000149011612
+  ]
+ },
+ "gas/parking_block": {
+  "pack": "gas",
+  "model": "models/packs/gas/parking_block.glb",
+  "slots": [
+   {
+    "id": "c8837b97-cbc8-5f25-8045-7a2b0b2e4586",
+    "path": "game/materials/packs/gas_parking_block_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_concrete"
+   }
+  ],
+  "min": [
+   -0.800000011920929,
+   0,
+   -0.11999999731779099
+  ],
+  "max": [
+   0.800000011920929,
+   0.1599999964237213,
+   0.11999999731779099
+  ]
+ },
+ "gas/phone_booth": {
+  "pack": "gas",
+  "model": "models/packs/gas/phone_booth.glb",
+  "slots": [
+   {
+    "id": "073bcc27-fbcb-5a79-8781-d30245207505",
+    "path": "game/materials/packs/gas_phone_booth_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_phone"
+   },
+   {
+    "id": "86bf1ca3-25c5-5512-b0a5-906868642078",
+    "path": "game/materials/packs/gas_phone_booth_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   }
+  ],
+  "min": [
+   -0.47999998927116394,
+   0,
+   -0.47999998927116394
+  ],
+  "max": [
+   0.47999998927116394,
+   2.369999885559082,
+   0.47999998927116394
+  ]
+ },
+ "gas/price_sign": {
+  "pack": "gas",
+  "model": "models/packs/gas/price_sign.glb",
+  "slots": [
+   {
+    "id": "ac6591af-36b1-55b8-8bb0-ffddf862693c",
+    "path": "game/materials/packs/gas_price_sign_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   },
+   {
+    "id": "6c85a6d0-f165-5309-960c-f11e020593d1",
+    "path": "game/materials/packs/gas_price_sign_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_sign"
+   }
+  ],
+  "min": [
+   -0.8500000238418579,
+   0,
+   -0.12500010430812836
+  ],
+  "max": [
+   0.8500000238418579,
+   5.75,
+   0.1250000298023224
+  ]
+ },
+ "gas/store_building": {
+  "pack": "gas",
+  "model": "models/packs/gas/store_building.glb",
+  "slots": [
+   {
+    "id": "9f3b1713-4c6e-5388-a27a-84f356ca4a25",
+    "path": "game/materials/packs/gas_store_building_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_wall"
+   },
+   {
+    "id": "40386b97-01ff-50c1-97fb-b28f732cb70b",
+    "path": "game/materials/packs/gas_store_building_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_canopy"
+   },
+   {
+    "id": "62c41539-bc8a-5686-bca7-03c50dc41c83",
+    "path": "game/materials/packs/gas_store_building_2.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_window"
+   },
+   {
+    "id": "553e8e32-2638-5184-904e-e152f5560938",
+    "path": "game/materials/packs/gas_store_building_3.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_neon"
+   }
+  ],
+  "min": [
+   -3.1500000953674316,
+   0,
+   -2.1500000953674316
+  ],
+  "max": [
+   3.1500000953674316,
+   3.4200000762939453,
+   2.1500000953674316
+  ]
+ },
+ "gas/street_light": {
+  "pack": "gas",
+  "model": "models/packs/gas/street_light.glb",
+  "slots": [
+   {
+    "id": "65c0ea78-78e6-57bd-a59a-9605659a5fe9",
+    "path": "game/materials/packs/gas_street_light_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   },
+   {
+    "id": "da8d3d2a-5a72-53e2-b40f-8bc8dad8564b",
+    "path": "game/materials/packs/gas_street_light_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_light"
+   }
+  ],
+  "min": [
+   -0.07000000029802322,
+   0,
+   -0.14000000059604645
+  ],
+  "max": [
+   1.25,
+   5,
+   0.14000000059604645
+  ]
+ },
+ "gas/tire": {
+  "pack": "gas",
+  "model": "models/packs/gas/tire.glb",
+  "slots": [
+   {
+    "id": "1b74801e-85dc-5ef4-ab34-3560ae37dbc8",
+    "path": "game/materials/packs/gas_tire_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -0.4300000071525574,
+   -0.07895427942276001,
+   -0.13336794078350067
+  ],
+  "max": [
+   0.4300000071525574,
+   0.7389543056488037,
+   0.13336794078350067
+  ]
+ },
+ "gas/tire_stack": {
+  "pack": "gas",
+  "model": "models/packs/gas/tire_stack.glb",
+  "slots": [
+   {
+    "id": "b93ee45f-5079-52f5-9dae-ae3c0a0ae215",
+    "path": "game/materials/packs/gas_tire_stack_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_tire"
+   }
+  ],
+  "min": [
+   -0.4300000071525574,
+   -0.013367913663387299,
+   -0.40895429253578186
+  ],
+  "max": [
+   0.4300000071525574,
+   0.9133678674697876,
+   0.40895429253578186
+  ]
+ },
+ "gas/traffic_cone": {
+  "pack": "gas",
+  "model": "models/packs/gas/traffic_cone.glb",
+  "slots": [
+   {
+    "id": "c4e674fb-b66c-583f-93de-ffecbbc46294",
+    "path": "game/materials/packs/gas_traffic_cone_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_stripes"
+   }
+  ],
+  "min": [
+   -0.25,
+   0,
+   -0.25
+  ],
+  "max": [
+   0.25,
+   0.7400000095367432,
+   0.25
+  ]
+ },
+ "gas/trash_can": {
+  "pack": "gas",
+  "model": "models/packs/gas/trash_can.glb",
+  "slots": [
+   {
+    "id": "cce21977-fae9-566a-8e9f-f4ed086b8a2e",
+    "path": "game/materials/packs/gas_trash_can_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   }
+  ],
+  "min": [
+   -0.28531697392463684,
+   0,
+   -0.30000001192092896
+  ],
+  "max": [
+   0.28531697392463684,
+   0.9700000286102295,
+   0.30000001192092896
+  ]
+ },
+ "gas/vending_machine": {
+  "pack": "gas",
+  "model": "models/packs/gas/vending_machine.glb",
+  "slots": [
+   {
+    "id": "3526bfb2-f29d-5e63-8f12-a5888b13d072",
+    "path": "game/materials/packs/gas_vending_machine_0.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_metal"
+   },
+   {
+    "id": "7031552c-d3c8-5731-90d8-99895dfa5f75",
+    "path": "game/materials/packs/gas_vending_machine_1.material-instance.json",
+    "cutout": false,
+    "name": "M_gas_vending"
+   }
+  ],
+  "min": [
+   -0.44999998807907104,
+   0,
+   -0.3799999952316284
+  ],
+  "max": [
+   0.44999998807907104,
+   1.899999976158142,
+   0.3850000202655792
+  ]
+ },
+ "fence/brick_wall_corner": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_corner.glb",
+  "slots": [
+   {
+    "id": "c6597977-9701-5ba8-a4cb-d1d18331cadc",
+    "path": "game/materials/packs/fence_brick_wall_corner_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "9d12cd12-c086-5a33-b9b2-9ab0f5ed34bd",
+    "path": "game/materials/packs/fence_brick_wall_corner_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -0.15110869705677032,
+   -1.7484555314695172e-07,
+   -1.0000003576278687
+  ],
+  "max": [
+   1,
+   2.081082582473755,
+   0.14891110360622406
+  ]
+ },
+ "fence/brick_wall": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall.glb",
+  "slots": [
+   {
+    "id": "b1648e40-ce15-51c9-bafe-ed666a616122",
+    "path": "game/materials/packs/fence_brick_wall_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "835c2cfa-1598-5cca-8a74-6c2ed1832b5e",
+    "path": "game/materials/packs/fence_brick_wall_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   0,
+   0,
+   -0.15110912919044495
+  ],
+  "max": [
+   4,
+   2.081082582473755,
+   0.1485283076763153
+  ]
+ },
+ "fence/brick_wall_gate": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_gate.glb",
+  "slots": [
+   {
+    "id": "d4d29c04-7f5f-5c35-ac6c-939042a4a943",
+    "path": "game/materials/packs/fence_brick_wall_gate_0.material-instance.json",
+    "cutout": false,
+    "name": "bare_metal"
+   }
+  ],
+  "min": [
+   1.1920928955078125e-07,
+   0.2499997615814209,
+   -0.04200006648898125
+  ],
+  "max": [
+   1.5804970264434814,
+   1.888979434967041,
+   0.04199995473027229
+  ]
+ },
+ "fence/brick_wall_one_overhang": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_one_overhang.glb",
+  "slots": [
+   {
+    "id": "e7119420-b766-5c23-97aa-0974964a7002",
+    "path": "game/materials/packs/fence_brick_wall_one_overhang_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "6be94995-afa3-5e4c-af74-1e61599c4a32",
+    "path": "game/materials/packs/fence_brick_wall_one_overhang_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   0,
+   0,
+   -0.15110912919044495
+  ],
+  "max": [
+   4.04852819442749,
+   2.081082582473755,
+   0.1485283076763153
+  ]
+ },
+ "fence/brick_wall_one_overhang_small": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_one_overhang_small.glb",
+  "slots": [
+   {
+    "id": "f4ee1d40-5d6e-53b4-a53c-b6757a4526da",
+    "path": "game/materials/packs/fence_brick_wall_one_overhang_small_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "d496073d-7d19-5427-a01e-36b77e12857e",
+    "path": "game/materials/packs/fence_brick_wall_one_overhang_small_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   0,
+   0,
+   -0.15110912919044495
+  ],
+  "max": [
+   2.0486502647399902,
+   2.081082582473755,
+   0.1485283076763153
+  ]
+ },
+ "fence/brick_wall_pole": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_pole.glb",
+  "slots": [
+   {
+    "id": "8c2327b9-eaf5-58d4-a47b-b6681de13e1d",
+    "path": "game/materials/packs/fence_brick_wall_pole_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "34ed0709-137b-5ce4-8609-180febab6b8f",
+    "path": "game/materials/packs/fence_brick_wall_pole_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -0.23999999463558197,
+   0,
+   -0.23999999463558197
+  ],
+  "max": [
+   0.23999999463558197,
+   2.200000047683716,
+   0.23999999463558197
+  ]
+ },
+ "fence/brick_wall_small": {
+  "pack": "fence",
+  "model": "models/packs/fence/brick_wall_small.glb",
+  "slots": [
+   {
+    "id": "52e02ec3-6240-5051-bf74-cbab9cdbd7c0",
+    "path": "game/materials/packs/fence_brick_wall_small_0.material-instance.json",
+    "cutout": false,
+    "name": "brick"
+   },
+   {
+    "id": "38d59780-9ea0-56e8-bc5c-dc2b3f2a9a74",
+    "path": "game/materials/packs/fence_brick_wall_small_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   0,
+   0,
+   -0.15110912919044495
+  ],
+  "max": [
+   2,
+   2.081082582473755,
+   0.1485283076763153
+  ]
+ },
+ "fence/drystone_column": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_column.glb",
+  "slots": [
+   {
+    "id": "4e5975bf-0a30-5f0e-903a-688d869fb3f7",
+    "path": "game/materials/packs/fence_drystone_column_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   }
+  ],
+  "min": [
+   -0.27614665031433105,
+   0,
+   -0.28638139367103577
+  ],
+  "max": [
+   0.2930016815662384,
+   0.8999999761581421,
+   0.26649823784828186
+  ]
+ },
+ "fence/drystone_column_capped": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_column_capped.glb",
+  "slots": [
+   {
+    "id": "3703139b-78af-58ba-859c-97d5f5d0efb4",
+    "path": "game/materials/packs/fence_drystone_column_capped_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "dcd8d369-11c2-5b1c-9e8e-7dd5eacf8801",
+    "path": "game/materials/packs/fence_drystone_column_capped_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -0.30000001192092896,
+   0,
+   -0.30000001192092896
+  ],
+  "max": [
+   0.30000001192092896,
+   0.948581337928772,
+   0.30000001192092896
+  ]
+ },
+ "fence/drystone_column_tiles": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_column_tiles.glb",
+  "slots": [
+   {
+    "id": "b3456459-8336-558a-824e-da016b89b826",
+    "path": "game/materials/packs/fence_drystone_column_tiles_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "abb3e575-adcf-5089-8263-9d3b60856efc",
+    "path": "game/materials/packs/fence_drystone_column_tiles_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   }
+  ],
+  "min": [
+   -0.27614665031433105,
+   0,
+   -0.28638139367103577
+  ],
+  "max": [
+   0.2930016815662384,
+   0.9791349172592163,
+   0.2782147228717804
+  ]
+ },
+ "fence/drystone_wall": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall.glb",
+  "slots": [
+   {
+    "id": "f0d2d02a-404d-5dc7-9e89-9091f05297ec",
+    "path": "game/materials/packs/fence_drystone_wall_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   }
+  ],
+  "min": [
+   -2,
+   0,
+   -0.290951669216156
+  ],
+  "max": [
+   0,
+   0.8459337949752808,
+   0.28192761540412903
+  ]
+ },
+ "fence/drystone_wall_capped": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall_capped.glb",
+  "slots": [
+   {
+    "id": "48ee98cb-282a-5c44-b544-e8e4022f38ac",
+    "path": "game/materials/packs/fence_drystone_wall_capped_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "e1ce3b92-4907-5746-b33b-e83269f7b28b",
+    "path": "game/materials/packs/fence_drystone_wall_capped_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -2.0066077709198,
+   0,
+   -0.290951669216156
+  ],
+  "max": [
+   0.006608009338378906,
+   0.8328007459640503,
+   0.28192761540412903
+  ]
+ },
+ "fence/drystone_wall_half": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall_half.glb",
+  "slots": [
+   {
+    "id": "62373bd6-b55e-5322-9590-9c11efb5b042",
+    "path": "game/materials/packs/fence_drystone_wall_half_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   }
+  ],
+  "min": [
+   -0.9986108541488647,
+   0,
+   -0.23961234092712402
+  ],
+  "max": [
+   0.001389033510349691,
+   0.8150945901870728,
+   0.2733408808708191
+  ]
+ },
+ "fence/drystone_wall_half_capped": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall_half_capped.glb",
+  "slots": [
+   {
+    "id": "6a106f1f-47d0-5fcb-b2ed-e75265ff6165",
+    "path": "game/materials/packs/fence_drystone_wall_half_capped_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "b510d29f-9399-562a-b95a-74646d026e0d",
+    "path": "game/materials/packs/fence_drystone_wall_half_capped_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -1.005218744277954,
+   0,
+   -0.24000000953674316
+  ],
+  "max": [
+   0.007996962405741215,
+   0.8328007459640503,
+   0.2733408808708191
+  ]
+ },
+ "fence/drystone_wall_half_tiles": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall_half_tiles.glb",
+  "slots": [
+   {
+    "id": "a36d06a1-81ad-51be-b02a-d769fe0a9818",
+    "path": "game/materials/packs/fence_drystone_wall_half_tiles_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "5e04a0e8-073d-5736-9ee1-3f0594bdcfe6",
+    "path": "game/materials/packs/fence_drystone_wall_half_tiles_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   }
+  ],
+  "min": [
+   -1.0004873275756836,
+   0,
+   -0.22954893112182617
+  ],
+  "max": [
+   0,
+   0.9397779703140259,
+   0.25099027156829834
+  ]
+ },
+ "fence/drystone_wall_tiles": {
+  "pack": "fence",
+  "model": "models/packs/fence/drystone_wall_tiles.glb",
+  "slots": [
+   {
+    "id": "0c61b861-6b6c-515f-aa2e-429b37c0e674",
+    "path": "game/materials/packs/fence_drystone_wall_tiles_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_wall"
+   },
+   {
+    "id": "02b34400-f54f-52f5-96b1-986907069286",
+    "path": "game/materials/packs/fence_drystone_wall_tiles_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   }
+  ],
+  "min": [
+   -2.0004873275756836,
+   0,
+   -0.22948455810546875
+  ],
+  "max": [
+   0.006283940747380257,
+   0.9397779703140259,
+   0.28192761540412903
+  ]
+ },
+ "fence/wooden_fence_beam": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_beam.glb",
+  "slots": [
+   {
+    "id": "bdabb526-a842-5eac-b725-83b78dc30d9a",
+    "path": "game/materials/packs/fence_wooden_fence_beam_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -1.9914727210998535,
+   -0.057868894189596176,
+   -0.07092360407114029
+  ],
+  "max": [
+   0.0059727574698626995,
+   0.1205916702747345,
+   0.057195842266082764
+  ]
+ },
+ "fence/wooden_fence_beam_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_beam_alt.glb",
+  "slots": [
+   {
+    "id": "afe0a66e-9fb3-5073-9a0d-7be36f599b0a",
+    "path": "game/materials/packs/fence_wooden_fence_beam_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.0160772800445557,
+   -0.08483629673719406,
+   -0.04988347738981247
+  ],
+  "max": [
+   0.004360401537269354,
+   0.10242783278226852,
+   0.0697311982512474
+  ]
+ },
+ "fence/wooden_fence_beam_alt_2": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_beam_alt_2.glb",
+  "slots": [
+   {
+    "id": "9c343c4a-7c3c-5a83-a213-5ffbc18a3ff9",
+    "path": "game/materials/packs/fence_wooden_fence_beam_alt_2_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.013188600540161,
+   -0.04716812074184418,
+   -0.08784637600183487
+  ],
+  "max": [
+   0.004360401537269354,
+   0.10474236309528351,
+   0.043356675654649734
+  ]
+ },
+ "fence/wooden_fence_broken": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_broken.glb",
+  "slots": [
+   {
+    "id": "3792b4ff-b696-5179-b7d6-3cf954df2a24",
+    "path": "game/materials/packs/fence_wooden_fence_broken_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.013695240020752,
+   -0.07150378823280334,
+   -0.19562296569347382
+  ],
+  "max": [
+   0.09225292503833771,
+   1.2030446529388428,
+   0.09680800139904022
+  ]
+ },
+ "fence/wooden_fence_broken_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_broken_alt.glb",
+  "slots": [
+   {
+    "id": "b0620b97-fa55-596d-acb7-804c8393312b",
+    "path": "game/materials/packs/fence_wooden_fence_broken_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.0443124771118164,
+   0.004149511456489563,
+   -0.09225292503833771
+  ],
+  "max": [
+   0.09225292503833771,
+   1.2030446529388428,
+   0.09680800139904022
+  ]
+ },
+ "fence/wooden_fence_broken_alt2": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_broken_alt2.glb",
+  "slots": [
+   {
+    "id": "3c1034e6-c4c8-5da6-acf0-0864c85bc31d",
+    "path": "game/materials/packs/fence_wooden_fence_broken_alt2_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -1.9368613958358765,
+   -0.06270706653594971,
+   -0.4286966323852539
+  ],
+  "max": [
+   0.13505974411964417,
+   0.97166508436203,
+   0.4012771546840668
+  ]
+ },
+ "fence/wooden_fence_closed": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_closed.glb",
+  "slots": [
+   {
+    "id": "35648bb8-889e-5c66-a527-dc2a6bd56503",
+    "path": "game/materials/packs/fence_wooden_fence_closed_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.1125617027282715,
+   0.004149496555328369,
+   -0.09954438358545303
+  ],
+  "max": [
+   0.09954438358545303,
+   1.2030446529388428,
+   0.09954439848661423
+  ]
+ },
+ "fence/wooden_fence_oen_crossed": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_oen_crossed.glb",
+  "slots": [
+   {
+    "id": "85d661a1-fa77-5ae4-816a-6521a6274530",
+    "path": "game/materials/packs/fence_wooden_fence_oen_crossed_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.0017952919006348,
+   0.004149511456489563,
+   -0.11447980999946594
+  ],
+  "max": [
+   0.12185536324977875,
+   1.2030446529388428,
+   0.12251743674278259
+  ]
+ },
+ "fence/wooden_fence_open": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_open.glb",
+  "slots": [
+   {
+    "id": "43bdf7c1-6636-540b-a2ce-979abfa0240c",
+    "path": "game/materials/packs/fence_wooden_fence_open_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.024973154067993,
+   0.004149511456489563,
+   -0.09225292503833771
+  ],
+  "max": [
+   0.09225292503833771,
+   1.2030446529388428,
+   0.09680800139904022
+  ]
+ },
+ "fence/wooden_fence_open_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_open_alt.glb",
+  "slots": [
+   {
+    "id": "48e8e114-418a-5f78-9a15-04bb89e95f08",
+    "path": "game/materials/packs/fence_wooden_fence_open_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.059453248977661,
+   0.004149511456489563,
+   -0.13865695893764496
+  ],
+  "max": [
+   0.13505974411964417,
+   1.2030446529388428,
+   0.12777701020240784
+  ]
+ },
+ "fence/wooden_fence_pile": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pile.glb",
+  "slots": [
+   {
+    "id": "f603dfe8-c905-53ef-9964-95e6b7dcf217",
+    "path": "game/materials/packs/fence_wooden_fence_pile_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -2.055542469024658,
+   -0.3584880828857422,
+   -0.21913063526153564
+  ],
+  "max": [
+   0.0059727574698626995,
+   0.4729021191596985,
+   0.057195842266082764
+  ]
+ },
+ "fence/wooden_fence_pole": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pole.glb",
+  "slots": [
+   {
+    "id": "9626830e-d9b6-55cb-a8ed-8189d2d0d430",
+    "path": "game/materials/packs/fence_wooden_fence_pole_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -0.12697677314281464,
+   0.004149511456489563,
+   -0.11447980999946594
+  ],
+  "max": [
+   0.12185536324977875,
+   1.2030446529388428,
+   0.12251743674278259
+  ]
+ },
+ "fence/wooden_fence_pole_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pole_alt.glb",
+  "slots": [
+   {
+    "id": "8b41d05b-a098-512b-ba8e-cae6253f59c6",
+    "path": "game/materials/packs/fence_wooden_fence_pole_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -0.09225292503833771,
+   0.004149511456489563,
+   -0.09225292503833771
+  ],
+  "max": [
+   0.09225292503833771,
+   1.2030446529388428,
+   0.09680800139904022
+  ]
+ },
+ "fence/wooden_fence_pole_alt_2": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pole_alt_2.glb",
+  "slots": [
+   {
+    "id": "5cb8c477-f8b0-538b-b872-5b32008842cd",
+    "path": "game/materials/packs/fence_wooden_fence_pole_alt_2_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -0.1213320717215538,
+   0.004149511456489563,
+   -0.13865695893764496
+  ],
+  "max": [
+   0.13505974411964417,
+   1.2030446529388428,
+   0.12777701020240784
+  ]
+ },
+ "fence/wooden_fence_pole_broken_large": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pole_broken_large.glb",
+  "slots": [
+   {
+    "id": "966c1d89-14bb-5530-862b-a59dca5eeca7",
+    "path": "game/materials/packs/fence_wooden_fence_pole_broken_large_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -0.1213320717215538,
+   0.004149511456489563,
+   -0.13865695893764496
+  ],
+  "max": [
+   0.13505974411964417,
+   0.97166508436203,
+   0.12777701020240784
+  ]
+ },
+ "fence/wooden_fence_pole_broken_small": {
+  "pack": "fence",
+  "model": "models/packs/fence/wooden_fence_pole_broken_small.glb",
+  "slots": [
+   {
+    "id": "34d0018d-4f43-568b-8c5b-f77bea980ff0",
+    "path": "game/materials/packs/fence_wooden_fence_pole_broken_small_0.material-instance.json",
+    "cutout": false,
+    "name": "low_wooden_wall"
+   }
+  ],
+  "min": [
+   -0.09502958506345749,
+   0.002703726291656494,
+   -0.10988438129425049
+  ],
+  "max": [
+   0.11292248964309692,
+   0.456175833940506,
+   0.10945122689008713
+  ]
+ },
+ "fence/gate": {
+  "pack": "fence",
+  "model": "models/packs/fence/gate.glb",
+  "slots": [
+   {
+    "id": "af989fcd-ca48-5932-8393-281a57da0487",
+    "path": "game/materials/packs/fence_gate_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   },
+   {
+    "id": "209d1230-375d-5770-b9e5-b2b93656d7d0",
+    "path": "game/materials/packs/fence_gate_1.material-instance.json",
+    "cutout": true,
+    "name": "fence"
+   }
+  ],
+  "min": [
+   -5.7896177168004215e-05,
+   -0.7604866623878479,
+   -0.020052142441272736
+  ],
+  "max": [
+   1.0346554517745972,
+   0.48978391289711,
+   0.025207016617059708
+  ]
+ },
+ "fence/metal_fence_gate_with_gate": {
+  "pack": "fence",
+  "model": "models/packs/fence/metal_fence_gate_with_gate.glb",
+  "slots": [
+   {
+    "id": "ab7fd6d3-4e09-55b9-9a34-d9a11522d36f",
+    "path": "game/materials/packs/fence_metal_fence_gate_with_gate_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   }
+  ],
+  "min": [
+   -0.575730562210083,
+   -0.12352114915847778,
+   -0.021828103810548782
+  ],
+  "max": [
+   0.6135824918746948,
+   1.5436393022537231,
+   0.018171977251768112
+  ]
+ },
+ "fence/metalfence_both_sides_no_topbar": {
+  "pack": "fence",
+  "model": "models/packs/fence/metalfence_both_sides_no_topbar.glb",
+  "slots": [
+   {
+    "id": "01512f88-1afd-56c3-9c24-4f44351edb86",
+    "path": "game/materials/packs/fence_metalfence_both_sides_no_topbar_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   },
+   {
+    "id": "86700e7c-ecc2-5d98-8d02-edfa3935812c",
+    "path": "game/materials/packs/fence_metalfence_both_sides_no_topbar_1.material-instance.json",
+    "cutout": true,
+    "name": "fence"
+   }
+  ],
+  "min": [
+   -1.3478376865386963,
+   -0.1232156753540039,
+   -0.020449265837669373
+  ],
+  "max": [
+   1.3478376865386963,
+   1.5439448356628418,
+   0.019550815224647522
+  ]
+ },
+ "fence/metalfence_both_sides_topbar": {
+  "pack": "fence",
+  "model": "models/packs/fence/metalfence_both_sides_topbar.glb",
+  "slots": [
+   {
+    "id": "1e3cfd44-6483-5f55-8e3f-77a3ee8320c7",
+    "path": "game/materials/packs/fence_metalfence_both_sides_topbar_0.material-instance.json",
+    "cutout": true,
+    "name": "fence"
+   },
+   {
+    "id": "4f916256-195d-5701-87b4-c32c75779e3b",
+    "path": "game/materials/packs/fence_metalfence_both_sides_topbar_1.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   }
+  ],
+  "min": [
+   -1.347257375717163,
+   -0.12321565300226212,
+   -0.029046325013041496
+  ],
+  "max": [
+   1.348418116569519,
+   1.5439449548721313,
+   0.010953757911920547
+  ]
+ },
+ "fence/metalfence_gate_only_sides": {
+  "pack": "fence",
+  "model": "models/packs/fence/metalfence_gate_only_sides.glb",
+  "slots": [
+   {
+    "id": "2b82b20c-c721-544a-82e4-9b439166b8f0",
+    "path": "game/materials/packs/fence_metalfence_gate_only_sides_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe.001"
+   }
+  ],
+  "min": [
+   -0.575730562210083,
+   -0.12352114915847778,
+   -0.021828103810548782
+  ],
+  "max": [
+   0.6135824918746948,
+   1.5436393022537231,
+   0.018171977251768112
+  ]
+ },
+ "fence/metalfence_one_side_no_topbar": {
+  "pack": "fence",
+  "model": "models/packs/fence/metalfence_one_side_no_topbar.glb",
+  "slots": [
+   {
+    "id": "b8df62b5-65bb-5c17-b29e-c069ec2823ea",
+    "path": "game/materials/packs/fence_metalfence_one_side_no_topbar_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   },
+   {
+    "id": "dae73cb0-acff-5999-9753-757f9afedf36",
+    "path": "game/materials/packs/fence_metalfence_one_side_no_topbar_1.material-instance.json",
+    "cutout": true,
+    "name": "fence"
+   }
+  ],
+  "min": [
+   -1.3075748682022095,
+   -0.12116261571645737,
+   -0.020506322383880615
+  ],
+  "max": [
+   1.3775893449783325,
+   1.5459978580474854,
+   0.01949375867843628
+  ]
+ },
+ "fence/metalfence_one_side_topbar": {
+  "pack": "fence",
+  "model": "models/packs/fence/metalfence_one_side_topbar.glb",
+  "slots": [
+   {
+    "id": "f1b6d8bd-5b91-59f4-b783-5f7d0df3696d",
+    "path": "game/materials/packs/fence_metalfence_one_side_topbar_0.material-instance.json",
+    "cutout": false,
+    "name": "rusted_pipe"
+   },
+   {
+    "id": "2b9c7a82-6169-5d45-a128-01b50c9ad760",
+    "path": "game/materials/packs/fence_metalfence_one_side_topbar_1.material-instance.json",
+    "cutout": true,
+    "name": "fence"
+   }
+  ],
+  "min": [
+   -1.3461071252822876,
+   -0.12798595428466797,
+   -0.02037183940410614
+  ],
+  "max": [
+   1.350322961807251,
+   1.5391745567321777,
+   0.019628241658210754
+  ]
+ },
+ "fence/plackard_broken": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_broken.glb",
+  "slots": [
+   {
+    "id": "c57b3812-05ca-5ad5-a948-c239b9d76632",
+    "path": "game/materials/packs/fence_plackard_broken_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.951366424560547,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_broken_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_broken_alt.glb",
+  "slots": [
+   {
+    "id": "51297b40-9bac-5312-a8dc-3239d247816b",
+    "path": "game/materials/packs/fence_plackard_broken_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.951366424560547,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_broken_slanted": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_broken_slanted.glb",
+  "slots": [
+   {
+    "id": "24c0e1c0-43ea-51b5-903e-8e9ae4539d7e",
+    "path": "game/materials/packs/fence_plackard_broken_slanted_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.945953369140625,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_closed": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_closed.glb",
+  "slots": [
+   {
+    "id": "ebb3ca3d-cc43-5e36-b8f9-2abf74750b6d",
+    "path": "game/materials/packs/fence_plackard_closed_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000014305114746,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_closed_full": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_closed_full.glb",
+  "slots": [
+   {
+    "id": "a9b36668-0a9f-564d-91d6-08e2348b9574",
+    "path": "game/materials/packs/fence_plackard_closed_full_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -3.1000001430511475,
+   0,
+   -0.1000000536441803
+  ],
+  "max": [
+   0.10000014305114746,
+   2.5,
+   0.1000000536441803
+  ]
+ },
+ "fence/plackard_corner": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner.glb",
+  "slots": [
+   {
+    "id": "016f56b9-f072-5672-a9b7-6cec2be8352b",
+    "path": "game/materials/packs/fence_plackard_corner_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_closed": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_closed.glb",
+  "slots": [
+   {
+    "id": "66bef4ab-54ea-5c35-b5d1-a5036f18f4c1",
+    "path": "game/materials/packs/fence_plackard_corner_closed_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_closed_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_closed_alt.glb",
+  "slots": [
+   {
+    "id": "84976c54-da07-51c1-b768-f39e86a84ff3",
+    "path": "game/materials/packs/fence_plackard_corner_closed_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_open": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_open.glb",
+  "slots": [
+   {
+    "id": "bda027f7-4786-5573-82c4-a943264e518c",
+    "path": "game/materials/packs/fence_plackard_corner_open_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_open_90": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_open_90.glb",
+  "slots": [
+   {
+    "id": "8fb34317-7901-536f-8f1a-8ff6b88a1775",
+    "path": "game/materials/packs/fence_plackard_corner_open_90_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_open_90_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_open_90_alt.glb",
+  "slots": [
+   {
+    "id": "cfc1077e-03aa-5d4f-8295-ad193d157dcb",
+    "path": "game/materials/packs/fence_plackard_corner_open_90_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_corner_open_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_corner_open_alt.glb",
+  "slots": [
+   {
+    "id": "18482c56-515d-5cd4-a562-0df355fffbc7",
+    "path": "game/materials/packs/fence_plackard_corner_open_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -0.10000002384185791,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_open": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_open.glb",
+  "slots": [
+   {
+    "id": "83122e58-0549-5e61-923f-5e6c8ac6a10b",
+    "path": "game/materials/packs/fence_plackard_open_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_open_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_open_alt.glb",
+  "slots": [
+   {
+    "id": "fa51e88d-7819-58e6-8a6e-de2c5d89836b",
+    "path": "game/materials/packs/fence_plackard_open_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000286102295,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_open_alt2": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_open_alt2.glb",
+  "slots": [
+   {
+    "id": "adeb3bea-9d54-5f1e-8fba-e8ac728585a2",
+    "path": "game/materials/packs/fence_plackard_open_alt2_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_open_patched": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_open_patched.glb",
+  "slots": [
+   {
+    "id": "58339f79-72cd-58f5-addd-091985becac9",
+    "path": "game/materials/packs/fence_plackard_open_patched_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.10000002384185791
+  ],
+  "max": [
+   0.10000002384185791,
+   2.5,
+   0.10000002384185791
+  ]
+ },
+ "fence/plackard_slab_boken": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_boken.glb",
+  "slots": [
+   {
+    "id": "cace8fb5-4f44-5887-bca3-f15ed9e36524",
+    "path": "game/materials/packs/fence_plackard_slab_boken_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950683116912842,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.0493168830871582,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_broken_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_broken_alt.glb",
+  "slots": [
+   {
+    "id": "934d8ef1-a168-5783-a6d9-58140b911377",
+    "path": "game/materials/packs/fence_plackard_slab_broken_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950683116912842,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.0493168830871582,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_chipped": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_chipped.glb",
+  "slots": [
+   {
+    "id": "cf790f7e-54c8-5af2-aa8a-7b2b1c653a8f",
+    "path": "game/materials/packs/fence_plackard_slab_chipped_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.04999995231628418,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_chipped_alt": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_chipped_alt.glb",
+  "slots": [
+   {
+    "id": "51ca2104-db85-5fa7-a7aa-7f467e9a91e9",
+    "path": "game/materials/packs/fence_plackard_slab_chipped_alt_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.04999995231628418,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_full": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_full.glb",
+  "slots": [
+   {
+    "id": "8b53e021-e4fb-5e6c-9c37-4dc784d075fb",
+    "path": "game/materials/packs/fence_plackard_slab_full_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.04999995231628418,
+   2.4327311515808105,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_half": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_half.glb",
+  "slots": [
+   {
+    "id": "ef89911b-d2e1-5b72-9b31-ef500b35b6b1",
+    "path": "game/materials/packs/fence_plackard_slab_half_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.05000025033950806
+  ],
+  "max": [
+   -0.04999995231628418,
+   1.616232991218567,
+   0.05000025033950806
+  ]
+ },
+ "fence/plackard_slab_single": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_single.glb",
+  "slots": [
+   {
+    "id": "db692b51-75c8-52fd-a5c5-61dc8e3870da",
+    "path": "game/materials/packs/fence_plackard_slab_single_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.04999995231628418,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/plackard_slab_wood_patched": {
+  "pack": "fence",
+  "model": "models/packs/fence/plackard_slab_wood_patched.glb",
+  "slots": [
+   {
+    "id": "57d4559b-fca5-5f51-859b-a0320482da63",
+    "path": "game/materials/packs/fence_plackard_slab_wood_patched_0.material-instance.json",
+    "cutout": false,
+    "name": "Plackard_wall"
+   }
+  ],
+  "min": [
+   -2.950000047683716,
+   0,
+   -0.050000011920928955
+  ],
+  "max": [
+   -0.04999995231628418,
+   0.7999999523162842,
+   0.050000011920928955
+  ]
+ },
+ "fence/gate_handle": {
+  "pack": "fence",
+  "model": "models/packs/fence/gate_handle.glb",
+  "slots": [
+   {
+    "id": "88db1947-61d3-5966-ac8e-e669aaca1aa1",
+    "path": "game/materials/packs/fence_gate_handle_0.material-instance.json",
+    "cutout": false,
+    "name": "plastic_gate"
+   }
+  ],
+  "min": [
+   -0.10558772087097168,
+   -0.013037443161010742,
+   -0.05791182816028595
+  ],
+  "max": [
+   0.004069328308105469,
+   0.013037919998168945,
+   0.026585422456264496
+  ]
+ },
+ "fence/plaster_wall": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall.glb",
+  "slots": [
+   {
+    "id": "147fce2c-b9ae-5a24-b353-911bd882970e",
+    "path": "game/materials/packs/fence_plaster_wall_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "37a17cf8-bf4d-528c-add1-1b44f5cc4b44",
+    "path": "game/materials/packs/fence_plaster_wall_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   }
+  ],
+  "min": [
+   -2,
+   0,
+   -0.21908625960350037
+  ],
+  "max": [
+   0,
+   0.7497754096984863,
+   0.17999999225139618
+  ]
+ },
+ "fence/plaster_wall_column": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall_column.glb",
+  "slots": [
+   {
+    "id": "d1487828-5cd9-5893-bc1b-a40e47ad8ec3",
+    "path": "game/materials/packs/fence_plaster_wall_column_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "c011b4ff-2099-5db9-84f8-4a27a3001e99",
+    "path": "game/materials/packs/fence_plaster_wall_column_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -0.2639472186565399,
+   -1.509959624002022e-08,
+   -0.2639467716217041
+  ],
+  "max": [
+   0.2639463543891907,
+   2.1433401107788086,
+   0.2639467716217041
+  ]
+ },
+ "fence/plaster_wall_column_fancy": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall_column_fancy.glb",
+  "slots": [
+   {
+    "id": "bd81571c-b874-56ad-8d58-9c41aa6b6ad3",
+    "path": "game/materials/packs/fence_plaster_wall_column_fancy_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "372490ef-a6e8-5906-9f19-2e0368872f16",
+    "path": "game/materials/packs/fence_plaster_wall_column_fancy_1.material-instance.json",
+    "cutout": false,
+    "name": "concrete"
+   }
+  ],
+  "min": [
+   -0.2639472186565399,
+   -1.509959624002022e-08,
+   -0.2639467716217041
+  ],
+  "max": [
+   0.2639463543891907,
+   2.1433401107788086,
+   0.2639467716217041
+  ]
+ },
+ "fence/plaster_wall_fenced": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall_fenced.glb",
+  "slots": [
+   {
+    "id": "cb15ad33-3cf1-5fce-804e-7f46844319fe",
+    "path": "game/materials/packs/fence_plaster_wall_fenced_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "c96c69ae-e276-54e2-ab3c-6c3429cb5288",
+    "path": "game/materials/packs/fence_plaster_wall_fenced_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   },
+   {
+    "id": "8e6fca76-2f85-5e9d-b057-3437346e9d85",
+    "path": "game/materials/packs/fence_plaster_wall_fenced_2.material-instance.json",
+    "cutout": false,
+    "name": "plastic_gate"
+   }
+  ],
+  "min": [
+   -2,
+   0,
+   -0.22931841015815735
+  ],
+  "max": [
+   0,
+   1.4827872514724731,
+   0.19023214280605316
+  ]
+ },
+ "fence/plaster_wall_half": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall_half.glb",
+  "slots": [
+   {
+    "id": "4c3215fb-9542-5c8d-8b0c-6b4698c3884e",
+    "path": "game/materials/packs/fence_plaster_wall_half_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "1db27c86-0eda-5794-8748-a022538285d3",
+    "path": "game/materials/packs/fence_plaster_wall_half_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   }
+  ],
+  "min": [
+   -1.000000238418579,
+   0,
+   -0.21908625960350037
+  ],
+  "max": [
+   -2.384185791015625e-07,
+   0.7497754096984863,
+   0.17999999225139618
+  ]
+ },
+ "fence/plaster_wall_half_fenced": {
+  "pack": "fence",
+  "model": "models/packs/fence/plaster_wall_half_fenced.glb",
+  "slots": [
+   {
+    "id": "fcac8a89-f533-5c5a-a9a3-0f8b819316d4",
+    "path": "game/materials/packs/fence_plaster_wall_half_fenced_0.material-instance.json",
+    "cutout": false,
+    "name": "Stucco"
+   },
+   {
+    "id": "68852e88-e5bb-56bb-b7f4-39ee83cfe817",
+    "path": "game/materials/packs/fence_plaster_wall_half_fenced_1.material-instance.json",
+    "cutout": false,
+    "name": "roof_tiles"
+   },
+   {
+    "id": "f02df956-052c-5507-a793-8068c0202a9e",
+    "path": "game/materials/packs/fence_plaster_wall_half_fenced_2.material-instance.json",
+    "cutout": false,
+    "name": "plastic_gate"
+   }
+  ],
+  "min": [
+   -1.0047591924667358,
+   0,
+   -0.23433995246887207
+  ],
+  "max": [
+   0.0019903182983398438,
+   1.4827871322631836,
+   0.19525368511676788
+  ]
+ },
+ "fence/plastic_gate_left": {
+  "pack": "fence",
+  "model": "models/packs/fence/plastic_gate_left.glb",
+  "slots": [
+   {
+    "id": "89f27214-94a1-5b1e-bc9f-249547390899",
+    "path": "game/materials/packs/fence_plastic_gate_left_0.material-instance.json",
+    "cutout": false,
+    "name": "plastic_gate"
+   }
+  ],
+  "min": [
+   -2,
+   0,
+   -0.03231554850935936
+  ],
+  "max": [
+   0,
+   1.7999999523162842,
+   0.028149418532848358
+  ]
+ },
+ "fence/plastic_gate_right": {
+  "pack": "fence",
+  "model": "models/packs/fence/plastic_gate_right.glb",
+  "slots": [
+   {
+    "id": "540b17aa-b777-5b8c-9274-3e0b7bc93193",
+    "path": "game/materials/packs/fence_plastic_gate_right_0.material-instance.json",
+    "cutout": false,
+    "name": "plastic_gate"
+   }
+  ],
+  "min": [
+   -1.2668955662320514e-08,
+   0,
+   -0.03231542184948921
+  ],
+  "max": [
+   2.0242598056793213,
+   1.7999999523162842,
+   0.028150442987680435
+  ]
+ },
+ "fence/white_picket_fence_closed_left": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_closed_left.glb",
+  "slots": [
+   {
+    "id": "95a5e576-29cb-59a9-916a-0d6293f7ac3a",
+    "path": "game/materials/packs/fence_white_picket_fence_closed_left_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -1.0821231603622437,
+   -4.729658797941738e-08,
+   -0.11772496998310089
+  ],
+  "max": [
+   1.3059086799621582,
+   1.3655835390090942,
+   0.14359386265277863
+  ]
+ },
+ "fence/white_picket_fence_closed_right": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_closed_right.glb",
+  "slots": [
+   {
+    "id": "df89bdcc-246b-5bd7-a9b1-258e25c71619",
+    "path": "game/materials/packs/fence_white_picket_fence_closed_right_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -1.3072967529296875,
+   -6.505061378447863e-08,
+   -0.11959750950336456
+  ],
+  "max": [
+   1.082123041152954,
+   1.3655835390090942,
+   0.14172132313251495
+  ]
+ },
+ "fence/white_picket_fence_gate": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_gate.glb",
+  "slots": [
+   {
+    "id": "ba34012c-37ef-5318-99c2-36ccaf783216",
+    "path": "game/materials/packs/fence_white_picket_fence_gate_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   1.4424324035644531e-05,
+   -0.6560885906219482,
+   -0.03256284445524216
+  ],
+  "max": [
+   1.0797350406646729,
+   0.6095488667488098,
+   0.029668686911463737
+  ]
+ },
+ "fence/white_picket_fence_gate_poles": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_gate_poles.glb",
+  "slots": [
+   {
+    "id": "dc823f25-cd3d-53b7-ae89-6af523b77c75",
+    "path": "game/materials/packs/fence_white_picket_fence_gate_poles_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -1.417790412902832,
+   -6.505061378447863e-08,
+   -0.13065941631793976
+  ],
+  "max": [
+   0.1284947395324707,
+   1.3655835390090942,
+   0.13065993785858154
+  ]
+ },
+ "fence/white_picket_fence_open_left": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_open_left.glb",
+  "slots": [
+   {
+    "id": "45290a2c-5275-579b-ac6c-26472d661e3f",
+    "path": "game/materials/packs/fence_white_picket_fence_open_left_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -1.0821231603622437,
+   0.056772127747535706,
+   -0.03111564926803112
+  ],
+  "max": [
+   1.082123041152954,
+   1.3224096298217773,
+   0.03111564926803112
+  ]
+ },
+ "fence/white_picket_fence_open_right": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_open_right.glb",
+  "slots": [
+   {
+    "id": "90443a3a-2bd6-5e7b-9cbe-7fb39e1883e0",
+    "path": "game/materials/packs/fence_white_picket_fence_open_right_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -1.082123041152954,
+   0.05677217245101929,
+   -0.03111564926803112
+  ],
+  "max": [
+   1.082123041152954,
+   1.3224096298217773,
+   0.03111564926803112
+  ]
+ },
+ "fence/white_picket_fence_pole": {
+  "pack": "fence",
+  "model": "models/packs/fence/white_picket_fence_pole.glb",
+  "slots": [
+   {
+    "id": "a5617592-dcfe-57d2-8c29-36b8292e8fc0",
+    "path": "game/materials/packs/fence_white_picket_fence_pole_0.material-instance.json",
+    "cutout": false,
+    "name": "white_wood"
+   }
+  ],
+  "min": [
+   -0.12849479913711548,
+   -6.505061378447863e-08,
+   -0.13065941631793976
+  ],
+  "max": [
+   0.1284947395324707,
+   1.3655835390090942,
+   0.13065941631793976
+  ]
+ },
+ "grave/coffin_closed": {
+  "pack": "grave",
+  "model": "models/packs/grave/coffin_closed.glb",
+  "slots": [
+   {
+    "id": "397b4ff2-781f-5780-876a-25dc9974353e",
+    "path": "game/materials/packs/grave_coffin_closed_0.material-instance.json",
+    "cutout": false,
+    "name": "wood_dark"
+   },
+   {
+    "id": "35fb8ada-d18b-5116-9f05-a482e72fec0a",
+    "path": "game/materials/packs/grave_coffin_closed_1.material-instance.json",
+    "cutout": false,
+    "name": "brass_tarnished"
+   },
+   {
+    "id": "a55b3ff7-660f-5a36-9fe6-693fd279dc02",
+    "path": "game/materials/packs/grave_coffin_closed_2.material-instance.json",
+    "cutout": false,
+    "name": "wood_dark_wear"
+   }
+  ],
+  "min": [
+   -0.9785000085830688,
+   0,
+   -0.33000001311302185
+  ],
+  "max": [
+   0.9785000085830688,
+   0.48100000619888306,
+   0.33000001311302185
+  ]
+ },
+ "grave/cross_wood_crooked": {
+  "pack": "grave",
+  "model": "models/packs/grave/cross_wood_crooked.glb",
+  "slots": [
+   {
+    "id": "2540ed50-858a-5b81-9b5c-366237326f79",
+    "path": "game/materials/packs/grave_cross_wood_crooked_0.material-instance.json",
+    "cutout": false,
+    "name": "wood_weathered"
+   },
+   {
+    "id": "6538eeef-5e37-5cdf-bfee-ac1af586a418",
+    "path": "game/materials/packs/grave_cross_wood_crooked_1.material-instance.json",
+    "cutout": false,
+    "name": "rope"
+   },
+   {
+    "id": "181884ca-fe37-5c6f-88e5-bba7edfbb41b",
+    "path": "game/materials/packs/grave_cross_wood_crooked_2.material-instance.json",
+    "cutout": false,
+    "name": "dirt"
+   },
+   {
+    "id": "37496942-f690-5452-8196-ebb132792b87",
+    "path": "game/materials/packs/grave_cross_wood_crooked_3.material-instance.json",
+    "cutout": false,
+    "name": "wood_weathered_wear"
+   }
+  ],
+  "min": [
+   -0.34152281284332275,
+   0,
+   -0.5824501514434814
+  ],
+  "max": [
+   0.34152281284332275,
+   0.9264640808105469,
+   0.5824501514434814
+  ]
+ },
+ "grave/fence_iron": {
+  "pack": "grave",
+  "model": "models/packs/grave/fence_iron.glb",
+  "slots": [
+   {
+    "id": "d715cae2-f0ce-5780-ae72-8f12b6cb0bfe",
+    "path": "game/materials/packs/grave_fence_iron_0.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark"
+   },
+   {
+    "id": "2fee0bcc-08fe-5702-99e3-4755163b89af",
+    "path": "game/materials/packs/grave_fence_iron_1.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark_wear"
+   }
+  ],
+  "min": [
+   -1.024999976158142,
+   0,
+   -0.05000000074505806
+  ],
+  "max": [
+   1.024999976158142,
+   1.6700000762939453,
+   0.05000000074505806
+  ]
+ },
+ "grave/fence_iron_b": {
+  "pack": "grave",
+  "model": "models/packs/grave/fence_iron_b.glb",
+  "slots": [
+   {
+    "id": "2faea1c2-d828-5139-92ce-9b72ffe1a675",
+    "path": "game/materials/packs/grave_fence_iron_b_0.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark"
+   },
+   {
+    "id": "e55bd029-5a1f-5ebd-95fb-15075be4023e",
+    "path": "game/materials/packs/grave_fence_iron_b_1.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark_wear"
+   }
+  ],
+  "min": [
+   -1.024999976158142,
+   0,
+   -0.05000000074505806
+  ],
+  "max": [
+   1.024999976158142,
+   1.6700000762939453,
+   0.05000000074505806
+  ]
+ },
+ "grave/fence_iron_post": {
+  "pack": "grave",
+  "model": "models/packs/grave/fence_iron_post.glb",
+  "slots": [
+   {
+    "id": "b29a5f6a-0248-54a1-af83-678f2ebda785",
+    "path": "game/materials/packs/grave_fence_iron_post_0.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark"
+   },
+   {
+    "id": "75b476bf-0536-5d9c-b4b3-6f01c644bb27",
+    "path": "game/materials/packs/grave_fence_iron_post_1.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark_wear"
+   }
+  ],
+  "min": [
+   -0.05000000074505806,
+   0,
+   -0.05000000074505806
+  ],
+  "max": [
+   0.05000000074505806,
+   1.6700000762939453,
+   0.05000000074505806
+  ]
+ },
+ "grave/grave_mound": {
+  "pack": "grave",
+  "model": "models/packs/grave/grave_mound.glb",
+  "slots": [
+   {
+    "id": "4a541133-b5ec-5469-9864-3d878857ea56",
+    "path": "game/materials/packs/grave_grave_mound_0.material-instance.json",
+    "cutout": false,
+    "name": "dirt"
+   }
+  ],
+  "min": [
+   -0.553975522518158,
+   0,
+   -1.0727803707122803
+  ],
+  "max": [
+   0.553975522518158,
+   0.27431219816207886,
+   1.0727803707122803
+  ]
+ },
+ "grave/gravestone_cross": {
+  "pack": "grave",
+  "model": "models/packs/grave/gravestone_cross.glb",
+  "slots": [
+   {
+    "id": "a2ad7112-6786-5e84-8d67-a22315ffdc72",
+    "path": "game/materials/packs/grave_gravestone_cross_0.material-instance.json",
+    "cutout": false,
+    "name": "stone_granite"
+   },
+   {
+    "id": "d88441f0-668b-58d6-b631-7bc2bd788372",
+    "path": "game/materials/packs/grave_gravestone_cross_1.material-instance.json",
+    "cutout": false,
+    "name": "engraving_granite"
+   }
+  ],
+  "min": [
+   -0.4000000059604645,
+   0,
+   -0.15000000596046448
+  ],
+  "max": [
+   0.4000000059604645,
+   1.2400000095367432,
+   0.15000000596046448
+  ]
+ },
+ "grave/gravestone_rounded": {
+  "pack": "grave",
+  "model": "models/packs/grave/gravestone_rounded.glb",
+  "slots": [
+   {
+    "id": "dcc697b4-4e9c-5f3d-9704-53e70d9859de",
+    "path": "game/materials/packs/grave_gravestone_rounded_0.material-instance.json",
+    "cutout": false,
+    "name": "engraving_marble"
+   },
+   {
+    "id": "5e621935-eda7-56a7-a2df-d7b10e44bc66",
+    "path": "game/materials/packs/grave_gravestone_rounded_1.material-instance.json",
+    "cutout": false,
+    "name": "stone_marble_wear"
+   }
+  ],
+  "min": [
+   -0.36000001430511475,
+   0,
+   -0.12999999523162842
+  ],
+  "max": [
+   0.36000001430511475,
+   0.9736930727958679,
+   0.12999999523162842
+  ]
+ },
+ "grave/lantern_grave": {
+  "pack": "grave",
+  "model": "models/packs/grave/lantern_grave.glb",
+  "slots": [
+   {
+    "id": "b075b032-389d-5dc1-aa36-d051c2be4cb7",
+    "path": "game/materials/packs/grave_lantern_grave_0.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark"
+   },
+   {
+    "id": "1d1764cb-764d-59f3-acd0-030aabae2955",
+    "path": "game/materials/packs/grave_lantern_grave_1.material-instance.json",
+    "cutout": false,
+    "name": "glow_warm"
+   },
+   {
+    "id": "c502aefa-31f4-58d7-b07c-2a04d077c9d2",
+    "path": "game/materials/packs/grave_lantern_grave_2.material-instance.json",
+    "cutout": false,
+    "name": "wax"
+   },
+   {
+    "id": "62142c90-5cd5-573f-9793-108fae39a85d",
+    "path": "game/materials/packs/grave_lantern_grave_3.material-instance.json",
+    "cutout": false,
+    "name": "dark_void"
+   },
+   {
+    "id": "ff313543-e898-5824-81bf-856017e51f68",
+    "path": "game/materials/packs/grave_lantern_grave_4.material-instance.json",
+    "cutout": true,
+    "name": "flame"
+   },
+   {
+    "id": "f4dc057e-ba26-5db0-bee1-b65a4c6ab37d",
+    "path": "game/materials/packs/grave_lantern_grave_5.material-instance.json",
+    "cutout": false,
+    "name": "iron_dark_wear"
+   }
+  ],
+  "min": [
+   -0.07778174430131912,
+   0,
+   -0.07778174430131912
+  ],
+  "max": [
+   0.07778174430131912,
+   0.38999998569488525,
+   0.07778174430131912
+  ]
+ },
+ "grave/dead_stump": {
+  "pack": "grave",
+  "model": "models/packs/grave/dead_stump.glb",
+  "slots": [
+   {
+    "id": "4927a263-099e-51ec-816a-beebe7e13355",
+    "path": "game/materials/packs/grave_dead_stump_0.material-instance.json",
+    "cutout": false,
+    "name": "wood_weathered"
+   },
+   {
+    "id": "07f3d2c9-6652-53b7-b228-fbdfea22c6cb",
+    "path": "game/materials/packs/grave_dead_stump_1.material-instance.json",
+    "cutout": false,
+    "name": "bark_dead_wear"
+   },
+   {
+    "id": "17141cb8-9227-5cd1-a919-8d0ead13761a",
+    "path": "game/materials/packs/grave_dead_stump_2.material-instance.json",
+    "cutout": false,
+    "name": "wood_weathered_wear"
+   }
+  ],
+  "min": [
+   -0.5989300012588501,
+   0,
+   -0.5989300012588501
+  ],
+  "max": [
+   0.5989300012588501,
+   0.6911450624465942,
+   0.5989300012588501
+  ]
+ },
+ "grave/dead_tree_twisted": {
+  "pack": "grave",
+  "model": "models/packs/grave/dead_tree_twisted.glb",
+  "slots": [
+   {
+    "id": "04d332a9-291e-5416-b0d6-079bcd57f1fa",
+    "path": "game/materials/packs/grave_dead_tree_twisted_0.material-instance.json",
+    "cutout": true,
+    "name": "bark_dead"
+   },
+   {
+    "id": "52bb1711-6a11-5fb9-ba44-4494bac306fe",
+    "path": "game/materials/packs/grave_dead_tree_twisted_1.material-instance.json",
+    "cutout": true,
+    "name": "bark_dead_wear"
+   }
+  ],
+  "min": [
+   -1.2095379829406738,
+   0,
+   -1.4888397455215454
+  ],
+  "max": [
+   1.2095379829406738,
+   4.216702938079834,
+   1.4888397455215454
+  ]
+ },
+ "grave/grass_tuft_dry": {
+  "pack": "grave",
+  "model": "models/packs/grave/grass_tuft_dry.glb",
+  "slots": [
+   {
+    "id": "6759b979-0171-5b41-8a50-c3698fe1a769",
+    "path": "game/materials/packs/grave_grass_tuft_dry_0.material-instance.json",
+    "cutout": true,
+    "name": "grass_tuft"
+   }
+  ],
+  "min": [
+   -0.3499999940395355,
+   0,
+   -0.30310890078544617
+  ],
+  "max": [
+   0.3499999940395355,
+   0.550000011920929,
+   0.30310890078544617
+  ]
+ },
+ "tree/bush01": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush01.glb",
+  "slots": [
+   {
+    "id": "c1a9f49e-e64e-50c5-91ff-967934137b4f",
+    "path": "game/materials/packs/tree_bush01_0.material-instance.json",
+    "cutout": true,
+    "name": "bush01.001"
+   }
+  ],
+  "min": [
+   -4.199999809265137,
+   -9.353917675980483e-07,
+   -4.200002193450928
+  ],
+  "max": [
+   4.199999809265137,
+   7.500001430511475,
+   4.200000286102295
+  ]
+ },
+ "tree/bush02": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush02.glb",
+  "slots": [
+   {
+    "id": "f897be04-4f68-5faf-98f1-d1f7b72afe7d",
+    "path": "game/materials/packs/tree_bush02_0.material-instance.json",
+    "cutout": true,
+    "name": "bush02.001"
+   }
+  ],
+  "min": [
+   -5.999998092651367,
+   -1.4066614539842703e-06,
+   -6.000002384185791
+  ],
+  "max": [
+   6.000001907348633,
+   7.500001907348633,
+   6.000000476837158
+  ]
+ },
+ "tree/bush03": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush03.glb",
+  "slots": [
+   {
+    "id": "1356e212-af84-507c-8e2a-319440d42612",
+    "path": "game/materials/packs/tree_bush03_0.material-instance.json",
+    "cutout": true,
+    "name": "bush03.001"
+   }
+  ],
+  "min": [
+   -3.5999999046325684,
+   -8.017643722268986e-07,
+   -3.6000022888183594
+  ],
+  "max": [
+   3.5999999046325684,
+   7.500000953674316,
+   3.6000001430511475
+  ]
+ },
+ "tree/bush04": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush04.glb",
+  "slots": [
+   {
+    "id": "357c426e-94d9-5974-b321-d40bfb1e0e90",
+    "path": "game/materials/packs/tree_bush04_0.material-instance.json",
+    "cutout": true,
+    "name": "bush04.001"
+   }
+  ],
+  "min": [
+   -4.5,
+   -1.0022054084402043e-06,
+   -4.500002384185791
+  ],
+  "max": [
+   4.5,
+   7.500001430511475,
+   4.500000476837158
+  ]
+ },
+ "tree/bush05": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush05.glb",
+  "slots": [
+   {
+    "id": "d4a9a6cd-0e93-5478-9e6b-0cbe338a6a44",
+    "path": "game/materials/packs/tree_bush05_0.material-instance.json",
+    "cutout": true,
+    "name": "bush05.001"
+   }
+  ],
+  "min": [
+   -4.800000190734863,
+   -1.0690192766560358e-06,
+   -4.800002574920654
+  ],
+  "max": [
+   4.800000190734863,
+   7.500001430511475,
+   4.8000006675720215
+  ]
+ },
+ "tree/bush06": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush06.glb",
+  "slots": [
+   {
+    "id": "761f3540-3e90-5e30-8bfd-89e61df366d4",
+    "path": "game/materials/packs/tree_bush06_0.material-instance.json",
+    "cutout": true,
+    "name": "bush06.001"
+   }
+  ],
+  "min": [
+   -4.199999809265137,
+   -9.353917675980483e-07,
+   -4.200002193450928
+  ],
+  "max": [
+   4.199999809265137,
+   7.500001430511475,
+   4.200000286102295
+  ]
+ },
+ "tree/bush07": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush07.glb",
+  "slots": [
+   {
+    "id": "575112af-2f62-5f9a-afb0-1ed7dc6c9ce6",
+    "path": "game/materials/packs/tree_bush07_0.material-instance.json",
+    "cutout": true,
+    "name": "bush07.001"
+   }
+  ],
+  "min": [
+   -5.460000038146973,
+   -1.2371467619232135e-06,
+   -5.460002422332764
+  ],
+  "max": [
+   5.460000038146973,
+   7.500001907348633,
+   5.460000514984131
+  ]
+ },
+ "tree/bush08": {
+  "pack": "tree",
+  "model": "models/packs/tree/bush08.glb",
+  "slots": [
+   {
+    "id": "b55545d0-f35c-56d2-8488-aef5c5359295",
+    "path": "game/materials/packs/tree_bush08_0.material-instance.json",
+    "cutout": true,
+    "name": "bush08.001"
+   }
+  ],
+  "min": [
+   -4.36799955368042,
+   -9.728074701342848e-07,
+   -4.368001937866211
+  ],
+  "max": [
+   4.36799955368042,
+   7.500001430511475,
+   4.368000507354736
+  ]
+ },
+ "tree/tree01": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree01.glb",
+  "slots": [
+   {
+    "id": "4d89b709-246c-5756-af58-997a20409841",
+    "path": "game/materials/packs/tree_tree01_0.material-instance.json",
+    "cutout": true,
+    "name": "tree01.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree02": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree02.glb",
+  "slots": [
+   {
+    "id": "7d571dd4-b686-5fa0-8b6a-f14910a97031",
+    "path": "game/materials/packs/tree_tree02_0.material-instance.json",
+    "cutout": true,
+    "name": "tree02"
+   }
+  ],
+  "min": [
+   -3,
+   -2.690221094781009e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree03": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree03.glb",
+  "slots": [
+   {
+    "id": "e492f66b-a266-5326-9301-10c441bdface",
+    "path": "game/materials/packs/tree_tree03_0.material-instance.json",
+    "cutout": true,
+    "name": "tree03.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree04": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree04.glb",
+  "slots": [
+   {
+    "id": "cf313ce0-4e19-5423-b99f-2569bf5ef510",
+    "path": "game/materials/packs/tree_tree04_0.material-instance.json",
+    "cutout": true,
+    "name": "tree04.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree05": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree05.glb",
+  "slots": [
+   {
+    "id": "64fabee2-af98-5b0e-8192-7657ab3c5f45",
+    "path": "game/materials/packs/tree_tree05_0.material-instance.json",
+    "cutout": true,
+    "name": "tree05.001"
+   }
+  ],
+  "min": [
+   -2.935455322265625,
+   -1.9387664451642195e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3.064544677734375,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree06": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree06.glb",
+  "slots": [
+   {
+    "id": "575f964a-d290-53a5-8219-4b23d9c7e277",
+    "path": "game/materials/packs/tree_tree06_0.material-instance.json",
+    "cutout": true,
+    "name": "tree06.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.8193371431607375e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree07": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree07.glb",
+  "slots": [
+   {
+    "id": "5ac34287-43c3-52ff-a4ef-c5eecefceeb6",
+    "path": "game/materials/packs/tree_tree07_0.material-instance.json",
+    "cutout": true,
+    "name": "tree07.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree08": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree08.glb",
+  "slots": [
+   {
+    "id": "1486d79f-4926-509e-920a-6420e62e998b",
+    "path": "game/materials/packs/tree_tree08_0.material-instance.json",
+    "cutout": true,
+    "name": "tree08.001"
+   }
+  ],
+  "min": [
+   -3.5999999046325684,
+   -1.5224469507302274e-07,
+   -3.600003719329834
+  ],
+  "max": [
+   3.5999999046325684,
+   12.500000953674316,
+   3.59999942779541
+  ]
+ },
+ "tree/tree09": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree09.glb",
+  "slots": [
+   {
+    "id": "2280c08b-a48a-5f20-8390-932d4ccd51ea",
+    "path": "game/materials/packs/tree_tree09_0.material-instance.json",
+    "cutout": true,
+    "name": "tree09.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.7579321820448968e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree10": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree10.glb",
+  "slots": [
+   {
+    "id": "f6763d62-90cc-5549-9e93-94ea9994220e",
+    "path": "game/materials/packs/tree_tree10_0.material-instance.json",
+    "cutout": true,
+    "name": "tree10.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree11": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree11.glb",
+  "slots": [
+   {
+    "id": "cd0dcd94-0533-5dc6-96da-b858b1618ad9",
+    "path": "game/materials/packs/tree_tree11_0.material-instance.json",
+    "cutout": true,
+    "name": "tree11.001"
+   }
+  ],
+  "min": [
+   -3.5999937057495117,
+   -1.5067990943862242e-07,
+   -3.600003719329834
+  ],
+  "max": [
+   3.600006341934204,
+   12.500000953674316,
+   3.59999942779541
+  ]
+ },
+ "tree/tree12": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree12.glb",
+  "slots": [
+   {
+    "id": "49e846fe-b325-576e-82ca-cd462ba17deb",
+    "path": "game/materials/packs/tree_tree12_0.material-instance.json",
+    "cutout": true,
+    "name": "tree12.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.5067990943862242e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree13": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree13.glb",
+  "slots": [
+   {
+    "id": "e20ce30a-9d92-56cd-97af-8edaeb68c73a",
+    "path": "game/materials/packs/tree_tree13_0.material-instance.json",
+    "cutout": true,
+    "name": "tree13.001"
+   }
+  ],
+  "min": [
+   -3,
+   -1.2556658646190044e-07,
+   -3.0000038146972656
+  ],
+  "max": [
+   3,
+   12.500000953674316,
+   2.999999523162842
+  ]
+ },
+ "tree/tree14": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree14.glb",
+  "slots": [
+   {
+    "id": "0f5be5a0-4ed1-5826-84b1-81f45ed240f5",
+    "path": "game/materials/packs/tree_tree14_0.material-instance.json",
+    "cutout": true,
+    "name": "tree14.001"
+   }
+  ],
+  "min": [
+   -5.999968528747559,
+   -2.486218591002398e-07,
+   -6.000003814697266
+  ],
+  "max": [
+   6.000030517578125,
+   12.500001907348633,
+   5.999999046325684
+  ]
+ },
+ "tree/tree15": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree15.glb",
+  "slots": [
+   {
+    "id": "9d41dc40-1779-53c0-acaf-19d23b094995",
+    "path": "game/materials/packs/tree_tree15_0.material-instance.json",
+    "cutout": true,
+    "name": "tree15.001"
+   }
+  ],
+  "min": [
+   -3.8999998569488525,
+   -1.2556658646190044e-07,
+   -3.9000041484832764
+  ],
+  "max": [
+   3.8999998569488525,
+   12.500000953674316,
+   3.8999998569488525
+  ]
+ },
+ "tree/tree16": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree16.glb",
+  "slots": [
+   {
+    "id": "97f83151-f2df-5b58-b2b7-5a43cfd816df",
+    "path": "game/materials/packs/tree_tree16_0.material-instance.json",
+    "cutout": true,
+    "name": "tree16.001"
+   }
+  ],
+  "min": [
+   -5.070004940032959,
+   -1.8834990100913274e-07,
+   -5.070004463195801
+  ],
+  "max": [
+   5.069995403289795,
+   12.500001907348633,
+   5.070000171661377
+  ]
+ },
+ "tree/tree17": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree17.glb",
+  "slots": [
+   {
+    "id": "9ad56545-b22d-5234-96c5-1ca54380f057",
+    "path": "game/materials/packs/tree_tree17_0.material-instance.json",
+    "cutout": true,
+    "name": "tree17.001"
+   }
+  ],
+  "min": [
+   -6,
+   -4.5956937810842646e-07,
+   -6.000004291534424
+  ],
+  "max": [
+   6,
+   12.500001907348633,
+   5.999999523162842
+  ]
+ },
+ "tree/tree18": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree18.glb",
+  "slots": [
+   {
+    "id": "346dfb9c-3201-584e-aa77-b59e1eeabc4b",
+    "path": "game/materials/packs/tree_tree18_0.material-instance.json",
+    "cutout": true,
+    "name": "tree18.001"
+   }
+  ],
+  "min": [
+   -4.4226861000061035,
+   -1.8336508844640775e-07,
+   -4.492689609527588
+  ],
+  "max": [
+   4.562685489654541,
+   12.500000953674316,
+   4.492685317993164
+  ]
+ },
+ "tree/tree19": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree19.glb",
+  "slots": [
+   {
+    "id": "002aea76-f878-5da3-b0e2-98ccab3590de",
+    "path": "game/materials/packs/tree_tree19_0.material-instance.json",
+    "cutout": true,
+    "name": "tree19.001"
+   }
+  ],
+  "min": [
+   -6,
+   -2.2601986415793363e-07,
+   -6.000004291534424
+  ],
+  "max": [
+   6,
+   12.500001907348633,
+   5.999999523162842
+  ]
+ },
+ "tree/tree20": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree20.glb",
+  "slots": [
+   {
+    "id": "b4055278-0fae-5bb9-af94-f820d2480cf2",
+    "path": "game/materials/packs/tree_tree20_0.material-instance.json",
+    "cutout": true,
+    "name": "tree20.001"
+   }
+  ],
+  "min": [
+   -5.464846611022949,
+   -1.2556658646190044e-07,
+   -5.445005416870117
+  ],
+  "max": [
+   5.4251532554626465,
+   13.000001907348633,
+   5.445000648498535
+  ]
+ },
+ "tree/tree21": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree21.glb",
+  "slots": [
+   {
+    "id": "c923ef41-597f-5868-984b-adfb97d3b2d0",
+    "path": "game/materials/packs/tree_tree21_0.material-instance.json",
+    "cutout": true,
+    "name": "tree21.001"
+   }
+  ],
+  "min": [
+   -6.000030517578125,
+   -1.6323657803241076e-07,
+   -6.000004291534424
+  ],
+  "max": [
+   5.999969482421875,
+   12.500001907348633,
+   5.999999523162842
+  ]
+ },
+ "tree/tree22": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree22.glb",
+  "slots": [
+   {
+    "id": "6d25df5c-b657-5d87-960e-16a787b55600",
+    "path": "game/materials/packs/tree_tree22_0.material-instance.json",
+    "cutout": true,
+    "name": "tree22.001"
+   }
+  ],
+  "min": [
+   -7.200043201446533,
+   -2.2601986415793363e-07,
+   -7.200003623962402
+  ],
+  "max": [
+   7.199956893920898,
+   12.500001907348633,
+   7.19999885559082
+  ]
+ },
+ "tree/tree23": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree23.glb",
+  "slots": [
+   {
+    "id": "a19f52d4-ec44-5f33-868e-3ca764708be3",
+    "path": "game/materials/packs/tree_tree23_0.material-instance.json",
+    "cutout": true,
+    "name": "tree23.001"
+   }
+  ],
+  "min": [
+   -6.60003662109375,
+   -3.0135981887724483e-07,
+   -6.600004196166992
+  ],
+  "max": [
+   6.599963188171387,
+   12.500001907348633,
+   6.59999942779541
+  ]
+ },
+ "tree/tree24": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree24.glb",
+  "slots": [
+   {
+    "id": "6cc6fab0-8da4-5533-a7db-23edd5267637",
+    "path": "game/materials/packs/tree_tree24_0.material-instance.json",
+    "cutout": true,
+    "name": "tree24.001"
+   }
+  ],
+  "min": [
+   -6.60003662109375,
+   -3.0135981887724483e-07,
+   -6.600004196166992
+  ],
+  "max": [
+   6.599963188171387,
+   12.500001907348633,
+   6.59999942779541
+  ]
+ },
+ "tree/tree25": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree25.glb",
+  "slots": [
+   {
+    "id": "53b0113f-740a-56a7-aea8-5768a6541274",
+    "path": "game/materials/packs/tree_tree25_0.material-instance.json",
+    "cutout": true,
+    "name": "tree25.001"
+   }
+  ],
+  "min": [
+   -4.4226861000061035,
+   -2.7504762556418427e-07,
+   -4.492689609527588
+  ],
+  "max": [
+   4.562685489654541,
+   12.500000953674316,
+   4.492685317993164
+  ]
+ },
+ "tree/tree26": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree26.glb",
+  "slots": [
+   {
+    "id": "99038915-e7aa-5c38-a10a-59efb1b032ba",
+    "path": "game/materials/packs/tree_tree26_0.material-instance.json",
+    "cutout": true,
+    "name": "tree26.001"
+   }
+  ],
+  "min": [
+   -3.9499993324279785,
+   -3.1691286039858824e-07,
+   -3.9000046253204346
+  ],
+  "max": [
+   3.8500008583068848,
+   13.90000057220459,
+   3.8999977111816406
+  ]
+ },
+ "tree/tree27": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree27.glb",
+  "slots": [
+   {
+    "id": "12a69462-afe1-5a71-9025-806fc72ba0d0",
+    "path": "game/materials/packs/tree_tree27_0.material-instance.json",
+    "cutout": true,
+    "name": "tree27.001"
+   }
+  ],
+  "min": [
+   -3.8999998569488525,
+   -1.2556658646190044e-07,
+   -3.90000319480896
+  ],
+  "max": [
+   3.8999998569488525,
+   9.000000953674316,
+   3.8999993801116943
+  ]
+ },
+ "tree/tree28": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree28.glb",
+  "slots": [
+   {
+    "id": "1499e72b-6d7b-56e6-8205-0d22f824ffc0",
+    "path": "game/materials/packs/tree_tree28_0.material-instance.json",
+    "cutout": true,
+    "name": "tree28.001"
+   }
+  ],
+  "min": [
+   -5.040002822875977,
+   -1.2556658646190044e-07,
+   -5.040003776550293
+  ],
+  "max": [
+   5.03999662399292,
+   12.500001907348633,
+   5.039999008178711
+  ]
+ },
+ "tree/tree29": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree29.glb",
+  "slots": [
+   {
+    "id": "1992826f-a5e9-5d79-8220-ec4d07f5b850",
+    "path": "game/materials/packs/tree_tree29_0.material-instance.json",
+    "cutout": true,
+    "name": "tree29.001"
+   }
+  ],
+  "min": [
+   -5.100000381469727,
+   -1.7579321820448968e-07,
+   -5.100004196166992
+  ],
+  "max": [
+   5.100000381469727,
+   12.500001907348633,
+   5.09999942779541
+  ]
+ },
+ "tree/tree30": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree30.glb",
+  "slots": [
+   {
+    "id": "111ed07c-4f9b-5f4a-a0a2-fe763ea47dbc",
+    "path": "game/materials/packs/tree_tree30_0.material-instance.json",
+    "cutout": true,
+    "name": "tree30.001"
+   }
+  ],
+  "min": [
+   -4.5,
+   -1.2556658646190044e-07,
+   -4.500004291534424
+  ],
+  "max": [
+   4.5,
+   12.500000953674316,
+   4.499999523162842
+  ]
+ },
+ "tree/tree31": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree31.glb",
+  "slots": [
+   {
+    "id": "2f55dc41-9328-5764-9954-6c939d03009c",
+    "path": "game/materials/packs/tree_tree31_0.material-instance.json",
+    "cutout": true,
+    "name": "tree31.001"
+   }
+  ],
+  "min": [
+   -4.5,
+   -1.2556658646190044e-07,
+   -4.500004291534424
+  ],
+  "max": [
+   4.5,
+   12.500000953674316,
+   4.499999523162842
+  ]
+ },
+ "tree/tree32": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree32.glb",
+  "slots": [
+   {
+    "id": "1ed9af94-622f-5165-af4c-92772fa18fe6",
+    "path": "game/materials/packs/tree_tree32_0.material-instance.json",
+    "cutout": true,
+    "name": "tree32.001"
+   }
+  ],
+  "min": [
+   -4.5,
+   -1.2556658646190044e-07,
+   -4.500004291534424
+  ],
+  "max": [
+   4.5,
+   12.500000953674316,
+   4.499999523162842
+  ]
+ },
+ "tree/tree33": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree33.glb",
+  "slots": [
+   {
+    "id": "aab6edbc-20a3-5030-86de-300693dc92c1",
+    "path": "game/materials/packs/tree_tree33_0.material-instance.json",
+    "cutout": true,
+    "name": "tree33.001"
+   }
+  ],
+  "min": [
+   -4.5,
+   -1.2556658646190044e-07,
+   -4.500004291534424
+  ],
+  "max": [
+   4.5,
+   12.500000953674316,
+   4.499999523162842
+  ]
+ },
+ "tree/tree34": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree34.glb",
+  "slots": [
+   {
+    "id": "eac7760a-6ea8-56bb-85b4-ed89cf11c020",
+    "path": "game/materials/packs/tree_tree34_0.material-instance.json",
+    "cutout": true,
+    "name": "tree34.001"
+   }
+  ],
+  "min": [
+   -7.200043201446533,
+   -2.2601986415793363e-07,
+   -7.200003623962402
+  ],
+  "max": [
+   7.199956893920898,
+   12.500001907348633,
+   7.19999885559082
+  ]
+ },
+ "tree/tree35": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree35.glb",
+  "slots": [
+   {
+    "id": "a07b7222-b7b6-594e-9e2d-9770cf0b713b",
+    "path": "game/materials/packs/tree_tree35_0.material-instance.json",
+    "cutout": true,
+    "name": "tree35.001"
+   }
+  ],
+  "min": [
+   -5.100000381469727,
+   -1.2556658646190044e-07,
+   -5.100003719329834
+  ],
+  "max": [
+   5.100000381469727,
+   12.500001907348633,
+   5.09999942779541
+  ]
+ },
+ "tree/tree36": {
+  "pack": "tree",
+  "model": "models/packs/tree/tree36.glb",
+  "slots": [
+   {
+    "id": "85d80813-f4ab-5043-a2b0-8f86b8e76bd2",
+    "path": "game/materials/packs/tree_tree36_0.material-instance.json",
+    "cutout": true,
+    "name": "tree36.001"
+   }
+  ],
+  "min": [
+   -5.100000381469727,
+   -1.2556658646190044e-07,
+   -5.100003719329834
+  ],
+  "max": [
+   5.100000381469727,
+   12.500001907348633,
+   5.09999942779541
+  ]
+ },
+ "car/car": {
+  "pack": "car",
+  "model": "models/packs/car/car.glb",
+  "slots": [
+   {
+    "id": "dc552bd0-cd56-5399-825a-72ce520d8005",
+    "path": "game/materials/packs/car_car_0.material-instance.json",
+    "cutout": false,
+    "name": "car_mat"
+   }
+  ],
+  "min": [
+   -1.2073659896850586,
+   -0.03912811726331711,
+   -3.082115888595581
+  ],
+  "max": [
+   1.3505909442901611,
+   2.1352739334106445,
+   3.068229913711548
+  ]
+ },
+ "car/car2": {
+  "pack": "car",
+  "model": "models/packs/car/car2.glb",
+  "slots": [
+   {
+    "id": "bd513a90-a409-54bb-a416-900fdeff1953",
+    "path": "game/materials/packs/car_car2_0.material-instance.json",
+    "cutout": false,
+    "name": "car2_mat"
+   }
+  ],
+  "min": [
+   -1.4492000341415405,
+   -0.027023857459425926,
+   -3.2970569133758545
+  ],
+  "max": [
+   1.449200987815857,
+   2.1716268062591553,
+   3.2359540462493896
+  ]
+ },
+ "car/car3": {
+  "pack": "car",
+  "model": "models/packs/car/car3.glb",
+  "slots": [
+   {
+    "id": "1204876a-00f1-5ede-a494-8a8cdbde2d59",
+    "path": "game/materials/packs/car_car3_0.material-instance.json",
+    "cutout": false,
+    "name": "car3_mat"
+   }
+  ],
+  "min": [
+   -1.3240330219268799,
+   -0.03988213837146759,
+   -2.778657913208008
+  ],
+  "max": [
+   1.3240339756011963,
+   2.103996992111206,
+   2.8327369689941406
+  ]
+ },
+ "car/car4": {
+  "pack": "car",
+  "model": "models/packs/car/car4.glb",
+  "slots": [
+   {
+    "id": "084eb409-b492-521e-a57d-d150cde5779d",
+    "path": "game/materials/packs/car_car4_0.material-instance.json",
+    "cutout": false,
+    "name": "car4_mat"
+   }
+  ],
+  "min": [
+   -1.6976710557937622,
+   -0.0359981507062912,
+   -3.1470439434051514
+  ],
+  "max": [
+   1.6976710557937622,
+   2.706636905670166,
+   3.1513350009918213
+  ]
+ },
+ "car/car5": {
+  "pack": "car",
+  "model": "models/packs/car/car5.glb",
+  "slots": [
+   {
+    "id": "7e6416f1-f4aa-5f0a-947f-8e80bea07946",
+    "path": "game/materials/packs/car_car5_0.material-instance.json",
+    "cutout": false,
+    "name": "car5_mat"
+   }
+  ],
+  "min": [
+   -1.3906019926071167,
+   -0.02726582996547222,
+   -3.637547016143799
+  ],
+  "max": [
+   1.3906019926071167,
+   2.019109010696411,
+   3.7282888889312744
+  ]
+ },
+ "car/car5_police": {
+  "pack": "car",
+  "model": "models/packs/car/car5_police.glb",
+  "slots": [
+   {
+    "id": "90c6e966-35e2-5ec5-9696-55c2be92e7bf",
+    "path": "game/materials/packs/car_car5_police_0.material-instance.json",
+    "cutout": false,
+    "name": "car5_police_mat"
+   }
+  ],
+  "min": [
+   -1.3906019926071167,
+   -0.02726582996547222,
+   -3.637547016143799
+  ],
+  "max": [
+   1.3906019926071167,
+   2.2175850868225098,
+   3.7282888889312744
+  ]
+ },
+ "car/car5_taxi": {
+  "pack": "car",
+  "model": "models/packs/car/car5_taxi.glb",
+  "slots": [
+   {
+    "id": "588ed083-a550-575d-929c-d33ec82df5db",
+    "path": "game/materials/packs/car_car5_taxi_0.material-instance.json",
+    "cutout": false,
+    "name": "car5_taxi_mat"
+   }
+  ],
+  "min": [
+   -1.3906019926071167,
+   -0.02726582996547222,
+   -3.637547016143799
+  ],
+  "max": [
+   1.3906019926071167,
+   2.2175850868225098,
+   3.6643989086151123
+  ]
+ },
+ "car/car6": {
+  "pack": "car",
+  "model": "models/packs/car/car6.glb",
+  "slots": [
+   {
+    "id": "20f29c56-5ec3-5e47-a0d5-9210e88306e2",
+    "path": "game/materials/packs/car_car6_0.material-instance.json",
+    "cutout": false,
+    "name": "car6_mat"
+   }
+  ],
+  "min": [
+   -1.240218997001648,
+   -9.386231880625928e-08,
+   -3.152484893798828
+  ],
+  "max": [
+   1.240218997001648,
+   1.6682318449020386,
+   3.207353115081787
+  ]
+ },
+ "car/car7": {
+  "pack": "car",
+  "model": "models/packs/car/car7.glb",
+  "slots": [
+   {
+    "id": "d8a8c093-d01b-53c7-a85a-5eb22c0f6230",
+    "path": "game/materials/packs/car_car7_0.material-instance.json",
+    "cutout": false,
+    "name": "car7_mat"
+   }
+  ],
+  "min": [
+   -1.2130299806594849,
+   -0.05310916155576706,
+   -2.890765905380249
+  ],
+  "max": [
+   1.2130299806594849,
+   2.81027889251709,
+   2.890765905380249
+  ]
+ },
+ "car/car8": {
+  "pack": "car",
+  "model": "models/packs/car/car8.glb",
+  "slots": [
+   {
+    "id": "6be2b872-fed4-525b-8e97-6a61278cb92f",
+    "path": "game/materials/packs/car_car8_0.material-instance.json",
+    "cutout": false,
+    "name": "car8_mat"
+   }
+  ],
+  "min": [
+   -1.583251953125,
+   -0.038836147636175156,
+   -3.767357110977173
+  ],
+  "max": [
+   1.583251953125,
+   3.1957292556762695,
+   3.12477707862854
+  ]
+ },
+ "street/barrel": {
+  "pack": "street",
+  "model": "models/packs/street/barrel.glb",
+  "slots": [
+   {
+    "id": "462aa04e-43e3-5efd-9fa1-6510e8d5862e",
+    "path": "game/materials/packs/street_barrel_0.material-instance.json",
+    "cutout": true,
+    "name": "Barrel"
+   }
+  ],
+  "min": [
+   -0.6000000238418579,
+   -5.245366807571372e-08,
+   -0.6000000238418579
+  ],
+  "max": [
+   0.6312317848205566,
+   1.7714406251907349,
+   0.6000001430511475
+  ]
+ },
+ "street/bottles": {
+  "pack": "street",
+  "model": "models/packs/street/bottles.glb",
+  "slots": [
+   {
+    "id": "a33f8e33-e9dd-5cfd-9062-62841fc9c1e2",
+    "path": "game/materials/packs/street_bottles_0.material-instance.json",
+    "cutout": true,
+    "name": "Bottles"
+   }
+  ],
+  "min": [
+   -0.13361521065235138,
+   -0.13205301761627197,
+   -0.1332608014345169
+  ],
+  "max": [
+   0.1303691565990448,
+   0.7607797980308533,
+   0.13329638540744781
+  ]
+ },
+ "street/box": {
+  "pack": "street",
+  "model": "models/packs/street/box.glb",
+  "slots": [
+   {
+    "id": "cb7efc5d-ed00-5ad9-9363-349a0929fc3c",
+    "path": "game/materials/packs/street_box_0.material-instance.json",
+    "cutout": true,
+    "name": "Box"
+   }
+  ],
+  "min": [
+   -1,
+   0,
+   -1
+  ],
+  "max": [
+   1,
+   2,
+   1
+  ]
+ },
+ "street/conditioner": {
+  "pack": "street",
+  "model": "models/packs/street/conditioner.glb",
+  "slots": [
+   {
+    "id": "f0ddd03b-d4b7-59fd-b0d4-d1e8f04ff853",
+    "path": "game/materials/packs/street_conditioner_0.material-instance.json",
+    "cutout": true,
+    "name": "Conditioner"
+   }
+  ],
+  "min": [
+   -0.6000000238418579,
+   0,
+   -0.9000000357627869
+  ],
+  "max": [
+   0.6000000238418579,
+   1.2000000476837158,
+   0.9000000357627869
+  ]
+ },
+ "street/crowbar": {
+  "pack": "street",
+  "model": "models/packs/street/crowbar.glb",
+  "slots": [
+   {
+    "id": "889870d8-3bd6-5c1f-af0d-29448ffe680c",
+    "path": "game/materials/packs/street_crowbar_0.material-instance.json",
+    "cutout": true,
+    "name": "Crowbar"
+   }
+  ],
+  "min": [
+   -0.07550394535064697,
+   -0.5050708651542664,
+   -0.039525631815195084
+  ],
+  "max": [
+   0.18715204298496246,
+   0.48218345642089844,
+   0.039525631815195084
+  ]
+ },
+ "street/flashlight": {
+  "pack": "street",
+  "model": "models/packs/street/flashlight.glb",
+  "slots": [
+   {
+    "id": "aedbf2c9-4e8d-5c9d-a468-73184a67dcc2",
+    "path": "game/materials/packs/street_flashlight_0.material-instance.json",
+    "cutout": true,
+    "name": "Flashlight"
+   }
+  ],
+  "min": [
+   -0.10933107882738113,
+   -0.07181397080421448,
+   -0.10933112353086472
+  ],
+  "max": [
+   0.10933107882738113,
+   0.48491716384887695,
+   0.10933103412389755
+  ]
+ },
+ "street/floppy": {
+  "pack": "street",
+  "model": "models/packs/street/floppy.glb",
+  "slots": [
+   {
+    "id": "b7eba31b-6a18-54b5-bde6-4347a103cde1",
+    "path": "game/materials/packs/street_floppy_0.material-instance.json",
+    "cutout": true,
+    "name": "Floppy"
+   }
+  ],
+  "min": [
+   -0.25,
+   -0.009999999776482582,
+   -0.25
+  ],
+  "max": [
+   0.25,
+   0.009999999776482582,
+   0.25
+  ]
+ },
+ "street/garbagebag": {
+  "pack": "street",
+  "model": "models/packs/street/garbagebag.glb",
+  "slots": [
+   {
+    "id": "fb2897ff-dad5-5a8d-b1c1-4c48ad12ba09",
+    "path": "game/materials/packs/street_garbagebag_0.material-instance.json",
+    "cutout": true,
+    "name": "GarbageBag"
+   }
+  ],
+  "min": [
+   -0.9769279360771179,
+   -0.13022711873054504,
+   -1.0167603492736816
+  ],
+  "max": [
+   1.1278772354125977,
+   2.035813093185425,
+   1.1666078567504883
+  ]
+ },
+ "street/gasmask": {
+  "pack": "street",
+  "model": "models/packs/street/gasmask.glb",
+  "slots": [
+   {
+    "id": "e272da9e-f0ab-5bc2-ab11-d811138cdb66",
+    "path": "game/materials/packs/street_gasmask_0.material-instance.json",
+    "cutout": true,
+    "name": "GasMask"
+   }
+  ],
+  "min": [
+   -0.6585313081741333,
+   -0.09406024217605591,
+   -0.41351595520973206
+  ],
+  "max": [
+   0.6521157026290894,
+   1.3141005039215088,
+   0.2601803243160248
+  ]
+ },
+ "street/hammer": {
+  "pack": "street",
+  "model": "models/packs/street/hammer.glb",
+  "slots": [
+   {
+    "id": "ec3032a2-aa07-5bc9-8a9a-d4ab8f585856",
+    "path": "game/materials/packs/street_hammer_0.material-instance.json",
+    "cutout": true,
+    "name": "Hammer"
+   }
+  ],
+  "min": [
+   -0.22478826344013214,
+   2.8685462281758975e-17,
+   -0.04490086808800697
+  ],
+  "max": [
+   0.23835791647434235,
+   0.6780052185058594,
+   0.04399791359901428
+  ]
+ },
+ "street/oldlock": {
+  "pack": "street",
+  "model": "models/packs/street/oldlock.glb",
+  "slots": [
+   {
+    "id": "ea10a316-708c-5e48-b576-8c7eae882062",
+    "path": "game/materials/packs/street_oldlock_0.material-instance.json",
+    "cutout": true,
+    "name": "OldLock"
+   }
+  ],
+  "min": [
+   -0.4384087026119232,
+   -0.20898789167404175,
+   -0.14625431597232819
+  ],
+  "max": [
+   0.4233984053134918,
+   0.30578723549842834,
+   0.04870851710438728
+  ]
+ },
+ "street/trashcan": {
+  "pack": "street",
+  "model": "models/packs/street/trashcan.glb",
+  "slots": [
+   {
+    "id": "27f468b6-201e-568f-8f58-19c3d6a616e3",
+    "path": "game/materials/packs/street_trashcan_0.material-instance.json",
+    "cutout": true,
+    "name": "TrashCan"
+   }
+  ],
+  "min": [
+   -2.056297779083252,
+   -2.0792680288650445e-07,
+   -1.7766245603561401
+  ],
+  "max": [
+   1.0605567693710327,
+   2.310307025909424,
+   1.776624321937561
+  ]
+ },
+ "street/sardboard": {
+  "pack": "street",
+  "model": "models/packs/street/sardboard.glb",
+  "slots": [
+   {
+    "id": "fbaf5577-beed-5874-8d63-ef134d00f966",
+    "path": "game/materials/packs/street_sardboard_0.material-instance.json",
+    "cutout": true,
+    "name": "Material.002"
+   }
+  ],
+  "min": [
+   -1,
+   -1.1920928955078125e-07,
+   -1
+  ],
+  "max": [
+   1,
+   1.1920928955078125e-07,
+   1
+  ]
+ }
+}

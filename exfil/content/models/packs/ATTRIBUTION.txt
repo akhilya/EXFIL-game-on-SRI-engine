@@ -1,0 +1,24 @@
+=== Environment asset packs (itch.io) — attribution & licenses ===
+
+"PSX Retro Style Tree Pack" by ElegantCrow — free for personal/commercial use, no resale.
+  https://elegantcrow.itch.io/psx-retro-style-tree-pack  (trees/bushes in models/packs/tree/)
+
+"PSX Horror Vol. 1 Starter - Graveyard" by Mossbyte — CC-BY-4.0.
+  https://mossbyteassets.itch.io/psx-horror-vol-1-starter  (models/packs/grave/)
+  https://creativecommons.org/licenses/by/4.0/
+
+"PSX Gas Station" by Rasingan9955 — free asset pack.
+  https://rasingan9955-alt.itch.io/psx-gas-station  (models/packs/gas/)
+
+"PSX Style Cars" by GGBot — CC0/free.
+  https://ggbot.itch.io/psx-style-cars  (models/packs/car/)
+
+"all_fences" + "Street Furniture" + "Sewer" — free PSX-style packs (itch.io).
+  (models/packs/fence/, models/packs/street/)
+
+"FREE PSX UI" by rohhsa — free.
+  https://rohhsa.itch.io  (selection cursor frame in ui/grunge/psx_select.png)
+
+"40 Free PSX Footsteps" — free itch.io pack (surface footsteps in audio/steps/, converted ogg->wav 22k mono).
+"PSX Ambient Pack" by CAPTNPHANTOM — free for personal/commercial, credit appreciated.
+  (ambient_distant.mp3 — track "Distant", compressed from source wav)

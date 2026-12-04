@@ -1,0 +1,22 @@
+{
+ "version": 2,
+ "material": {
+  "id": "a65d527b-64c6-4c2d-93d3-965ec5456002",
+  "path": "game/materials/postapoc.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "fba84589-b1ec-53e6-90b9-0820a3da53c1",
+   "path": "game/textures/packs/grave_5f0b0f00955f.png"
+  },
+  "emissionTexture": {
+   "id": "fba84589-b1ec-53e6-90b9-0820a3da53c1",
+   "path": "game/textures/packs/grave_5f0b0f00955f.png"
+  },
+  "emission": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ }
+}

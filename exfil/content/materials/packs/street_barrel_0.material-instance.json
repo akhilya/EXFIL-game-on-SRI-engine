@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "material": {
+  "id": "a65d527b-64c6-4c2d-93d3-965ec5456002",
+  "path": "game/materials/postapoc.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "6c0d9e06-fc74-5744-9e1b-6a95b516d536",
+   "path": "game/textures/packs/street_feac3bc3aa38.png"
+  },
+  "specularColor": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "shininess": 25.6
+ }
+}

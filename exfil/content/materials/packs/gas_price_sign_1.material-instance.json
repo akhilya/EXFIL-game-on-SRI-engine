@@ -1,0 +1,28 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "6a690626-6b92-5853-a732-f0bdbd7b8bb5",
+   "path": "game/textures/packs/gas_4802608c62e2.png"
+  },
+  "emissionTexture": {
+   "id": "6a690626-6b92-5853-a732-f0bdbd7b8bb5",
+   "path": "game/textures/packs/gas_4802608c62e2.png"
+  },
+  "emission": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "specularColor": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "shininess": 38.4
+ }
+}

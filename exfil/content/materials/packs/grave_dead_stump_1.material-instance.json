@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "37ed2583-96ec-4820-b86c-281450224e4d",
+  "path": "engine/primitives/default.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "1aee5c8a-5b09-5ca0-8bca-4fe4f1ef4e2d",
+   "path": "game/textures/packs/grave_32256efacf56.png"
+  }
+ }
+}

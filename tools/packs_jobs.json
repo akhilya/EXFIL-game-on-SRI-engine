@@ -1,0 +1,1255 @@
+[
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Air_Pump.glb",
+  "pack": "gas",
+  "name": "air_pump",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Bench.glb",
+  "pack": "gas",
+  "name": "bench",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Box_Pile.glb",
+  "pack": "gas",
+  "name": "box_pile",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Car_Sedan.glb",
+  "pack": "gas",
+  "name": "car_sedan",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Dumpster.glb",
+  "pack": "gas",
+  "name": "dumpster",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Fuel_Pump.glb",
+  "pack": "gas",
+  "name": "fuel_pump",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Gas_Canopy.glb",
+  "pack": "gas",
+  "name": "gas_canopy",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Ice_Chest.glb",
+  "pack": "gas",
+  "name": "ice_chest",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Jersey_Barrier.glb",
+  "pack": "gas",
+  "name": "jersey_barrier",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Newspaper_Box.glb",
+  "pack": "gas",
+  "name": "newspaper_box",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Oil_Cans.glb",
+  "pack": "gas",
+  "name": "oil_cans",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Parking_Block.glb",
+  "pack": "gas",
+  "name": "parking_block",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Phone_Booth.glb",
+  "pack": "gas",
+  "name": "phone_booth",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Price_Sign.glb",
+  "pack": "gas",
+  "name": "price_sign",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Store_Building.glb",
+  "pack": "gas",
+  "name": "store_building",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Street_Light.glb",
+  "pack": "gas",
+  "name": "street_light",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Tire.glb",
+  "pack": "gas",
+  "name": "tire",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Tire_Stack.glb",
+  "pack": "gas",
+  "name": "tire_stack",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Traffic_Cone.glb",
+  "pack": "gas",
+  "name": "traffic_cone",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Trash_Can.glb",
+  "pack": "gas",
+  "name": "trash_can",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-gas-station/PSX_Gas_Station/Models/GLB/GAS_Vending_Machine.glb",
+  "pack": "gas",
+  "name": "vending_machine",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_Wall_corner.glb",
+  "pack": "fence",
+  "name": "brick_wall_corner",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall.glb",
+  "pack": "fence",
+  "name": "brick_wall",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall_gate.glb",
+  "pack": "fence",
+  "name": "brick_wall_gate",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall_one_overhang.glb",
+  "pack": "fence",
+  "name": "brick_wall_one_overhang",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall_one_overhang_small.glb",
+  "pack": "fence",
+  "name": "brick_wall_one_overhang_small",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall_pole.glb",
+  "pack": "fence",
+  "name": "brick_wall_pole",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/brick_fence/brick_wall_small.glb",
+  "pack": "fence",
+  "name": "brick_wall_small",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_column.glb",
+  "pack": "fence",
+  "name": "drystone_column",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_column_capped.glb",
+  "pack": "fence",
+  "name": "drystone_column_capped",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_column_tiles.glb",
+  "pack": "fence",
+  "name": "drystone_column_tiles",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall.glb",
+  "pack": "fence",
+  "name": "drystone_wall",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall_capped.glb",
+  "pack": "fence",
+  "name": "drystone_wall_capped",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall_half.glb",
+  "pack": "fence",
+  "name": "drystone_wall_half",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall_half_capped.glb",
+  "pack": "fence",
+  "name": "drystone_wall_half_capped",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall_half_tiles.glb",
+  "pack": "fence",
+  "name": "drystone_wall_half_tiles",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/drystone_wall/drystone_wall_tiles.glb",
+  "pack": "fence",
+  "name": "drystone_wall_tiles",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_beam.glb",
+  "pack": "fence",
+  "name": "wooden_fence_beam",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_beam_alt.glb",
+  "pack": "fence",
+  "name": "wooden_fence_beam_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_beam_alt_2.glb",
+  "pack": "fence",
+  "name": "wooden_fence_beam_alt_2",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_broken.glb",
+  "pack": "fence",
+  "name": "wooden_fence_broken",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_broken_alt.glb",
+  "pack": "fence",
+  "name": "wooden_fence_broken_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_broken_alt2.glb",
+  "pack": "fence",
+  "name": "wooden_fence_broken_alt2",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_closed.glb",
+  "pack": "fence",
+  "name": "wooden_fence_closed",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_oen_crossed.glb",
+  "pack": "fence",
+  "name": "wooden_fence_oen_crossed",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_open.glb",
+  "pack": "fence",
+  "name": "wooden_fence_open",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_open_alt.glb",
+  "pack": "fence",
+  "name": "wooden_fence_open_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pile.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pile",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pole.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pole",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pole_alt.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pole_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pole_alt_2.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pole_alt_2",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pole_broken_large.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pole_broken_large",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/low_wooden_fence/wooden_fence_pole_broken_small.glb",
+  "pack": "fence",
+  "name": "wooden_fence_pole_broken_small",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/gate.glb",
+  "pack": "fence",
+  "name": "gate",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metal_fence_gate_with_gate.glb",
+  "pack": "fence",
+  "name": "metal_fence_gate_with_gate",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metalfence_both_sides_no_topbar.glb",
+  "pack": "fence",
+  "name": "metalfence_both_sides_no_topbar",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metalfence_both_sides_topbar.glb",
+  "pack": "fence",
+  "name": "metalfence_both_sides_topbar",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metalfence_gate_only_sides.glb",
+  "pack": "fence",
+  "name": "metalfence_gate_only_sides",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metalfence_one_side_no_topbar.glb",
+  "pack": "fence",
+  "name": "metalfence_one_side_no_topbar",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/metal_fence/metalfence_one_side_topbar.glb",
+  "pack": "fence",
+  "name": "metalfence_one_side_topbar",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_broken.glb",
+  "pack": "fence",
+  "name": "plackard_broken",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_broken_alt.glb",
+  "pack": "fence",
+  "name": "plackard_broken_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_broken_slanted.glb",
+  "pack": "fence",
+  "name": "plackard_broken_slanted",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_closed.glb",
+  "pack": "fence",
+  "name": "plackard_closed",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_closed_full.glb",
+  "pack": "fence",
+  "name": "plackard_closed_full",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner.glb",
+  "pack": "fence",
+  "name": "plackard_corner",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_closed.glb",
+  "pack": "fence",
+  "name": "plackard_corner_closed",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_closed_alt.glb",
+  "pack": "fence",
+  "name": "plackard_corner_closed_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_open.glb",
+  "pack": "fence",
+  "name": "plackard_corner_open",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_open_90.glb",
+  "pack": "fence",
+  "name": "plackard_corner_open_90",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_open_90_alt.glb",
+  "pack": "fence",
+  "name": "plackard_corner_open_90_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_corner_open_alt.glb",
+  "pack": "fence",
+  "name": "plackard_corner_open_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_open.glb",
+  "pack": "fence",
+  "name": "plackard_open",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_open_alt.glb",
+  "pack": "fence",
+  "name": "plackard_open_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_open_alt2.glb",
+  "pack": "fence",
+  "name": "plackard_open_alt2",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_open_patched.glb",
+  "pack": "fence",
+  "name": "plackard_open_patched",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_boken.glb",
+  "pack": "fence",
+  "name": "plackard_slab_boken",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_broken_alt.glb",
+  "pack": "fence",
+  "name": "plackard_slab_broken_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_chipped.glb",
+  "pack": "fence",
+  "name": "plackard_slab_chipped",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_chipped_alt.glb",
+  "pack": "fence",
+  "name": "plackard_slab_chipped_alt",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_full.glb",
+  "pack": "fence",
+  "name": "plackard_slab_full",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_half.glb",
+  "pack": "fence",
+  "name": "plackard_slab_half",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_single.glb",
+  "pack": "fence",
+  "name": "plackard_slab_single",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plackard_wall/plackard_slab_wood_patched.glb",
+  "pack": "fence",
+  "name": "plackard_slab_wood_patched",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/gate_handle.glb",
+  "pack": "fence",
+  "name": "gate_handle",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall.glb",
+  "pack": "fence",
+  "name": "plaster_wall",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall_column.glb",
+  "pack": "fence",
+  "name": "plaster_wall_column",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall_column_fancy.glb",
+  "pack": "fence",
+  "name": "plaster_wall_column_fancy",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall_fenced.glb",
+  "pack": "fence",
+  "name": "plaster_wall_fenced",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall_half.glb",
+  "pack": "fence",
+  "name": "plaster_wall_half",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plaster_wall_half_fenced.glb",
+  "pack": "fence",
+  "name": "plaster_wall_half_fenced",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plastic_gate_left.glb",
+  "pack": "fence",
+  "name": "plastic_gate_left",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/plaster_wall/plastic_gate_right.glb",
+  "pack": "fence",
+  "name": "plastic_gate_right",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_closed_left.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_closed_left",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_closed_right.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_closed_right",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_gate.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_gate",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_gate_poles.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_gate_poles",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_open_left.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_open_left",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_open_right.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_open_right",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/all_fences/Fences/white_picket_fence/white_picket_fence_pole.glb",
+  "pack": "fence",
+  "name": "white_picket_fence_pole",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/coffin_closed.glb",
+  "pack": "grave",
+  "name": "coffin_closed",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/cross_wood_crooked.glb",
+  "pack": "grave",
+  "name": "cross_wood_crooked",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/fence_iron.glb",
+  "pack": "grave",
+  "name": "fence_iron",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/fence_iron_b.glb",
+  "pack": "grave",
+  "name": "fence_iron_b",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/fence_iron_post.glb",
+  "pack": "grave",
+  "name": "fence_iron_post",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/grave_mound.glb",
+  "pack": "grave",
+  "name": "grave_mound",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/gravestone_cross.glb",
+  "pack": "grave",
+  "name": "gravestone_cross",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/gravestone_rounded.glb",
+  "pack": "grave",
+  "name": "gravestone_rounded",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/cemetery/lantern_grave.glb",
+  "pack": "grave",
+  "name": "lantern_grave",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/nature/dead_stump.glb",
+  "pack": "grave",
+  "name": "dead_stump",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/nature/dead_tree_twisted.glb",
+  "pack": "grave",
+  "name": "dead_tree_twisted",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/Documents/semestr_3/engine_architecture/assets_src/env_packs/psx-horror-vol-1-starter/PSXHorrorVol1Starter/glb_embedded/nature/grass_tuft_dry.glb",
+  "pack": "grave",
+  "name": "grass_tuft_dry",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush01.glb",
+  "pack": "tree",
+  "name": "bush01",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush02.glb",
+  "pack": "tree",
+  "name": "bush02",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush03.glb",
+  "pack": "tree",
+  "name": "bush03",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush04.glb",
+  "pack": "tree",
+  "name": "bush04",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush05.glb",
+  "pack": "tree",
+  "name": "bush05",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush06.glb",
+  "pack": "tree",
+  "name": "bush06",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush07.glb",
+  "pack": "tree",
+  "name": "bush07",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/bush08.glb",
+  "pack": "tree",
+  "name": "bush08",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree01.glb",
+  "pack": "tree",
+  "name": "tree01",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree02.glb",
+  "pack": "tree",
+  "name": "tree02",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree03.glb",
+  "pack": "tree",
+  "name": "tree03",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree04.glb",
+  "pack": "tree",
+  "name": "tree04",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree05.glb",
+  "pack": "tree",
+  "name": "tree05",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree06.glb",
+  "pack": "tree",
+  "name": "tree06",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree07.glb",
+  "pack": "tree",
+  "name": "tree07",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree08.glb",
+  "pack": "tree",
+  "name": "tree08",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree09.glb",
+  "pack": "tree",
+  "name": "tree09",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree10.glb",
+  "pack": "tree",
+  "name": "tree10",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree11.glb",
+  "pack": "tree",
+  "name": "tree11",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree12.glb",
+  "pack": "tree",
+  "name": "tree12",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree13.glb",
+  "pack": "tree",
+  "name": "tree13",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree14.glb",
+  "pack": "tree",
+  "name": "tree14",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree15.glb",
+  "pack": "tree",
+  "name": "tree15",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree16.glb",
+  "pack": "tree",
+  "name": "tree16",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree17.glb",
+  "pack": "tree",
+  "name": "tree17",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree18.glb",
+  "pack": "tree",
+  "name": "tree18",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree19.glb",
+  "pack": "tree",
+  "name": "tree19",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree20.glb",
+  "pack": "tree",
+  "name": "tree20",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree21.glb",
+  "pack": "tree",
+  "name": "tree21",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree22.glb",
+  "pack": "tree",
+  "name": "tree22",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree23.glb",
+  "pack": "tree",
+  "name": "tree23",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree24.glb",
+  "pack": "tree",
+  "name": "tree24",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree25.glb",
+  "pack": "tree",
+  "name": "tree25",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree26.glb",
+  "pack": "tree",
+  "name": "tree26",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree27.glb",
+  "pack": "tree",
+  "name": "tree27",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree28.glb",
+  "pack": "tree",
+  "name": "tree28",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree29.glb",
+  "pack": "tree",
+  "name": "tree29",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree30.glb",
+  "pack": "tree",
+  "name": "tree30",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree31.glb",
+  "pack": "tree",
+  "name": "tree31",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree32.glb",
+  "pack": "tree",
+  "name": "tree32",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree33.glb",
+  "pack": "tree",
+  "name": "tree33",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree34.glb",
+  "pack": "tree",
+  "name": "tree34",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree35.glb",
+  "pack": "tree",
+  "name": "tree35",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convtest/tree36.glb",
+  "pack": "tree",
+  "name": "tree36",
+  "cutout": true,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car.glb",
+  "pack": "car",
+  "name": "car",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car2.glb",
+  "pack": "car",
+  "name": "car2",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car3.glb",
+  "pack": "car",
+  "name": "car3",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car4.glb",
+  "pack": "car",
+  "name": "car4",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car5.glb",
+  "pack": "car",
+  "name": "car5",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car5_Police.glb",
+  "pack": "car",
+  "name": "car5_police",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car5_Taxi.glb",
+  "pack": "car",
+  "name": "car5_taxi",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car6.glb",
+  "pack": "car",
+  "name": "car6",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car7.glb",
+  "pack": "car",
+  "name": "car7",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convcars/Car8.glb",
+  "pack": "car",
+  "name": "car8",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Barrel.glb",
+  "pack": "street",
+  "name": "barrel",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Bottles.glb",
+  "pack": "street",
+  "name": "bottles",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Box.glb",
+  "pack": "street",
+  "name": "box",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Conditioner.glb",
+  "pack": "street",
+  "name": "conditioner",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Crowbar.glb",
+  "pack": "street",
+  "name": "crowbar",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Flashlight.glb",
+  "pack": "street",
+  "name": "flashlight",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Floppy.glb",
+  "pack": "street",
+  "name": "floppy",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/GarbageBag.glb",
+  "pack": "street",
+  "name": "garbagebag",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/GasMask.glb",
+  "pack": "street",
+  "name": "gasmask",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/Hammer.glb",
+  "pack": "street",
+  "name": "hammer",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/OldLock.glb",
+  "pack": "street",
+  "name": "oldlock",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/TrashCan.glb",
+  "pack": "street",
+  "name": "trashcan",
+  "cutout": false,
+  "emissive_boost": 1.0
+ },
+ {
+  "src": "C:/Users/ARTEM/AppData/Local/Temp/convstreet/\u0421ardboard.glb",
+  "pack": "street",
+  "name": "sardboard",
+  "cutout": false,
+  "emissive_boost": 1.0
+ }
+]

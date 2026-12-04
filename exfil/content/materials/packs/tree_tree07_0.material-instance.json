@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "material": {
+  "id": "c3f9a614-8e20-4d75-b106-5e2a8c9d3f41",
+  "path": "game/materials/treewind.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "a5c4a9cd-ce21-5761-955a-d6c6a1bee9a1",
+   "path": "game/textures/packs/tree_36bc8c36cba6.png"
+  },
+  "specularColor": [
+   0.03,
+   0.03,
+   0.03
+  ],
+  "shininess": 25.6
+ }
+}

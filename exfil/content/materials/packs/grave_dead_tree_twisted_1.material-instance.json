@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "c3f9a614-8e20-4d75-b106-5e2a8c9d3f41",
+  "path": "game/materials/treewind.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "1aee5c8a-5b09-5ca0-8bca-4fe4f1ef4e2d",
+   "path": "game/textures/packs/grave_32256efacf56.png"
+  }
+ }
+}

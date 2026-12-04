@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "a65d527b-64c6-4c2d-93d3-965ec5456002",
+  "path": "game/materials/postapoc.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "93e9f138-8b82-5199-8e22-9a21cad8c499",
+   "path": "game/textures/packs/fence_b1b2873b687b.png"
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "version": 2,
+ "material": {
+  "id": "a65d527b-64c6-4c2d-93d3-965ec5456002",
+  "path": "game/materials/postapoc.material.json"
+ },
+ "parameters": {
+  "albedoTexture": {
+   "id": "4e950353-cf51-5d69-ae68-ab699b7fdc45",
+   "path": "game/textures/packs/street_089d5603b537.png"
+  }
+ }
+}
