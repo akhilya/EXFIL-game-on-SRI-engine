@@ -1,0 +1,5261 @@
+{
+ "activeCamera": null,
+ "directionalLight": null,
+ "entities": [
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "name": "Architecture",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "name": "Lounge",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "name": "WestWing_Arsenal",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "95c58771-4575-467b-873d-333532acd6e7",
+   "name": "EastWing_Range",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "name": "Lighting",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "name": "Particles",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "Transform": {
+     "position": [
+      0,
+      0,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "1bba7a31-56d7-4b64-9546-ef4d942884d3",
+   "name": "Gameplay",
+   "parent": null,
+   "tags": []
+  },
+  {
+   "components": {
+    "DirectionalLight": {
+     "color": [
+      0.55,
+      0.48,
+      0.42
+     ],
+     "intensity": 0.28
+    },
+    "Transform": {
+     "position": [
+      0,
+      10,
+      0
+     ],
+     "rotation": [
+      -0.4326,
+      0.4064,
+      0.0,
+      0.8048
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "b8f7cb14-4b58-4c6d-9520-417a784df305",
+   "name": "Sun",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "a6f9d457-f95b-4906-b023-4ce887aff31b",
+      "path": "game/materials/concrete.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      -0.5,
+      0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      22.0,
+      1.0,
+      22.0
+     ]
+    }
+   },
+   "id": "a2f05d6d-a7b1-49a4-b8c4-af62c3329c79",
+   "name": "Floor",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "a6f9d457-f95b-4906-b023-4ce887aff31b",
+      "path": "game/materials/concrete.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      3.9499999999999997,
+      0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      22.0,
+      0.3,
+      22.0
+     ]
+    }
+   },
+   "id": "ddcf5e6b-1e26-4ec9-9c1a-af6e80d5b9d1",
+   "name": "Ceiling",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      1.9,
+      -11.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      22.0,
+      3.8,
+      0.4
+     ]
+    }
+   },
+   "id": "62d60d2b-639f-41eb-98fc-e0b1d1fd768f",
+   "name": "WallN",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      1.9,
+      11.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      22.0,
+      3.8,
+      0.4
+     ]
+    }
+   },
+   "id": "4b6f97f1-d850-42b8-91eb-37f7ba586f15",
+   "name": "WallS",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -11.0,
+      1.9,
+      0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.4,
+      3.8,
+      22.0
+     ]
+    }
+   },
+   "id": "d0b56768-1152-486c-9c6e-d746ef6dbc79",
+   "name": "WallW",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      11.0,
+      1.9,
+      0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.4,
+      3.8,
+      22.0
+     ]
+    }
+   },
+   "id": "73853b9f-4457-4276-9bdc-33b7cdb9057f",
+   "name": "WallE",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      3.6199999999999997,
+      -7.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      21.4,
+      0.32,
+      0.36
+     ]
+    }
+   },
+   "id": "dc99e872-9fa1-49da-867e-a62d4dcc0b3b",
+   "name": "Beam0",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      3.6199999999999997,
+      -2.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      21.4,
+      0.32,
+      0.36
+     ]
+    }
+   },
+   "id": "73fc8f8a-c60c-49b8-b1e7-bc49c4caf56e",
+   "name": "Beam1",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      3.6199999999999997,
+      2.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      21.4,
+      0.32,
+      0.36
+     ]
+    }
+   },
+   "id": "1336fb01-a9d5-4591-89ca-467c60a914cb",
+   "name": "Beam2",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0,
+      3.6199999999999997,
+      7.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      21.4,
+      0.32,
+      0.36
+     ]
+    }
+   },
+   "id": "9686cdf5-478e-4503-bd6a-b3cb0a72c294",
+   "name": "Beam3",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.5,
+      1.9,
+      -1.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.42,
+      3.8,
+      0.42
+     ]
+    }
+   },
+   "id": "8bd4f35a-9f4b-4d90-b8e8-1c7e656715ae",
+   "name": "Pillar0",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.5,
+      1.9,
+      1.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.42,
+      3.8,
+      0.42
+     ]
+    }
+   },
+   "id": "cd93c223-fd42-497f-a0d7-e91915b439d5",
+   "name": "Pillar1",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      4.8,
+      1.9,
+      3.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.42,
+      3.8,
+      0.42
+     ]
+    }
+   },
+   "id": "790af86d-5614-4d16-aca5-9326f63b0682",
+   "name": "Pillar2",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      4.8,
+      1.9,
+      6.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.42,
+      3.8,
+      0.42
+     ]
+    }
+   },
+   "id": "22026853-5f58-42ba-bcc8-dbc5cef2f9fe",
+   "name": "Pillar3",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -0.3,
+      0.015,
+      4.1
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      7.8,
+      0.03,
+      11.4
+     ]
+    }
+   },
+   "id": "b00292e6-bbe7-487e-af00-abad0475819c",
+   "name": "LoungeDeck",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.5,
+      1.9,
+      -6.35
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      3.8,
+      9.3
+     ]
+    }
+   },
+   "id": "bf64798f-8eb2-4abe-b8bb-bc21db52513d",
+   "name": "PartW_N",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.5,
+      1.9,
+      6.35
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      3.8,
+      9.3
+     ]
+    }
+   },
+   "id": "fdb056b0-3113-457a-9db5-d89c5935f321",
+   "name": "PartW_S",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.5,
+      3.25,
+      0.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      1.1,
+      3.4
+     ]
+    }
+   },
+   "id": "bc0966ce-9f4d-4bbf-a9c1-707518708b92",
+   "name": "PartW_Top",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      4.8,
+      1.9,
+      -3.75
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      3.8,
+      14.5
+     ]
+    }
+   },
+   "id": "3ec699ca-5445-4b9d-918f-f8d68a7bed5c",
+   "name": "PartE_N",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      4.8,
+      1.9,
+      8.75
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      3.8,
+      4.5
+     ]
+    }
+   },
+   "id": "ab504051-8189-4027-a633-dbaa7050a2e7",
+   "name": "PartE_S",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      4.8,
+      3.25,
+      5.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.3,
+      1.1,
+      3.0
+     ]
+    }
+   },
+   "id": "b94c818d-5e9c-4482-9ae7-903dfd7b18aa",
+   "name": "PartE_Top",
+   "parent": "e56631b4-0383-42dd-8004-3a0d9418d9ff",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "c500d892-16b4-41a7-8e25-9058d9c3d789",
+      "path": "game/materials/stone.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -4.15,
+      1.2,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.35,
+      2.4,
+      2.0
+     ]
+    }
+   },
+   "id": "9fc53851-a913-43f1-968f-eeeab0a72b60",
+   "name": "HearthBacking",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.46,
+      0.0
+     ],
+     "halfExtents": [
+      0.3,
+      0.46,
+      0.2853
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "d619d2b2-8c29-4e26-ab66-844cc7e91ffc",
+      "path": "game/models/postapoc/barrel.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.0,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "322dc78e-41a3-4242-a59b-d231c6859b0d",
+   "name": "HearthStove",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 101,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "c689e554-2fe5-406e-8747-8fbe94a250ce",
+      "path": "game/particles/fireflame.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.72,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "e63d51b6-6477-4000-bb1e-e33674e71923",
+   "name": "HearthFlame",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 102,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "807c6555-9190-4c28-bec5-1c675ecd37cf",
+      "path": "game/particles/fireembers.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.95,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "214fea62-9b74-4f53-aa96-addbdc8dd750",
+   "name": "HearthEmbers",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 103,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "53b0a14b-369a-40ea-93ab-2db18e6d494d",
+      "path": "game/particles/smokecolumn.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      1.15,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "627b8bba-006b-40db-8619-179b8e94db52",
+   "name": "HearthSmoke",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.56,
+      0.22
+     ],
+     "intensity": 3.4,
+     "range": 10.5
+    },
+    "Transform": {
+     "position": [
+      -3.0,
+      1.85,
+      2.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 6.5,
+      "depth": 0.18,
+      "phase": 0.4
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "4d868279-0f23-41bd-9356-764602c81a29",
+   "name": "LampHearth",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.10999999999999999,
+      0.09350000000000001,
+      0.0
+     ],
+     "halfExtents": [
+      0.935,
+      0.09350000000000001,
+      0.08800000000000001
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "91319a2a-a03f-4101-a49e-b31d70d7c56b",
+      "path": "game/models/postapoc/logfallen.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.0,
+      1.4
+     ],
+     "rotation": [
+      0.0,
+      0.21644,
+      0.0,
+      0.976296
+     ],
+     "scale": [
+      0.55,
+      0.55,
+      0.55
+     ]
+    }
+   },
+   "id": "2e23a9db-c354-4141-a33c-666669163094",
+   "name": "HearthWood",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.059500000000000004,
+      0.0
+     ],
+     "halfExtents": [
+      0.51,
+      0.059500000000000004,
+      0.425
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "c6288ece-23e2-4903-9663-a7db08cba667",
+      "path": "game/models/postapoc/pallet.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -3.5,
+      0.0,
+      4.2
+     ],
+     "rotation": [
+      0.0,
+      0.087156,
+      0.0,
+      0.996195
+     ],
+     "scale": [
+      0.85,
+      0.85,
+      0.85
+     ]
+    }
+   },
+   "id": "658b158c-c384-441a-b10b-5d2e6a127899",
+   "name": "HearthPallet",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "caf05942-a382-5145-b336-b1a06ec4f935",
+      "path": "game/models/packs/gas/bench.glb"
+     },
+     "materialInstance": null,
+     "slotMaterials": [
+      {
+       "id": "310ea0d7-0657-54b7-837a-934557547aa1",
+       "path": "game/materials/packs/gas_bench_0.material-instance.json"
+      },
+      {
+       "id": "55816b85-4582-512f-86b6-94fb9aa27fba",
+       "path": "game/materials/packs/gas_bench_1.material-instance.json"
+      }
+     ]
+    },
+    "Collider": {
+     "center": [
+      0.0,
+      0.43579068779945374,
+      -0.015627816319465637
+     ],
+     "halfExtents": [
+      0.8999999761581421,
+      0.43579068779945374,
+      0.23562781512737274
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      -1.5,
+      0.0,
+      3.8
+     ],
+     "rotation": [
+      0.0,
+      -0.608761,
+      0.0,
+      0.793353
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "3e69bb33-2265-42bb-a034-9010497b511b",
+   "name": "LoungeBench",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "a6f9d457-f95b-4906-b023-4ce887aff31b",
+      "path": "game/materials/concrete.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.45,
+      6.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.3,
+      0.9,
+      0.9
+     ]
+    }
+   },
+   "id": "59a75cf9-b2fe-45de-90a9-7ba86e483821",
+   "name": "StationMed",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "ee7929d9-67c1-5fa9-a725-238fa5285221",
+      "path": "game/models/packs/gas/ice_chest.glb"
+     },
+     "materialInstance": {
+      "id": "53861a8b-c5d5-5d6c-8103-424f12464c48",
+      "path": "game/materials/packs/gas_ice_chest_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      -3.4,
+      0.9,
+      6.2
+     ],
+     "rotation": [
+      0.0,
+      0.707107,
+      0.0,
+      0.707107
+     ],
+     "scale": [
+      0.9,
+      0.9,
+      0.9
+     ]
+    }
+   },
+   "id": "d8e2a4b2-55d5-46a5-8ce8-656e6e45d4d7",
+   "name": "MedChest",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.84,
+      0.58
+     ],
+     "intensity": 1.7,
+     "range": 7.5
+    },
+    "Transform": {
+     "position": [
+      -3.1,
+      2.6,
+      6.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.0,
+      "depth": 0.06,
+      "phase": 1.2
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "0bbae2b9-e4be-4420-98ad-d5d94dbb5be8",
+   "name": "LampMed",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      3.1,
+      0.45,
+      6.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.4,
+      0.9,
+      1.0
+     ]
+    }
+   },
+   "id": "78c7999b-fd32-48ae-ba55-c9884bacd8b9",
+   "name": "StationRadio",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "21749055-3a2b-571c-bca6-61844d49ccbc",
+      "path": "game/models/packs/street/bottles.glb"
+     },
+     "materialInstance": {
+      "id": "a33f8e33-e9dd-5cfd-9062-62841fc9c1e2",
+      "path": "game/materials/packs/street_bottles_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      2.8,
+      0.9396159052848816,
+      5.9
+     ],
+     "rotation": [
+      0.0,
+      0.173648,
+      0.0,
+      0.984808
+     ],
+     "scale": [
+      0.3,
+      0.3,
+      0.3
+     ]
+    }
+   },
+   "id": "d385a256-01ec-4e29-a318-ac3d331795d4",
+   "name": "RadioBottles",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "4fa8cd56-7945-521d-acf8-7fd2bf03d44b",
+      "path": "game/models/packs/street/flashlight.glb"
+     },
+     "materialInstance": {
+      "id": "aedbf2c9-4e8d-5c9d-a468-73184a67dcc2",
+      "path": "game/materials/packs/street_flashlight_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      3.3,
+      0.9251348897814751,
+      6.1
+     ],
+     "rotation": [
+      0.0,
+      -0.300706,
+      0.0,
+      0.953717
+     ],
+     "scale": [
+      0.35,
+      0.35,
+      0.35
+     ]
+    }
+   },
+   "id": "ce87996f-e5e7-44b5-b80b-6ca6882f0c82",
+   "name": "RadioFlash",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.78,
+      0.45
+     ],
+     "intensity": 2.0,
+     "range": 8.5
+    },
+    "Transform": {
+     "position": [
+      2.8,
+      2.7,
+      5.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.2,
+      "depth": 0.07,
+      "phase": 2.1
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "67065a19-950e-4bb5-b25a-07e2d4e853dd",
+   "name": "LampRadio",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -0.2,
+      0.28,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      2.25,
+      0.22,
+      1.12
+     ]
+    }
+   },
+   "id": "12f3a042-71bf-478f-be33-acb3005039f2",
+   "name": "StationBed",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -1.26,
+      0.16,
+      8.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.1,
+      0.32,
+      0.1
+     ]
+    }
+   },
+   "id": "4010eb95-ce32-4efe-8743-7379f28ceb22",
+   "name": "BedLeg0",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      0.86,
+      0.16,
+      8.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.1,
+      0.32,
+      0.1
+     ]
+    }
+   },
+   "id": "9af9ac41-f29c-4040-8e3c-36ced0adb18f",
+   "name": "BedLeg1",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -1.26,
+      0.16,
+      9.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.1,
+      0.32,
+      0.1
+     ]
+    }
+   },
+   "id": "7c1ad24a-ca13-482f-95d4-0aa04269f89a",
+   "name": "BedLeg2",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      0.86,
+      0.16,
+      9.7
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.1,
+      0.32,
+      0.1
+     ]
+    }
+   },
+   "id": "c707dabc-1262-43b9-a2f5-4a9526451596",
+   "name": "BedLeg3",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -1.32,
+      0.48,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.12,
+      0.88,
+      1.16
+     ]
+    }
+   },
+   "id": "6f4761b9-c39d-46ca-a4da-6fe64b268a18",
+   "name": "BedHeadboard",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      0.92,
+      0.34,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.1,
+      0.56,
+      1.16
+     ]
+    }
+   },
+   "id": "f2759887-0a20-490b-ab8c-8001ba81fad4",
+   "name": "BedFootboard",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "a6f9d457-f95b-4906-b023-4ce887aff31b",
+      "path": "game/materials/concrete.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -0.2,
+      0.48,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      2.08,
+      0.18,
+      1.02
+     ]
+    }
+   },
+   "id": "428912f1-97c6-4207-a7dc-bc11f0cfce45",
+   "name": "BedMattress",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "6c0c164d-0ed6-4bad-a17d-e04dd9340511",
+      "path": "game/materials/grass.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      0.08,
+      0.6,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.48,
+      0.12,
+      1.06
+     ]
+    }
+   },
+   "id": "bfeb5eb4-ebd2-4731-98ff-5dbee2166201",
+   "name": "BedBlanket",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "3e359178-e8aa-4856-a35a-ef6c78dd3f30",
+      "path": "game/materials/grassdry.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -0.56,
+      0.61,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.24,
+      0.14,
+      1.08
+     ]
+    }
+   },
+   "id": "3ec6f8d4-ccaa-4b4c-a9d8-eeaeb9e87ec7",
+   "name": "BedCuff",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "a6f9d457-f95b-4906-b023-4ce887aff31b",
+      "path": "game/materials/concrete.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -0.96,
+      0.62,
+      9.2
+     ],
+     "rotation": [
+      0.0,
+      0.052336,
+      0.0,
+      0.99863
+     ],
+     "scale": [
+      0.42,
+      0.14,
+      0.72
+     ]
+    }
+   },
+   "id": "645aa3b8-a133-42da-9200-3ea9513d859b",
+   "name": "BedPillow",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "cf357c9e-b5d4-4c18-b931-826974e33223",
+      "path": "game/materials/crate.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "Transform": {
+     "position": [
+      -0.2,
+      0.035,
+      8.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.8,
+      0.025,
+      0.85
+     ]
+    }
+   },
+   "id": "eab7caa8-2947-4a2f-a32c-eee0ba4cef9a",
+   "name": "BedRug",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.30000000000000004,
+      0.0
+     ],
+     "halfExtents": [
+      0.30000000000000004,
+      0.30000000000000004,
+      0.30000000000000004
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "1e760bca-f09e-469d-be0f-4a2c74d2b12b",
+      "path": "game/models/postapoc/crate_small.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -1.85,
+      0.0,
+      9.35
+     ],
+     "rotation": [
+      0.0,
+      0.069756,
+      0.0,
+      0.997564
+     ],
+     "scale": [
+      0.75,
+      0.75,
+      0.75
+     ]
+    }
+   },
+   "id": "e5f2a0ae-c6f3-4dcc-ac42-ad26bc731786",
+   "name": "BedNightstand",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "5f510b9b-9ebb-550d-9f68-dfc19683a3ed",
+      "path": "game/models/packs/grave/lantern_grave.glb"
+     },
+     "materialInstance": null,
+     "slotMaterials": [
+      {
+       "id": "b075b032-389d-5dc1-aa36-d051c2be4cb7",
+       "path": "game/materials/packs/grave_lantern_grave_0.material-instance.json"
+      },
+      {
+       "id": "1d1764cb-764d-59f3-acd0-030aabae2955",
+       "path": "game/materials/packs/grave_lantern_grave_1.material-instance.json"
+      },
+      {
+       "id": "c502aefa-31f4-58d7-b07c-2a04d077c9d2",
+       "path": "game/materials/packs/grave_lantern_grave_2.material-instance.json"
+      },
+      {
+       "id": "62142c90-5cd5-573f-9793-108fae39a85d",
+       "path": "game/materials/packs/grave_lantern_grave_3.material-instance.json"
+      },
+      {
+       "id": "ff313543-e898-5824-81bf-856017e51f68",
+       "path": "game/materials/packs/grave_lantern_grave_4.material-instance.json"
+      },
+      {
+       "id": "f4dc057e-ba26-5db0-bee1-b65a4c6ab37d",
+       "path": "game/materials/packs/grave_lantern_grave_5.material-instance.json"
+      }
+     ]
+    },
+    "Transform": {
+     "position": [
+      -1.85,
+      0.68,
+      9.35
+     ],
+     "rotation": [
+      0.0,
+      0.130526,
+      0.0,
+      0.991445
+     ],
+     "scale": [
+      0.75,
+      0.75,
+      0.75
+     ]
+    }
+   },
+   "id": "3d5d4d2d-47fd-445b-b6d5-cd9f1cb39ebc",
+   "name": "BedLantern",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.68,
+      0.34
+     ],
+     "intensity": 2.0,
+     "range": 7.0
+    },
+    "Transform": {
+     "position": [
+      -1.5,
+      1.55,
+      9.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 3.0,
+      "depth": 0.09,
+      "phase": 0.8
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "d1fe6cb7-5759-479d-a8bf-70c8ee418cb3",
+   "name": "LampBed",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      0.48,
+      -5.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      2.2,
+      0.96,
+      1.2
+     ]
+    }
+   },
+   "id": "3d38f81c-a304-41f5-8c67-2144f016f398",
+   "name": "StationDeploy",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      1.2362499999999998,
+      0.0
+     ],
+     "halfExtents": [
+      0.6669999999999999,
+      1.2362499999999998,
+      0.057499999999999996
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "b774d57a-a3fa-4a75-a69f-deb47da98dd6",
+      "path": "game/models/postapoc/doorpanel.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      0.0,
+      -10.72
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.15,
+      1.15,
+      1.15
+     ]
+    }
+   },
+   "id": "4c74ca57-5227-4fcc-b51f-84a19ea587c7",
+   "name": "AirlockDoor",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      0.35,
+      0.92,
+      0.48
+     ],
+     "intensity": 1.4,
+     "range": 6.0
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      2.6,
+      -9.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "a4dab809-f1af-460d-a572-56aeb9f23e3a",
+   "name": "LampAirlock",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.8,
+      0.48
+     ],
+     "intensity": 2.5,
+     "range": 9.5
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      2.9,
+      -5.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.8,
+      "depth": 0.08,
+      "phase": 0.9
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "80776992-edde-46ff-881c-3d562dac7dee",
+   "name": "LampDeploy",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -2.8,
+      0.5,
+      -9.4
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.3,
+      1.0,
+      0.8
+     ]
+    }
+   },
+   "id": "2eaa484c-22b0-4964-9ca7-49b978cb5bb9",
+   "name": "StationSettings",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      2.8,
+      0.5,
+      -9.4
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.1,
+      1.0,
+      0.8
+     ]
+    }
+   },
+   "id": "b33e7e43-813e-43f8-aa41-92586860c8be",
+   "name": "StationPause",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "703a776e-2c6c-54fd-94e7-db6454c6adae",
+      "path": "game/models/packs/gas/vending_machine.glb"
+     },
+     "materialInstance": null,
+     "slotMaterials": [
+      {
+       "id": "3526bfb2-f29d-5e63-8f12-a5888b13d072",
+       "path": "game/materials/packs/gas_vending_machine_0.material-instance.json"
+      },
+      {
+       "id": "7031552c-d3c8-5731-90d8-99895dfa5f75",
+       "path": "game/materials/packs/gas_vending_machine_1.material-instance.json"
+      }
+     ]
+    },
+    "Collider": {
+     "center": [
+      0.0,
+      0.949999988079071,
+      0.002500012516975403
+     ],
+     "halfExtents": [
+      0.44999998807907104,
+      0.949999988079071,
+      0.3825000077486038
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      3.85,
+      0.0,
+      0.8
+     ],
+     "rotation": [
+      0.0,
+      -0.707107,
+      0.0,
+      0.707107
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "4cc679eb-a287-4a3d-b393-8d8b8ac6796f",
+   "name": "StationVending",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "d19aea83-95f5-511e-a8f9-a1f8e3090ee9",
+      "path": "game/models/packs/gas/trash_can.glb"
+     },
+     "materialInstance": {
+      "id": "cce21977-fae9-566a-8e9f-f4ed086b8a2e",
+      "path": "game/materials/packs/gas_trash_can_0.material-instance.json"
+     }
+    },
+    "Collider": {
+     "center": [
+      0.0,
+      0.48500001430511475,
+      0.0
+     ],
+     "halfExtents": [
+      0.28531697392463684,
+      0.48500001430511475,
+      0.30000001192092896
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      3.85,
+      0.0,
+      2.1
+     ],
+     "rotation": [
+      0.0,
+      0.130526,
+      0.0,
+      0.991445
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "9bc57c27-6d35-4d79-8b9b-c6af3cee77c7",
+   "name": "VendingTrash",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "caf05942-a382-5145-b336-b1a06ec4f935",
+      "path": "game/models/packs/gas/bench.glb"
+     },
+     "materialInstance": null,
+     "slotMaterials": [
+      {
+       "id": "310ea0d7-0657-54b7-837a-934557547aa1",
+       "path": "game/materials/packs/gas_bench_0.material-instance.json"
+      },
+      {
+       "id": "55816b85-4582-512f-86b6-94fb9aa27fba",
+       "path": "game/materials/packs/gas_bench_1.material-instance.json"
+      }
+     ]
+    },
+    "Collider": {
+     "center": [
+      0.0,
+      0.43579068779945374,
+      -0.015627816319465637
+     ],
+     "halfExtents": [
+      0.8999999761581421,
+      0.43579068779945374,
+      0.23562781512737274
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      3.65,
+      0.0,
+      -1.2
+     ],
+     "rotation": [
+      0.0,
+      -0.707107,
+      0.0,
+      0.707107
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "9489c7f2-74de-41fe-ba9a-7d4087076f29",
+   "name": "VendingBench",
+   "parent": "9d75c1d4-c12c-4c24-984d-cb3fd44da043",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.82,
+      0.52
+     ],
+     "intensity": 2.2,
+     "range": 8.0
+    },
+    "Transform": {
+     "position": [
+      2.8,
+      2.7,
+      0.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 3.5,
+      "depth": 0.1,
+      "phase": 1.7
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "332197e0-4076-4456-8149-6d7dad1f0966",
+   "name": "LampVending",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0.65,
+      0
+     ],
+     "halfExtents": [
+      0.75,
+      0.65,
+      0.6
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": null,
+     "mesh": {
+      "id": "d3c8cc09-2d03-4216-9efd-e1987e33e06d",
+      "path": "game/kits/spacebase/cargo_A/model.gltf"
+     }
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -8.6,
+      0.0,
+      3.2
+     ],
+     "rotation": [
+      0.0,
+      0.173648,
+      0.0,
+      0.984808
+     ],
+     "scale": [
+      1.35,
+      1.35,
+      1.35
+     ]
+    }
+   },
+   "id": "4432d61f-26ae-43eb-af6f-a65a06565d30",
+   "name": "StationStash",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.6,
+      0.0
+     ],
+     "halfExtents": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "b50a67df-de66-4d02-a682-db883c13b5b5",
+      "path": "game/models/postapoc/crate_big.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -9.4,
+      0.0,
+      6.2
+     ],
+     "rotation": [
+      0.0,
+      0.104528,
+      0.0,
+      0.994522
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "abb71a98-f7ab-4f6f-a6a2-cbc1a5db4d62",
+   "name": "StashCrate1",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.4,
+      0.0
+     ],
+     "halfExtents": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "1e760bca-f09e-469d-be0f-4a2c74d2b12b",
+      "path": "game/models/postapoc/crate_small.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -7.2,
+      0.0,
+      6.6
+     ],
+     "rotation": [
+      0.0,
+      -0.258819,
+      0.0,
+      0.965926
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "00b2d034-ec3d-46da-96c1-c7883179a7f3",
+   "name": "StashCrate2",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.07,
+      0.0
+     ],
+     "halfExtents": [
+      0.6,
+      0.07,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "c6288ece-23e2-4903-9663-a7db08cba667",
+      "path": "game/models/postapoc/pallet.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -8.4,
+      0.0,
+      5.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "55a964b9-8dc4-4678-97af-6cbee0116957",
+   "name": "StashPallet",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.76,
+      0.44
+     ],
+     "intensity": 2.3,
+     "range": 8.5
+    },
+    "Transform": {
+     "position": [
+      -7.6,
+      2.8,
+      3.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.6,
+      "depth": 0.07,
+      "phase": 2.4
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "184675ce-6adb-4aad-8d88-bea029c551f0",
+   "name": "LampStash",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -9.2,
+      0.48,
+      -1.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.2,
+      0.96,
+      2.4
+     ]
+    }
+   },
+   "id": "319b6792-f050-4e81-97cd-c713bcc1df6c",
+   "name": "StationInventory",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "8799e2ae-2a5e-5e60-9b0d-fc823f47f359",
+      "path": "game/models/packs/street/hammer.glb"
+     },
+     "materialInstance": {
+      "id": "ec3032a2-aa07-5bc9-8a9a-d4ab8f585856",
+      "path": "game/materials/packs/street_hammer_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      -9.1,
+      0.96,
+      -0.7
+     ],
+     "rotation": [
+      0.0,
+      0.300706,
+      0.0,
+      0.953717
+     ],
+     "scale": [
+      0.4,
+      0.4,
+      0.4
+     ]
+    }
+   },
+   "id": "3e4b0a8b-5414-4511-880d-0ddc2020f871",
+   "name": "BenchHammer",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "5b6338fc-ec2a-5826-b9ba-f309058dcd43",
+      "path": "game/models/packs/street/crowbar.glb"
+     },
+     "materialInstance": {
+      "id": "889870d8-3bd6-5c1f-af0d-29448ffe680c",
+      "path": "game/materials/packs/street_crowbar_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      -9.2,
+      1.1721297633647918,
+      -1.6
+     ],
+     "rotation": [
+      0.0,
+      -0.173648,
+      0.0,
+      0.984808
+     ],
+     "scale": [
+      0.42,
+      0.42,
+      0.42
+     ]
+    }
+   },
+   "id": "16bc5b74-c128-4972-80bb-8c2abdd83430",
+   "name": "BenchCrowbar",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "697ebe81-f0a4-548c-9f13-ea15b17291ae",
+      "path": "game/models/packs/street/gasmask.glb"
+     },
+     "materialInstance": {
+      "id": "e272da9e-f0ab-5bc2-ab11-d811138cdb66",
+      "path": "game/materials/packs/street_gasmask_0.material-instance.json"
+     }
+    },
+    "Transform": {
+     "position": [
+      -9.0,
+      0.9806932532787322,
+      -2.0
+     ],
+     "rotation": [
+      0.0,
+      0.5373,
+      0.0,
+      0.843391
+     ],
+     "scale": [
+      0.22,
+      0.22,
+      0.22
+     ]
+    }
+   },
+   "id": "02d8e232-b28a-439e-b819-7f4a3a41d6b1",
+   "name": "BenchGasmask",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.82,
+      0.54
+     ],
+     "intensity": 2.2,
+     "range": 7.5
+    },
+    "Transform": {
+     "position": [
+      -7.8,
+      2.7,
+      -1.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.0,
+      "depth": 0.05,
+      "phase": 0.2
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "82d1e5d3-e4c4-4d46-a483-bac21174f978",
+   "name": "LampBench",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "cf357c9e-b5d4-4c18-b931-826974e33223",
+      "path": "game/materials/crate.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -8.0,
+      0.5,
+      -7.6
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      2.4,
+      1.0,
+      1.1
+     ]
+    }
+   },
+   "id": "801d652c-77a2-4881-b451-90ea663cf64f",
+   "name": "StationTrader",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.6,
+      0.0
+     ],
+     "halfExtents": [
+      0.6,
+      0.6,
+      0.6
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "b50a67df-de66-4d02-a682-db883c13b5b5",
+      "path": "game/models/postapoc/crate_big.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      -9.6,
+      0.0,
+      -9.2
+     ],
+     "rotation": [
+      0.0,
+      0.156434,
+      0.0,
+      0.987688
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "d798d464-76d2-4dfc-999d-cf4f7e5c95d3",
+   "name": "TraderCrate",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "59a14122-aa50-5d29-a4b3-7a8d642a3b12",
+      "path": "game/models/packs/gas/oil_cans.glb"
+     },
+     "materialInstance": {
+      "id": "34fa1aa5-c534-55b1-85e9-362f63b84dac",
+      "path": "game/materials/packs/gas_oil_cans_0.material-instance.json"
+     }
+    },
+    "Collider": {
+     "center": [
+      -7.450580596923828e-09,
+      0.30000001192092896,
+      -0.08500000461935997
+     ],
+     "halfExtents": [
+      0.21000000089406967,
+      0.30000001192092896,
+      0.1850000061094761
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      -6.6,
+      0.0,
+      -9.4
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "509dd800-2527-4996-8fec-c3641fd61488",
+   "name": "TraderOil",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "MeshRenderer": {
+     "mesh": {
+      "id": "301f2d37-e8c7-5eb6-a9db-713225426bf4",
+      "path": "game/models/packs/gas/box_pile.glb"
+     },
+     "materialInstance": {
+      "id": "77f77331-c141-5ae9-abef-f0088656e193",
+      "path": "game/materials/packs/gas_box_pile_0.material-instance.json"
+     }
+    },
+    "Collider": {
+     "center": [
+      0.2672056257724762,
+      0.3999999761581421,
+      -0.042205631732940674
+     ],
+     "halfExtents": [
+      0.5672056376934052,
+      0.3999999761581421,
+      0.34220564365386963
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "Transform": {
+     "position": [
+      -9.5,
+      0.0,
+      -5.8
+     ],
+     "rotation": [
+      0.0,
+      0.382683,
+      0.0,
+      0.92388
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "896ee12b-baf5-4cb3-933e-43166ae74950",
+   "name": "TraderBoxes",
+   "parent": "86589dd0-104f-4c9d-af61-c7bfb060ce10",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.75,
+      0.42
+     ],
+     "intensity": 2.5,
+     "range": 8.5
+    },
+    "Transform": {
+     "position": [
+      -7.8,
+      2.8,
+      -6.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 3.0,
+      "depth": 0.08,
+      "phase": 1.5
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "c4b2c04d-9b89-459f-bb4b-ec4bdf66f30c",
+   "name": "LampTrader",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "b21f0000-0003-4000-8000-000000000002",
+      "path": "game/materials/weapon_wood.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      7.8,
+      0.51,
+      3.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      5.6,
+      1.02,
+      0.65
+     ]
+    }
+   },
+   "id": "64840b4b-1146-4938-a71e-2a20bc1edd3f",
+   "name": "RangeCounter",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "halfExtents": [
+      0.5,
+      0.5,
+      0.5
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "dec1866e-a0c7-4180-9a88-68312e848eb0",
+      "path": "game/materials/metal.material-instance.json"
+     },
+     "mesh": {
+      "id": "a1051591-1cee-4520-a41d-0b282d7103b4",
+      "path": "engine/primitives/cube/model.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      5.45,
+      1.12,
+      3.0
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.35,
+      0.22,
+      0.35
+     ]
+    }
+   },
+   "id": "4dfcc6c2-0dd3-48d0-97af-483c50587cd2",
+   "name": "StationRangeReset",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": [
+    "Station"
+   ]
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.48,
+      0.0
+     ],
+     "halfExtents": [
+      1.1,
+      0.48,
+      0.35
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "655263ca-8e96-4509-bf3f-fa5c5574656d",
+      "path": "game/models/postapoc/sandbags.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      6.4,
+      0.0,
+      -10.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "4ca533e4-90ef-4fa0-959b-c7e02decd2b6",
+   "name": "RangeSandbags1",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.48,
+      0.0
+     ],
+     "halfExtents": [
+      1.1,
+      0.48,
+      0.35
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "655263ca-8e96-4509-bf3f-fa5c5574656d",
+      "path": "game/models/postapoc/sandbags.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      8.8,
+      0.0,
+      -10.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "a3e9cf73-c320-4b22-b0af-39fb8c7259e1",
+   "name": "RangeSandbags2",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.05000000000000002,
+      0.3,
+      0.010000000000000009
+     ],
+     "halfExtents": [
+      0.48,
+      0.3,
+      0.42
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "7177af30-89e6-41ab-a466-98d169b68cc0",
+      "path": "game/models/postapoc/tire_pile.obj"
+     }
+    },
+    "NavigationSource": {
+     "useCollider": true
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Transform": {
+     "position": [
+      9.8,
+      0.0,
+      -9.6
+     ],
+     "rotation": [
+      0.0,
+      0.21644,
+      0.0,
+      0.976296
+     ],
+     "scale": [
+      1.0,
+      1.0,
+      1.0
+     ]
+    }
+   },
+   "id": "8588a5d3-28ca-4937-8bc4-bce3af1ead0c",
+   "name": "RangeTires",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0.92,
+      0
+     ],
+     "halfExtents": [
+      0.42,
+      0.92,
+      0.14
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "1ed9ce9d-5e62-4e4a-9c70-37735b47d0a7",
+      "path": "game/models/postapoc/barrier.obj"
+     }
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "targetName": "RangeTarget1",
+      "distanceM": 6,
+      "hp": 50
+     },
+     "script": {
+      "id": "49865d8e-5618-4817-b460-564c2cfb0ec5",
+      "path": "game/scripts/world/range_target.lua"
+     }
+    },
+    "Transform": {
+     "position": [
+      6.5,
+      0.0,
+      -2.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.45,
+      1.35,
+      0.45
+     ]
+    }
+   },
+   "id": "2269a55d-a525-4c6e-b17d-496ceed26b80",
+   "name": "RangeTarget1",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0.92,
+      0
+     ],
+     "halfExtents": [
+      0.42,
+      0.92,
+      0.14
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "1ed9ce9d-5e62-4e4a-9c70-37735b47d0a7",
+      "path": "game/models/postapoc/barrier.obj"
+     }
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "targetName": "RangeTarget2",
+      "distanceM": 10,
+      "hp": 75
+     },
+     "script": {
+      "id": "49865d8e-5618-4817-b460-564c2cfb0ec5",
+      "path": "game/scripts/world/range_target.lua"
+     }
+    },
+    "Transform": {
+     "position": [
+      8.1,
+      0.0,
+      -5.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.45,
+      1.35,
+      0.45
+     ]
+    }
+   },
+   "id": "03f56a78-5f74-417f-90a4-cb55a4c73301",
+   "name": "RangeTarget2",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0,
+      0.92,
+      0
+     ],
+     "halfExtents": [
+      0.42,
+      0.92,
+      0.14
+     ],
+     "isTrigger": false,
+     "shape": "Box",
+     "showDebug": false
+    },
+    "MeshRenderer": {
+     "materialInstance": {
+      "id": "4c4a2c1d-f1fd-4150-9f14-fc9fd2721bf7",
+      "path": "game/materials/postapoc.material-instance.json"
+     },
+     "mesh": {
+      "id": "1ed9ce9d-5e62-4e4a-9c70-37735b47d0a7",
+      "path": "game/models/postapoc/barrier.obj"
+     }
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 1.0,
+     "motionType": "Static",
+     "restitution": 0.0
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "targetName": "RangeTarget3",
+      "distanceM": 13,
+      "hp": 100
+     },
+     "script": {
+      "id": "49865d8e-5618-4817-b460-564c2cfb0ec5",
+      "path": "game/scripts/world/range_target.lua"
+     }
+    },
+    "Transform": {
+     "position": [
+      9.5,
+      0.0,
+      -8.8
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      0.45,
+      1.35,
+      0.45
+     ]
+    }
+   },
+   "id": "2f385432-8253-434b-8c32-13ce4b94a721",
+   "name": "RangeTarget3",
+   "parent": "95c58771-4575-467b-873d-333532acd6e7",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.84,
+      0.58
+     ],
+     "intensity": 2.3,
+     "range": 9.0
+    },
+    "Transform": {
+     "position": [
+      7.6,
+      3.0,
+      3.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.0,
+      "depth": 0.05,
+      "phase": 0.7
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "9e03fb57-477d-41a9-a37b-1d0cdef0599a",
+   "name": "LampRange1",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.88,
+      0.7
+     ],
+     "intensity": 2.4,
+     "range": 9.5
+    },
+    "Transform": {
+     "position": [
+      7.8,
+      3.0,
+      -3.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 4.5,
+      "depth": 0.09,
+      "phase": 1.9
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "da1fa319-6e7a-43f0-84a8-4ec743fa0ef2",
+   "name": "LampRange2",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.88,
+      0.72
+     ],
+     "intensity": 2.4,
+     "range": 9.5
+    },
+    "Transform": {
+     "position": [
+      8.2,
+      3.0,
+      -8.4
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 3.2,
+      "depth": 0.06,
+      "phase": 2.9
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "4adca7d9-6243-42cd-a507-0e6cf50d5421",
+   "name": "LampRange3",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "PointLight": {
+     "color": [
+      1.0,
+      0.77,
+      0.45
+     ],
+     "intensity": 2.6,
+     "range": 11.5
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      3.1,
+      2.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "flicker",
+      "speed": 2.5,
+      "depth": 0.07,
+      "phase": 0.0
+     },
+     "script": {
+      "id": "5c927d8e-f415-4d16-b715-69840bf9a665",
+      "path": "game/scripts/env/lightanim.lua"
+     }
+    }
+   },
+   "id": "c2a50817-4049-4b06-bb55-24110384a5d0",
+   "name": "LampMain",
+   "parent": "b6c6e078-386c-4e02-91c1-baa1b71bbe0d",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 310,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "b7c4e190-5a2d-4c8f-9e31-7a6b2d4f8c12",
+      "path": "game/particles/indoordust.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      1.65,
+      3.2
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "5679119f-be39-4f80-8a33-23dd2f141488",
+   "name": "HubRoomDustLounge",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 333,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "b7c4e190-5a2d-4c8f-9e31-7a6b2d4f8c12",
+      "path": "game/particles/indoordust.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      1.65,
+      -5.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "60247534-f5db-4b3c-91ec-e7f59ce537a8",
+   "name": "HubRoomDustDeploy",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 356,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "b7c4e190-5a2d-4c8f-9e31-7a6b2d4f8c12",
+      "path": "game/particles/indoordust.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      -7.8,
+      1.65,
+      -1.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "9184c5df-c49c-4108-8cb1-2095a689abd2",
+   "name": "HubRoomDustArsenal",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "ParticleEmitter": {
+     "appearance": 0,
+     "maxAlive": 64,
+     "seed": 379,
+     "rate": 1.0,
+     "lifetime": 2.0,
+     "speed": 0.5,
+     "radius": 0.5,
+     "spread": 0.5,
+     "tint": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "effect": {
+      "id": "b7c4e190-5a2d-4c8f-9e31-7a6b2d4f8c12",
+      "path": "game/particles/indoordust.particle-effect.json"
+     },
+     "overrideEmission": false
+    },
+    "Transform": {
+     "position": [
+      7.6,
+      1.65,
+      -2.5
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "b556881e-020e-477d-9926-50f88625fb52",
+   "name": "HubRoomDustRange",
+   "parent": "ab4c360e-7d13-4a2b-9bb5-1969726352db",
+   "tags": []
+  },
+  {
+   "components": {
+    "Collider": {
+     "center": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "halfHeight": 0.55,
+     "isTrigger": false,
+     "radius": 0.35,
+     "shape": "Capsule",
+     "showDebug": false
+    },
+    "RigidBody": {
+     "friction": 0.5,
+     "mass": 80.0,
+     "motionType": "Kinematic",
+     "restitution": 0.0
+    },
+    "Script": {
+     "enabled": true,
+     "properties": {
+      "mode": "hub",
+      "startYawDeg": 0.0
+     },
+     "script": {
+      "id": "72d06ee0-5bbb-45ec-9370-9d9f3bceea1e",
+      "path": "game/scripts/player/player_controller.lua"
+     }
+    },
+    "Transform": {
+     "position": [
+      0.0,
+      0.92,
+      4.6
+     ],
+     "rotation": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "3473fa64-0fef-4720-956c-325eee4229cd",
+   "name": "Player",
+   "parent": "1bba7a31-56d7-4b64-9546-ef4d942884d3",
+   "tags": [
+    "Player"
+   ]
+  },
+  {
+   "components": {
+    "AudioListener": {
+     "enabled": true
+    },
+    "Camera": {
+     "farPlane": 120.0,
+     "fovY": 1.2217,
+     "nearPlane": 0.08
+    },
+    "Transform": {
+     "position": [
+      0,
+      0.7,
+      0
+     ],
+     "rotation": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "scale": [
+      1,
+      1,
+      1
+     ]
+    }
+   },
+   "id": "28321d40-58b7-4709-a38f-7b9bd4441236",
+   "name": "Eye",
+   "parent": "3473fa64-0fef-4720-956c-325eee4229cd",
+   "tags": []
+  }
+ ],
+ "environment": {
+  "skybox": null,
+  "yawRadians": 0.0,
+  "brightness": 1.0,
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "fallbackColor": [
+   0.06,
+   0.05,
+   0.04
+  ]
+ },
+ "version": 1
+}
