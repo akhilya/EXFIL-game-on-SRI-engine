@@ -34,7 +34,7 @@ local State = {
     damageIndicators = {},
     rangeTargets = {},
     inShootingRange = false,
-    hubRadioOn = false,
+    hubRadioOn = true,
     hubNotice = nil,
     hubNoticeT = 0,
     playerSpeed = 0, playerSprinting = false, playerCrouched = false,
