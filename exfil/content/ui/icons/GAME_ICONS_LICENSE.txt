@@ -1,0 +1,16 @@
+Game-icons.net item icons
+
+The inventory/item icon set uses SVG icons from https://game-icons.net, licensed
+under Creative Commons Attribution 3.0 Unported (CC BY 3.0):
+https://creativecommons.org/licenses/by/3.0/
+
+Icons made by:
+- John Colburn (pistol-gun)
+- Skoll (ak47, kevlar-vest, pocket-watch)
+- Delapouite (sawed-off-shotgun, heavy-bullets, shotgun-rounds,
+  medicine-pills, opened-food-can)
+- Lorc (bullets, bandage-roll, armor-vest, gem-chain, microchip,
+  brandy-bottle, papers)
+- Sbed (medical-pack)
+
+Original project and author index: https://github.com/game-icons/icons
