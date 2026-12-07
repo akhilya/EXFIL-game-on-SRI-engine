@@ -546,6 +546,45 @@ input.range sliderarrowdec, input.range sliderarrowinc { width: 0dp; }
 }
 .exbeacon img { width: 13dp; height: 13dp; margin-right: 4dp; flex-shrink: 0; }
 
+/* ---------- Dark Souls баннер локации / зоны / интерьера ---------- */
+.locbanner {
+    position: absolute;
+    top: 20.5%; left: 0%; width: 100%;
+    display: flex; justify-content: center; align-items: center;
+    pointer-events: none;
+}
+.locbanner-band {
+    display: flex; flex-direction: column; align-items: center;
+    padding: 10dp 38dp 12dp;
+    background-color: #06040378;
+}
+.locbanner-sub {
+    font-size: 9dp;
+    color: #c4b082;
+    letter-spacing: 2.8dp;
+    margin-bottom: 5dp;
+    font-effect: glow(0px 3px 0px 0px #cbb47680);
+}
+.locbanner-title {
+    font-size: 26dp;
+    color: #f4e562;
+    letter-spacing: 4dp;
+    text-align: center;
+    font-effect: glow(1px 6px 0px 0px #f0d438c8);
+}
+.locbanner.minor .locbanner-title {
+    font-size: 18dp;
+    color: #ece09a;
+    letter-spacing: 2.5dp;
+    font-effect: glow(1px 5px 0px 0px #e6cc56b0);
+}
+.locbanner-rule {
+    width: 0dp;
+    height: 1.5dp;
+    margin-top: 7dp;
+    background-color: #ebd258cc;
+}
+
 .screenwin.g1 { margin-left: -3dp; opacity: 0.68; }
 .screenwin.g2 { margin-left: 2dp; opacity: 0.88; }
 .screenwin.g3 { margin-left: -1dp; opacity: 0.96; }
