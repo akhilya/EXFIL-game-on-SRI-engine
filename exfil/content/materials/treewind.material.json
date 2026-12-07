@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "shaderFile": {
+    "id": "4e81d9a2-7b3c-4f10-8a52-9c3e1b7d4a60",
+    "path": "game/shaders/TreeWind.hlsl"
+  },
+  "hooks": [
+    "GBufferVS",
+    "ShadowVS",
+    "GBufferPS"
+  ],
+  "defaults": {}
+}
