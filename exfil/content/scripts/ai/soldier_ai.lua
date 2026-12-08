@@ -1,4 +1,3 @@
--- Initial soldier AI state machine
 Properties = {
     archetype = "scav",
     faction = "",
@@ -18,6 +17,7 @@ local Enemies = require("shared.enemies")
 local AiCfg = require("shared.config.ai")
 local Util = require("shared.util")
 local AiNav = require("shared.ai.navigation")
+local Perception = require("shared.ai.perception")
 
 local CLIPS = AiCfg.Clips
 local cfg, hp, state, player, home, nav

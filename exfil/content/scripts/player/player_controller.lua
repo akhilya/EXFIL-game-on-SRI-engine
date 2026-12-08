@@ -1,4 +1,3 @@
--- Initial FPS controller prototype
 Properties = {
     mode = "raid",
     startYawDeg = 0,
@@ -18,6 +17,9 @@ Properties = {
 local State = require("shared.gamestate")
 local Items = require("shared.items")
 local Util = require("shared.util")
+local Viewmodel = require("shared.player.viewmodel")
+local Weapons = require("shared.player.weapons")
+local Interact = require("shared.player.interact")
 
 local yaw, pitch, velY = 0.0, 0.0, 0.0
 local grounded, wasGrounded, fallImpact, airTime = false, false, 0.0, 0.0
