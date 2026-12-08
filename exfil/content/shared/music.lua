@@ -7,8 +7,9 @@ local Pools = {
     },
     raid = {
         { id = "raid_1", path = "game/audio/music/raid_1.mp3", duration = 229.65 },
-        { id = "raid_2", path = "game/audio/music/raid_2.mp3", duration = 249.96 },
         { id = "raid_3", path = "game/audio/music/raid_3.mp3", duration = 486.46 },
+        { id = "raid_4", path = "game/audio/music/raid_4.mp3", duration = 199.20 },
+        { id = "raid_5", path = "game/audio/music/raid_5.mp3", duration = 452.03 },
     },
 }
 
