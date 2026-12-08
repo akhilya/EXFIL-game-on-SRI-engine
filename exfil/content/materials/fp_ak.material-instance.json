@@ -5,9 +5,6 @@
   "path": "engine/primitives/default.material.json"
  },
  "parameters": {
-  "normalTexture": {
-   "path": "game/textures/fp_ak_normal.png"
-  },
   "albedoTexture": {
    "id": "64f97a57-81d6-42e9-8dfb-7961d6fb698f",
    "path": "game/textures/fp_ak.png"
