@@ -1,4 +1,3 @@
--- Refactored UI coordinator
 local State = require("shared.gamestate")
 local Items = require("shared.items")
 local Combat = require("shared.combat")

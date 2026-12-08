@@ -30,6 +30,7 @@
       <div class="pvstage"><div id="preview-icon"></div></div>
       <div class="pvname" id="preview-name"></div>
       <div class="pvinfo" id="preview-info"></div>
+      <div class="actionbtn hidden" id="loot-action"><span class="mptr">&gt;</span><span id="loot-action-label">[E] ВЗЯТЬ</span></div>
     </div>
   </div>
   <div id="loot-drag-ghost" class="drag-ghost hidden"></div>

@@ -16,7 +16,7 @@ function Common.now()
     return uiNow
 end
 
-function Common._unusedDblClick()
+function Common.makeDoubleClick()
     local lastKey, lastT = nil, -10.0
     return {
         check = function(self, key)

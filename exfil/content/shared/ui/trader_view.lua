@@ -1,4 +1,3 @@
--- Trader view
 local State = require("shared.gamestate")
 local Items = require("shared.items")
 local Maps = require("shared.maps")

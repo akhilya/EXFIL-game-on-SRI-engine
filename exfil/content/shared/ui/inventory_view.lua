@@ -1,4 +1,3 @@
--- Inventory and loot view
 local State = require("shared.gamestate")
 local Items = require("shared.items")
 local UiCfg = require("shared.config.ui")
