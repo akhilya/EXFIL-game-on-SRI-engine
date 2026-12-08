@@ -56,7 +56,7 @@
 }
 
 body {
-    font-family: "PT Sans Narrow";
+    font-family: "TT2020 Style E";
     font-weight: normal;
     color: #e2d6b4;
     font-size: 12dp;
@@ -64,7 +64,6 @@ body {
 }
 
 h1, .pausehead div, .settingshead div {
-    font-family: "Press Start 2P";
     font-weight: normal;
     font-effect: glow(1px 5px 0px 0px #edd23eb8);
 }
