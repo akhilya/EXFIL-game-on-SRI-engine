@@ -555,7 +555,6 @@ input.range sliderarrowdec, input.range sliderarrowinc { width: 0dp; }
 .locbanner-band {
     display: flex; flex-direction: column; align-items: center;
     padding: 10dp 38dp 12dp;
-    background-color: #06040378;
 }
 .locbanner-sub {
     font-size: 9dp;
@@ -576,12 +575,6 @@ input.range sliderarrowdec, input.range sliderarrowinc { width: 0dp; }
     color: #ece09a;
     letter-spacing: 2.5dp;
     font-effect: glow(1px 5px 0px 0px #e6cc56b0);
-}
-.locbanner-rule {
-    width: 0dp;
-    height: 1.5dp;
-    margin-top: 7dp;
-    background-color: #ebd258cc;
 }
 
 .screenwin.g1 { margin-left: -3dp; opacity: 0.68; }

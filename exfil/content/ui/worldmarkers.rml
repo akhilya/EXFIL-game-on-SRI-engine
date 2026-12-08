@@ -7,7 +7,6 @@
   <div class="locbanner-band">
     <div id="locbanner-sub" class="locbanner-sub"></div>
     <div id="locbanner-title" class="locbanner-title"></div>
-    <div id="locbanner-rule" class="locbanner-rule"></div>
   </div>
 </div>
 </body></rml>

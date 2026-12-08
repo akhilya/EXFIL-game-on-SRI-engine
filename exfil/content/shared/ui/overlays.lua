@@ -283,14 +283,12 @@ function Overlays:updateBanner(dt, blocked, fadingIn)
 
     local titleEl = doc:GetElement("locbanner-title")
     local subEl = doc:GetElement("locbanner-sub")
-    local ruleEl = doc:GetElement("locbanner-rule")
     if titleEl then
         titleEl:SetInnerRml(b.title)
         local baseLs, targetLs = isMinor and 1.4 or 2.2, isMinor and 2.8 or 4.6
         titleEl:SetProperty("letter-spacing", string.format("%.2fdp", Util.lerp(baseLs, targetLs, inU)))
     end
     if subEl then subEl:SetInnerRml(b.sub); subEl:SetClass("hidden", b.sub == "") end
-    if ruleEl then ruleEl:SetProperty("width", string.format("%.0fdp", (isMinor and 210 or 320) * inU)) end
 end
 
 function Overlays:updateZoneTracker(dt, blocked)
