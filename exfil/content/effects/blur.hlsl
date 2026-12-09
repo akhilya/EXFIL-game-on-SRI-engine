@@ -1,4 +1,4 @@
-// blur.hlsl — сепарабельный гаусс 9 тапов, размер читается из текстуры, направление флагом.
+// blur.hlsl - сепарабельный гаусс 9 тапов, размер читается из текстуры, направление флагом.
 Texture2D Src : register(t0);
 SamplerState LinearClampSampler : register(s1);
 

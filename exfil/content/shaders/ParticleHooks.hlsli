@@ -1,8 +1,8 @@
-// ParticleHooks.hlsli — проектные формы партиклов EXFIL.
-// appearance 2: вспышка выстрела — четырёхлучевая звезда с горячим ядром
-// appearance 3: искра — маленькое жёсткое ядро с резким затуханием
-// appearance 4: ударная волна — расходящееся кольцо
-// appearance 7: комнатная пыль — рассеяна по объёму помещения, лениво дрейфует во все стороны
+// ParticleHooks.hlsli - проектные формы партиклов EXFIL.
+// appearance 2: вспышка выстрела - четырёхлучевая звезда с горячим ядром
+// appearance 3: искра - маленькое жёсткое ядро с резким затуханием
+// appearance 4: ударная волна - расходящееся кольцо
+// appearance 7: комнатная пыль - рассеяна по объёму помещения, лениво дрейфует во все стороны
 
 uint DustHash(uint x) {
     x ^= x >> 16;
@@ -17,7 +17,7 @@ float DustHash01(uint x) {
 }
 
 void ParticleSpawn(inout Particle p) {
-    // лёгкая вариация размера по сиду — одинаковые партиклы не выглядят штампованными
+    // лёгкая вариация размера по сиду - одинаковые партиклы не выглядят штампованными
     const float variation = float(p.meta.z & 255u) / 255.0;
     if (p.meta.y == 7) {
         uint s = p.meta.z;
@@ -39,7 +39,7 @@ void ParticleSpawn(inout Particle p) {
 }
 
 void ParticleUpdate(inout Particle p, float dt) {
-    // искры замедляются быстрее обычного — инерция гаснет
+    // искры замедляются быстрее обычного - инерция гаснет
     if (p.meta.y == 3) p.velocityLifetime.xyz *= (1.0 - 2.5 * dt);
     if (p.meta.y == 7) {
         float phase = DustHash01(p.meta.z + 131u) * 6.2831853;

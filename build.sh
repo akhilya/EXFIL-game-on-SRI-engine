@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# build.sh — автосборка EXFIL: контент → рантайм → пакет dist/exfil → смоук-тест.
+# build.sh - автосборка EXFIL: контент → рантайм → пакет dist/exfil → смоук-тест.
 #
-# WINDOWS: используй build.cmd (двойной клик) или build.ps1 — это нативный порт этого скрипта.
+# WINDOWS: используй build.cmd (двойной клик) или build.ps1 - это нативный порт этого скрипта.
 #
 # Использование:
 #   ./build.sh              обычная сборка (контент + пакет + смоук)
@@ -10,7 +10,7 @@
 #   ./build.sh --no-smoke   пропустить смоук-тест
 #
 # Что делает:
-#   1. Регенерирует карты (tools/genmap.py — авторитетный источник сцен)
+#   1. Регенерирует карты (tools/genmap.py - авторитетный источник сцен)
 #   2. Генерирует .meta sidecar'ы для новых ассетов
 #   3. Синхронизирует контент и шейдеры в engine_build/bin (dev-рантайм)
 #   4. Собирает чистый пакет dist/exfil (exe=dвойной клик, без аргументов)
@@ -69,14 +69,14 @@ fi
 # --- 4. пакет ---
 step "пакет: dist/exfil"
 # не удаляем дерево целиком: Windows держит саму папку (Explorer, индексер, cwd-сессии),
-# файлы внутри перезаписываются свободно — копируем поверх на месте.
+# файлы внутри перезаписываются свободно - копируем поверх на месте.
 if pgrep -x exfil.exe >/dev/null 2>&1; then
-    echo "ИГРА ЗАПУЩЕНА — закрой exfil перед сборкой!" >&2
+    echo "ИГРА ЗАПУЩЕНА - закрой exfil перед сборкой!" >&2
     exit 1
 fi
 mkdir -p dist/exfil
 # мусор не копируется поверх вечно: дерево пакета полностью пересоздаётся из исходников.
-# залоченные Windows-файлы переживают очистку — копирование поверх всё равно их обновит.
+# залоченные Windows-файлы переживают очистку - копирование поверх всё равно их обновит.
 rm -rf dist/exfil/content dist/exfil/engine dist/exfil/bin 2>/dev/null || true
 rm -f dist/exfil/*.log dist/exfil/*.dll dist/exfil/exfil.exe dist/exfil/game.sripak 2>/dev/null || true
 cp -f engine_build/bin/sri_runtime.exe dist/exfil/exfil.exe
@@ -116,7 +116,7 @@ if [ "$WITH_SMOKE" = 1 ]; then
         echo "СБОРКА ГОТОВА: dist/exfil/exfil.exe"
     else
         echo ""
-        echo "СБОРКА С ПРОБЛЕМАМИ — смотри dist/exfil/smoke.log" >&2
+        echo "СБОРКА С ПРОБЛЕМАМИ - смотри dist/exfil/smoke.log" >&2
         exit 1
     fi
 else

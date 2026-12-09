@@ -169,7 +169,7 @@ local function updateHudValues(dt)
             StationDeploy = "Стол планирования (выход в рейд)",
             StationInventory = "Верстак снаряжения",
             StationMed = "Медпункт (восстановить здоровье)",
-            StationBed = "Койка (отдохнуть — восстановить здоровье)",
+            StationBed = "Койка (отдохнуть - восстановить здоровье)",
             StationRadio = (State.hubRadioOn == false) and "Радиоприёмник (включить музыку)" or "Радиоприёмник (выключить музыку)",
             StationRangeReset = "Стрельбище (сбросить мишени)",
             StationSettings = "Терминал настроек",

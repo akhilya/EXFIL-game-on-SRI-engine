@@ -1,4 +1,4 @@
-﻿# build.ps1 — автосборка EXFIL для Windows: контент → рантайм → пакет dist/exfil_test → смоук-тест.
+﻿# build.ps1 - автосборка EXFIL для Windows: контент → рантайм → пакет dist/exfil_test → смоук-тест.
 #
 # Использование (PowerShell):
 #   .\build.ps1              обычная сборка (контент + пакет + смоук)
@@ -6,7 +6,7 @@
 #   .\build.ps1 -Nav         перезапечь navmesh (нужно после изменения геометрии карт)
 #   .\build.ps1 -NoSmoke     пропустить смоук-тест
 #
-# Двойной клик — через build.cmd (обёртка).
+# Двойной клик - через build.cmd (обёртка).
 
 param(
     [switch]$Engine,
@@ -14,7 +14,7 @@ param(
     [switch]$NoSmoke
 )
 
-# UTF-8 вывод — кириллица читается в любой консоли (Windows Terminal, cmd, VSCode)
+# UTF-8 вывод - кириллица читается в любой консоли (Windows Terminal, cmd, VSCode)
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
 
@@ -116,7 +116,7 @@ try {
             Write-Host "СБОРКА ГОТОВА: dist/exfil_test/exfil.exe"
         } else {
             Write-Host ""
-            Write-Host "СБОРКА С ПРОБЛЕМАМИ — смотри dist/exfil_test/smoke.log"
+            Write-Host "СБОРКА С ПРОБЛЕМАМИ - смотри dist/exfil_test/smoke.log"
             exit 1
         }
     } else {

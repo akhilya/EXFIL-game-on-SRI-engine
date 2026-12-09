@@ -1,8 +1,8 @@
-// composite.hlsl — атмосферный композит EXFIL v2:
-// - адаптивная пикселизация: близкая геометрия чанкуется в виртуальную сетку, дальняя и небо — нет
+// composite.hlsl - атмосферный композит EXFIL v2:
+// - адаптивная пикселизация: близкая геометрия чанкуется в виртуальную сетку, дальняя и небо - нет
 // - высотный туман из реконструкции мира по depth
-// - god rays v2: марш по depth в сторону луны — настоящие световые шахты сквозь силуэты
-// - flare v2: процедурные призраки от видимости луны (не от шума bloom — тот мерцал)
+// - god rays v2: марш по depth в сторону луны - настоящие световые шахты сквозь силуэты
+// - flare v2: процедурные призраки от видимости луны (не от шума bloom - тот мерцал)
 // - bloom, виньетка, RE-фейд. Всё до тонмапа.
 Texture2D SceneColor : register(t0);
 Texture2D DepthTex : register(t1);
@@ -27,27 +27,27 @@ cbuffer CompositeParams : register(b5) {
     float FogHeightFalloff;
     float RayIntensity;
     float RayLength;        // доля экранного пути к луне на один проход лучей
-    float FlareIntensity;   // сила процедурных призраков (v2 — стабильные)
+    float FlareIntensity;   // сила процедурных призраков (v2 - стабильные)
     float3 FlareTint;
     float Vignette;
     float3 LampColor;       // тёплый отскок от фонарей в тумане (множитель tint)
     float FadeAmount;      // RE-стиль затемнение переходов интерьеров (0..1)
-    float3 CamForward;     // базис камеры из Lua — матрицы View в пост-проходе ненадёжны
-    float TanHalfFovY;     // tan(fovY/2) — вертикальный тангенс половины угла
+    float3 CamForward;     // базис камеры из Lua - матрицы View в пост-проходе ненадёжны
+    float TanHalfFovY;     // tan(fovY/2) - вертикальный тангенс половины угла
     float3 CamRight;
     float AOIntensity;
     float3 CamUp;
     float AORadius;
     float SSGIIntensity;
-    float HurtFx;        // 0..1 — ранение: радиальный блюр, просадка контраста, красная виньетка
-    float HudTime;       // секунды — фаза пульсации
+    float HurtFx;        // 0..1 - ранение: радиальный блюр, просадка контраста, красная виньетка
+    float HudTime;       // секунды - фаза пульсации
     float HurtPad;
 };
 
 static const int RAY_STEPS = 26;
 
-// открытость неба по глубине: reverse-Z — небо ровно 0, любая геометрия >= ~8e-4.
-// билинейный сэмпл даёт дробные значения у силуэтных кромок — мягкие края шахт
+// открытость неба по глубине: reverse-Z - небо ровно 0, любая геометрия >= ~8e-4.
+// билинейный сэмпл даёт дробные значения у силуэтных кромок - мягкие края шахт
 float openness(float dz) {
     return 1.0 - smoothstep(2e-6, 6e-5, dz);
 }
@@ -62,7 +62,7 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
 
     float3 scene = SceneColor.SampleLevel(PointClampSampler, suv, 0).rgb;
 
-    // мировой луч взгляда считаем от suv — туман, горизонт и небо совпадают с пиксельной сеткой
+    // мировой луч взгляда считаем от suv - туман, горизонт и небо совпадают с пиксельной сеткой
     float2 ndcXY = float2(suv.x * 2.0 - 1.0, 1.0 - suv.y * 2.0);
     float aspect = vp.x / vp.y;
     float tanX = TanHalfFovY * aspect;
@@ -86,15 +86,15 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
     scene = lerp(scene, FogColor * LampColor, fogAmount);
 
     // --- SSAO: depth-only спиральное затенение (screen-space ambient occlusion) ---
-    // контактное затенение глубины — главный дешёвый вклад в ощущение GI:
-    // углы, стыки геометрии, основания объектов темнеют — сцена перестаёт быть «воздушной»
+    // контактное затенение глубины - главный дешёвый вклад в ощущение GI:
+    // углы, стыки геометрии, основания объектов темнеют - сцена перестаёт быть «воздушной»
     if (AOIntensity > 0.001 && sky < 0.5) {
         float ScrAspectRcp = max(View.viewportSize.y, 1.0) / max(View.viewportSize.x, 1.0);
-        // пер-пиксельный поворот спирали — шумовой паттерн вместо бендинга, съедается дизерингом
+        // пер-пиксельный поворот спирали - шумовой паттерн вместо бендинга, съедается дизерингом
         float hn = frac(sin(dot(floor(uv * vgrid * 4.0), float2(12.9898, 78.233))) * 43758.5453);
         float rot = hn * 6.2831853;
         float cs = cos(rot), sn = sin(rot);
-        // uv-радиус из мирового: ближе — шире на экране, тапы в относительных единицах
+        // uv-радиус из мирового: ближе - шире на экране, тапы в относительных единицах
         float ruv = AORadius / max(viewZ * TanHalfFovY, 0.05) * 0.5;
         ruv = min(ruv, 0.06); // кламп: близкая геометрия не размазывает затенение на весь экран
         float occ = 0.0;
@@ -104,21 +104,21 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
         [unroll]
         for (int a = 0; a < 8; ++a) {
             float fi = (float)a;
-            float ang = fi * 2.39996; // золотой угол — равномерная спираль без осей
+            float ang = fi * 2.39996; // золотой угол - равномерная спираль без осей
             float2 dir2 = float2(cos(ang), sin(ang));
             dir2 = float2(dir2.x * cs - dir2.y * sn, dir2.x * sn + dir2.y * cs);
             float rad = ruv * (0.25 + 0.75 * fi / 7.0); // кольца от центра наружу
             float2 tuv = uv + dir2 * float2(rad * ScrAspectRcp, rad);
             float zt = DepthTex.SampleLevel(PointClampSampler, tuv, 0).r;
             float vzt = clamp(0.08 / max(zt, 1e-5), 0.08, 240.0);
-            float diff = viewZ - vzt; // >0 — сосед ближе центра: кандидат в окклюдеры
-            // окно затенения: ближе 4см не считаем (своя поверхность), дальше радиуса — кап
+            float diff = viewZ - vzt; // >0 - сосед ближе центра: кандидат в окклюдеры
+            // окно затенения: ближе 4см не считаем (своя поверхность), дальше радиуса - кап
             float o = smoothstep(0.04, AORadius * 0.9, diff) * (1.0 - smoothstep(AORadius * 1.5, AORadius * 3.0, diff));
-            // дальние тапы затухают — иначе дальняя стена затеняет всё подряд
+            // дальние тапы затухают - иначе дальняя стена затеняет всё подряд
             float distW = exp(-max(vzt - viewZ, 0.0) * 0.5);
             occ += o * distW;
             wacc += 1.0;
-            // SSGI: сбор цвета той же поверхности — отскок. глубина близка к центральной
+            // SSGI: сбор цвета той же поверхности - отскок. глубина близка к центральной
             // = сосед лежит в той же микрогеометрии и реально светит на этот пиксель
             float depthW = 1.0 - saturate(abs(diff) / max(AORadius * 2.0, 0.1));
             depthW *= depthW;
@@ -126,12 +126,12 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
             gw += depthW;
         }
         float ao = 1.0 - AOIntensity * saturate(occ / max(wacc, 1e-4));
-        // AO слабеет с расстоянием — там его съедает туман, а шуму было бы больше
+        // AO слабеет с расстоянием - там его съедает туман, а шуму было бы больше
         ao = lerp(1.0, ao, exp(-viewZ * 0.03));
         scene *= ao;
         // отскок: малая доля соседнего света. яркие соседи (костры, лунные поляны)
-        // доминируют в среднем сами собой — направленность цветового bleeding бесплатна.
-        // затухание с расстоянием и в тумане — иначе дальнее небо подкрашивает горизонт
+        // доминируют в среднем сами собой - направленность цветового bleeding бесплатна.
+        // затухание с расстоянием и в тумане - иначе дальнее небо подкрашивает горизонт
         if (SSGIIntensity > 0.001) {
             float3 gi = gather / max(gw, 1e-4);
             float giFade = exp(-viewZ * 0.03) * (1.0 - fogAmount * 0.7);
@@ -173,7 +173,7 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
     float3 sd = normalize(SunDirection);
     float sx = dot(sd, CamRight);
     float sy = dot(sd, CamUp);
-    float sz = dot(sd, CamForward);          // >0 — луна перед камерой
+    float sz = dot(sd, CamForward);          // >0 - луна перед камерой
     float2 sunUV = float2(0.5 + 0.5 * sx / (sz * tanX), 0.5 - 0.5 * sy / (sz * TanHalfFovY));
     // плавная видимость: фейд у плоскости камеры + широкий фейд у краёв кадра
     float wvis = smoothstep(-0.05, 0.35, sz);
@@ -183,7 +183,7 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
     // --- god rays v2: марш по depth в сторону луны ---
     // накапливаем долю открытого неба вдоль пути: силуэты сосен/зданий режут луч на шахты.
     // видимость только от угла взгляд-луна: луна высоко и почти всегда вне кадра,
-    // но шахты через деревья обязаны жить и тогда — это главная игровая ситуация
+    // но шахты через деревья обязаны жить и тогда - это главная игровая ситуация
     if (wvis > 0.001 && RayIntensity > 0.0) {
         float vis = wvis;
         float2 delta = (sunUV - uv) * RayLength / (float)RAY_STEPS;
@@ -200,13 +200,13 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
             weight *= 0.95;
         }
         float shafts = acc / max(wsum, 1e-4);
-        // лучи светлеют лунным оттенком, сила умеренная — атмосфера, не прожектор
+        // лучи светлеют лунным оттенком, сила умеренная - атмосфера, не прожектор
         scene += shafts * vis * RayIntensity * float3(0.55, 0.65, 0.9);
     }
 
     // --- flare v2: процедурные призраки от видимости луны ---
     // видимость = доля открытого неба в малом диске вокруг позиции луны:
-    // луна плавно тонет за силуэтами — призраки затухают без щелчков, шума сцены здесь нет вообще
+    // луна плавно тонет за силуэтами - призраки затухают без щелчков, шума сцены здесь нет вообще
     if (FlareIntensity > 0.0 && wvis > 0.001) {
         float moonVis = 0.0;
         [unroll]
@@ -249,7 +249,7 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
     // --- ранение: радиальный блюр, просадка контраста, красная пульсирующая виньетка ---
     if (HurtFx > 0.002) {
         float2 hc = uv - 0.5;
-        // радиальный блюр к центру — контузионная расфокусировка, разумная замена motion blur в один проход
+        // радиальный блюр к центру - контузионная расфокусировка, разумная замена motion blur в один проход
         float3 acc = scene;
         float wsum = 1.0;
         for (int bi = 1; bi <= 5; ++bi) {
@@ -261,7 +261,7 @@ float4 PSMain(float4 position : SV_POSITION, float2 uv : TEXCOORD0) : SV_Target 
         // контраст падает: картинка плывёт к серому среднему
         float luma = dot(scene, float3(0.3, 0.6, 0.1));
         scene = lerp(scene, luma.xxx * 0.9 + 0.04, HurtFx * 0.55);
-        // красная виньетка пульсирует — кровь в глазах в такт сердцу
+        // красная виньетка пульсирует - кровь в глазах в такт сердцу
         float pulse = 0.62 + 0.38 * sin(HudTime * 7.0);
         float edge = saturate(dot(hc, hc) * 2.6);
         scene = lerp(scene, float3(0.30, 0.015, 0.008), edge * HurtFx * pulse);

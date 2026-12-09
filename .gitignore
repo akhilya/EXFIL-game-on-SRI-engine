@@ -9,7 +9,7 @@ _artifacts/
 assets_src/
 env_packs/
 exfil/.sri/
-tools/__pycache__/
+tools/
 
 # Caches, logs, dumps
 *.pyc

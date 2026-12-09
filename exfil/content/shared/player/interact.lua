@@ -22,7 +22,7 @@ function Interact:updateBedRest(dt)
         State.health = State.maxHealth
         State.fadeTarget = 0.0
         State.fadeSpeed = 1.6
-        State.hubNotice = "Вы отдохнули на койке — здоровье 100%"
+        State.hubNotice = "Вы отдохнули на койке - здоровье 100%"
         State.hubNoticeT = 2.6
     end
 end

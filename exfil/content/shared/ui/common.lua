@@ -107,7 +107,7 @@ function Common.buildInfoHtml(def, itemId)
     if def.type == "weapon" then
         rows[#rows + 1] = '<div class="pvrow"><span>Урон / Маг</span><b>' .. tostring(def.damage or 0) .. ' / ' .. tostring(def.magSize or 0) .. '</b></div>'
         local ammoDef = def.ammoType and Items[def.ammoType] or nil
-        rows[#rows + 1] = '<div class="pvrow"><span>Калибр</span><b>' .. tostring((ammoDef and ammoDef.name) or def.ammoType or "—") .. '</b></div>'
+        rows[#rows + 1] = '<div class="pvrow"><span>Калибр</span><b>' .. tostring((ammoDef and ammoDef.name) or def.ammoType or "-") .. '</b></div>'
     elseif def.type == "ammo" and id then
         local compat = {}
         for wk, w in pairs(Items) do
@@ -121,7 +121,7 @@ function Common.buildInfoHtml(def, itemId)
         end)
         local names = {}
         for _, w in ipairs(compat) do names[#names + 1] = w.name end
-        local listText = #names > 0 and table.concat(names, ", ") or "—"
+        local listText = #names > 0 and table.concat(names, ", ") or "-"
         rows[#rows + 1] = '<div class="pvrow pvrow-compat"><span>Оружие</span><b>' .. listText .. '</b></div>'
     elseif def.type == "medical" then
         rows[#rows + 1] = '<div class="pvrow"><span>Лечение</span><b>+' .. tostring(def.heal or 0) .. ' HP</b></div>'

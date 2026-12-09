@@ -1,6 +1,6 @@
 #include <engine/MaterialTemplate.hlsl>
 
-// Трава: ветер в вершинном шейдере. Вес качки — из UV внутри ячейки атласа:
+// Трава: ветер в вершинном шейдере. Вес качки - из UV внутри ячейки атласа:
 // низ карточки (корни) frac маленький → вес 0, верх (кончики) → вес 1.
 void PatchGBufferVertex(inout MaterialVertex vertex) {
     float cellV = frac(vertex.uv.y * 8.0);
@@ -19,7 +19,7 @@ void PatchGBufferVertex(inout MaterialVertex vertex) {
     vertex.position.z += swayZ * w;
 }
 
-// alpha-cutout: травинки атласа режутся по альфе — чёрные непрозрачные ореолы убираются
+// alpha-cutout: травинки атласа режутся по альфе - чёрные непрозрачные ореолы убираются
 void PatchGBufferSurface(GBufferInput input, inout MaterialSurface surface) {
     clip(surface.albedo.a - 0.5);
 }
